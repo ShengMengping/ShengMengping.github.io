@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -397,13 +419,13 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 </div><a class="refs" href="#directory">全章目录 ↓</a></div></nav>
 
 <section id="core" class="teach"><div class="wrap">
-<h2><span class="num">01</span>把交件日写入停工预告表</h2>
+<h2><span class="num">01</span>交件前还有几天能发预告？</h2>
 <figure class="proof11"><figcaption>交件义务与暂停程序 · 原书历史背景</figcaption><dl class="track"><div><dt>欠款发生</dt><dd>先核交付文件的独立到期义务及最终付款日仍未付的数额。</dd></div><div><dt>拟暂缓交付</dt><dd>按书中适用的第 112 条路径，至少提前七天通知暂停意图和具体依据。</dd></div><div><dt>安装窗口</dt><dd>若缺资料将错过不可替代的日期，按天折算的赔偿未必解决现场问题。</dd></div></dl></figure>
 <p>收尾阶段人机都撤了，留着资料可能是最后的谈判手段。业主的理由也极具体，缺文件就赶不上那次潮水。Amec 案中法院准予禁令，见 §11.23.10。原书末句的措辞疑点保留在下面校注。</p><p>先查是否能合法暂停一部分。按书中 JCT 2011 可只针对交件义务行使暂停权，但要满足欠付和通知程序。若后来证实该笔款当时并不应付，扣件就可能让自己违约。</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>扣交资料也是暂停履约，先核这笔欠款能否支持暂停，并把拟暂停的义务写进有效预告。</p></aside>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>扣交资料也是暂停履约，先核这笔欠款能否支持暂停，并把拟暂停的义务写进有效预告。</p></aside>
 <div class="counter11"><h3>只改一个条件</h3><p>只把不交资料的后果改为能在两天内补办，安装窗口不受影响。 你会维持刚才的判断吗？</p>
 <details><summary>想好后，展开对照</summary><p>欠款、合同和已发函件照旧。紧急禁令是否必要的理由会变弱，扣件权限却没有因此增加。仍查通知和资料交付条款。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>查移交矩阵的最迟交件日、付款状态和暂停信的义务范围，另存对方所说的窗口证明。</p><p><a href="/posts/suspension-for-non-payment/" data-related="6" data-local="11.6-Suspension-for-Non-Payment.html">延伸题 · 11.6 ↗</a>　要撤场或停其他工作，先区分暂停与终止。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>暂停交付</h2>
+<div class="desk11"><h3>回到项目上</h3><p>查移交矩阵的最迟交件日、付款状态和暂停信的义务范围，另存对方所说的窗口证明。</p><p class="talk11"><b>Partial suspension · 部分暂停</b><i lang="en">Does the notice identify handover of the manuals as an obligation to be suspended?</i>通知是否把移交手册写成拟暂停的义务？</p><p><a href="/posts/suspension-for-non-payment/" data-related="6" data-local="11.6-Suspension-for-Non-Payment.html">延伸题 · 11.6 ↗</a>　要撤场或停其他工作，先区分暂停与终止。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>暂停交付</h2>
 <div class="overview"><div><p class="lede">把资料锁进柜子，只需一分钟。争议一旦发生，法院会问你何时通知、欠款是否成立、资料延迟会造成什么后果。</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>Where a contract requires the contractor to provide information for use by the employer, for example heath and safety documents, manuals and built drawings, is the contractor legally entitled to refuse to supply them on the grounds that money is owed by the employer? What other remedies are available as a result of a failure on the part of the employer to make proper payment?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>竣工图<span class="gloss" lang="en">As-built drawings</span></dt><dd>与质保、健康安全手册一样，可能属于合同交付义务。</dd></div><div><dt>禁令<span class="gloss" lang="en">Injunction</span></dt><dd>对方可能请求法院制止扣留关键资料。</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.23.1</em>承包商手上最后的筹码</h3><p>认为自己应收未收时，承包商会利用一切现成手段促付。工程接近收尾，威胁扣住竣工图、质量保证（QA）手册和健康安全文件尤其常见。</p><details class="excerpt" data-source="1"><summary>查看英文原文 · § 11.23.1</summary><div lang="en"><p>Contractors who are owed money often use whatever leverage there is to hand in an effort to secure payments which they feel are due. Threats to withhold ‘as built’ drawings, QA and Health and Safety manuals are from time to time used in this manner.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.23.2</em>对方违约，自己哪些义务还在？</h3><p>一方不履行合同义务构成违约（breach of contract），守约方未必因此免去后续履约。业主未依约付款时，若暂停权的条件成立，暂停范围可能触及交图、交手册。</p><details class="excerpt" data-source="2"><summary>查看英文原文 · § 11.23.2</summary><div lang="en"><p>Where a party to a contract fails to comply with one of its obligations, often referred to as a breach of contract, the innocent party is not necessarily discharged from further performance of the works. However, if an employer fails to make payment as required by the contract, this would entitle the contractor to suspend work, which would include any obligation to supply ‘as built’ drawings, QA and Health and Safety manuals.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.23.3</em>七天通知与部分暂停</h3><p>原书按 1996 年法第 112 条说明，应付款到最终付款日未付足时，行使暂停权前要至少提前七天通知暂停意图，收到足额付款后权利结束。JCT 与 GC/Works 反映了法定安排，JCT 2011 可只暂停一部分，例如交资料。书中 ICE 和 NEC3 没有对应条款，须查法定路径。</p><details class="excerpt" data-source="3"><summary>查看英文原文 · § 11.23.3</summary><div lang="en"><p>The Housing Grants, Construction and Regeneration Act 1996, section 112, provides a contractor with the right to suspend work if money owed isn’t paid in full by the final date for payment. A seven-day notice of an intention to suspend work must be given, prior to suspension taking place. The right to suspend performance ends when payment is received. The standard forms of contract in general use, such as JCT and GC/Works, have introduced clauses into their contracts which reflect the statutory right of suspension. In the case of JCT 2011, the contractor is not required to suspend all the work but may choose to suspend a part only: for example, supplying documents. The ICE and Engineering and Construction Contract (NEC 3) do not have suspension clauses, which leaves the contractor to operate the suspension provisions set out in the Act.</p></div></details></div>
@@ -420,7 +442,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <div class="reading-block"><h3><em>§ 11.23.10</em>Amec（2009）· 错过这次潮汐，要等五个月</h3><p>Universal Steels 因付款争议拒交 Amec 要求的关键质保文件。业主国防部在海军船坞建新泊位，缺资料就赶不上下一次适合安装的潮汐窗口，此后五个月都没有机会。法院准予禁令。原书末句另提损害赔偿是否足以补救，英文保留原措辞，阅读时注意与本案紧迫事实分开。</p><details class="excerpt" data-source="10"><summary>查看英文原文 · § 11.23.10</summary><div lang="en"><p>A further difficulty for contractors who threaten to withhold key documents is that it may be met with the employer making an application to the court for an injunction to prevent the documents being withheld. In the case of Amec Group Ltd v Universal Steels (Scotland) (2009), the defendant, due to a dispute over payment, refused to hand over essential QA documentation required by Amec. The importance of the QA documentation was that they were required by the MOD, the employer, who was responsible for a new berthing facility at its naval dockyard. In the absence of the QA documentation, installation could not progress to meet the next window of opportunity involving tides, which would not occur again for a period of five months. The court held that an injunction should be granted. In view of the circumstances, it was held that damages would be an adequate remedy for any consequences of the withholding of the documents.</p></div></details></div>
 <div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>书中没有赋予逾期即扣文件的一般权利。依条件先走七天通知，JCT 2011 容许只暂停交件。另查约定终止或普通法上的拒绝履约。关键资料可能引出禁令，作者认为此类救济通常只见于特殊情形。</p><details class="excerpt" data-source="11"><summary>查看英文原文 · Summary</summary><div lang="en"><p>A contractor would not be entitled to withhold documents as of right, because of a failure on the part of the employer to make payment as required by the terms of the contract. It would involve suspending work in accordance with the Construction Act, requiring a seven-day notice. JCT 2011 provides for suspending part only of the work if payment has not been received when due, which would include submitting documents. A right of termination due to a failure to pay on time may arise, which is usually set out in the terms of the contract; this is also a remedy which is available. Alternatively, a failure to make payment may be regarded as a repudiation, giving the contractor the right of termination at common law. Threats to withhold essential documentation may be met by an application to the court for an injunction to prevent documents from being withheld. However, it would only be in exceptional circumstances that a court would issue an injunction.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>教学假设 · 适用原书 JCT 2011 的部分暂停安排。总包会议纪要说“设备安装暂停”，质量手册明早按约提交。经理也想缓交手册，如何回复？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">经理也想缓交手册，如何回复？</h3><p>教学假设 · 适用原书 JCT 2011 的部分暂停安排。总包会议纪要说“设备安装暂停”，质量手册明早按约提交。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>核对有效通知是否涵盖移交，另排交件</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>以质量手册服务于安装为由同步延后</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>按漏付一次款启动收尾终止安排</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 答对了。安装与交文件是两项履约活动。应查实际送达的预告文字与付款条件，当前纪要没有说明这一点。</p><p>B · 业务上有关联，合同上仍要查是否可把已预告的部分暂停延伸到交件。</p><p>C · 终止影响更广。先核专条、持续时间和拒付态度，单次漏付不足以跳到终止结论。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -473,6 +495,19 @@ if(location.protocol==='file:'){
  document.querySelectorAll('[data-file]').forEach(a=>a.href=a.dataset.file);
 }
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
 </script>
 </body>
 </html>

@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -397,13 +419,13 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 </div><a class="refs" href="#directory">全章目录 ↓</a></div></nav>
 
 <section id="core" class="teach"><div class="wrap">
-<h2><span class="num">01</span>把同一堆岩石算两遍</h2>
+<h2><span class="num">01</span>把多挖的 1,480 立方码单独算</h2>
 <figure class="proof11"><figcaption>原书数字复算 · 旧币两先令折 £0.10</figcaption><dl class="track"><div><dt>原清单</dt><dd>750 × £0.10 ＝ £75。施工图要求未变。</dd></div><div><dt>按约价重计量</dt><dd>2,230 × £0.10 ＝ £223。增加的是 1,480 立方码。</dd></div><div><dt>按建筑师的分界</dt><dd>£75 ＋ 1,480 × £2 ＝ £3,035。多出的 £2,812 来自换价。</dd></div></dl></figure>
 <p>承包商有一个很有吸引力的说法。没有约价时，两英镑本可算得合理，难道有人真愿以两先令做？仲裁员认为证据不足以认定笔误，上诉法院也指出，低报可能是押注不会遇岩，确能压低投标总价。</p><p>原案采用 RIBA 1939 约定。岩量增加来自按图实施，法院没有因报价吃亏重写约价。再看 Henry Boot，原单价偏高时同样先读估价条文。若要从总价反推单价，手上的组价资料能否支持推导却是另一个争点。</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>清单量增加先重计数量，换单价还得指出哪一项合同重定价条件已经满足。</p></aside>
-<div class="counter11"><h3>只改一个条件</h3><p>只把新增挖岩的成因换成业主书面改变开挖标高。 你会维持刚才的判断吗？</p>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>清单量增加先重计数量，换单价还得指出哪一项合同重定价条件已经满足。</p></aside>
+<p><a class="toolJump" data-focus11 href="#amountInput">试算开挖数量与价差 ↘</a></p><div class="counter11"><h3>只改一个条件</h3><p>只把新增挖岩的成因换成业主书面改变开挖标高。 你会维持刚才的判断吗？</p>
 <details><summary>想好后，展开对照</summary><p>岩量和报价不动。这次须审变更估价，查指令前后图纸、作业条件与原价适用性。变更可以触发估价审查，未必让 £2 自动成为新价。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>在计量底稿给新增量标图纸版次和原因，另附合同允许调价的具体门槛。</p><p><a href="/posts/guaranteed-maximum-price/" data-related="1" data-local="11.1-Guaranteed-Maximum-Price.html">延伸题 · 11.1 ↗</a>　若是总价封顶，先查风险由谁承担。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>岩石开挖</h2>
+<div class="desk11"><h3>回到项目上</h3><p>在计量底稿给新增量标图纸版次和原因，另附合同允许调价的具体门槛。</p><p class="talk11"><b>Remeasurement · 重新计量</b><i lang="en">Which clause permits a new rate for the additional quantity?</i>哪一条允许对新增数量采用新单价？</p><p><a href="/posts/guaranteed-maximum-price/" data-related="1" data-local="11.1-Guaranteed-Maximum-Price.html">延伸题 · 11.1 ↗</a>　若是总价封顶，先查风险由谁承担。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>岩石开挖</h2>
 <div class="overview"><div><p class="lede">清单写了 750 立方码，实际开出 2,230 立方码岩石。多出来的 1,480 立方码能改按市价算吗？</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>Where a contractor/subcontractor includes an unrealistically low rate in the bills of quantities, can he be held to the rate if the quantities substantially increase?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>清单单价<span class="gloss" lang="en">Bill rate</span></dt><dd>双方约定的价格可能让一方亏损，也可能带来意外收益。</dd></div><div><dt>套价方法<span class="gloss" lang="en">Application of rates</span></dt><dd>先查该项能否套用，以及从总价推导单价的过程是否合理。</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.9.1</em>现场常见的折中方案</h3><p>QS 或工程师若确信总包或分包报价明显偏低，常坚持清单量以内照原价，超量部分按公平合理价格（fair and reasonable rate）付。作者用一低一高两案检验这种做法。</p><details class="excerpt" data-source="1"><summary>查看英文原文 · § 11.9.1</summary><div lang="en"><p>Most quantity surveyors and engineers, if convinced that the contractor or subcontractor has included an unrealistically low rate in the bill of quantities, will insist upon the rate applying up to the quantity in the bill. Any excess in quantities over and above the bill quantity is often paid for at a fair and reasonable rate. This seems a rational and fair approach, but there are two legal cases that cast doubt upon it.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.9.2</em>Dudley 案 · 两先令与两英镑</h3><p>1959 年学校工程案采用附工程量的 RIBA 1939，争议文字与 JCT 2011 实质相同。是否遇岩未知，承包商把 750 立方码岩石开挖报成 £75，每立方码两先令（£0.10）。依图实际挖了 2,230 立方码。建筑师先按原价算 750，余量按 £2 算。若没有约价，后者并不离谱，业主却不同意。</p><p>仲裁员认为不足以证明两先令是笔误。上诉法院 Pearce 法官强调，不能让盈亏改变对文字的解释。投标人可能主动押注遇不到岩石，投标总额因而降低 £1,425，增加中标机会。作者指出，判词似乎没有考虑误填低价的可能。</p><details class="excerpt" data-source="2"><summary>查看英文原文 · § 11.9.2</summary><div lang="en"><p>In the case of Dudley Corporation v. Parsons &amp; Morrin Ltd (1959), a contract for the building of a school was let using the RIBA 1939 form, with quantities. The contract terms in issue were essentially the same as those of JCT 2011. The contractors priced an item for excavating 750 cubic yards in rock at £75, i.e. two shillings a cube. This was a gross underestimate, although it wasn’t known whether or not the rock would be encountered. In carrying out the excavations shown on the drawings, the contractors excavated a total of 2,230 cubic yards of rock. The architect valued the work at two shillings a cube for 750 cubic yards, and the balance at £2 a cube. This rate was not unreasonable if no other price applied. The employer disputed this amount. The arbitrator found ‘no sufficient evidence that the price of two shillings per yard cube was a mistake’. Lord Justice Pearce in the Court of Appeal, when deciding the matter related to the case, said: In my view, the actual financial result should not affect one’s view of the construction of the words. Naturally, one sympathises with the contractor in the circumstances, but one must assume that he chose to take the risk of greatly under-pricing an item which might not arise, whereby he lowered the tender by £1425. He may well have thought it worth while to take that risk in order to increase his chances of securing the contract. The judge did not appear to have considered the possibility that the low rate had been included in error.</p></div></details></div>
 </div></section>
@@ -416,7 +438,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <div class="reading-block"><h3><em>§ 11.9.6</em>Aldi v. Galliford（2000）· 价差 £36.10 为什么被撤销？</h3><p>JCT IFC 84 商店项目中，污染料运往持牌填埋场报 £44.60，洁净料报 £8.50。谈判后两项费用都并入商店总价，两行单价归零。开工才发现全是污染料。承包商报变更，双方谈不拢。仲裁员认定清单有误，应发建筑师变更，判给两价之差 £36.10。</p><p>业主上诉成功。法院认为作业条件没变，总数量也未显著改变，只是从洁净类转入污染类。两类合同价同为零，缺少改价依据。</p><details class="excerpt" data-source="6"><summary>查看英文原文 · § 11.9.6</summary><div lang="en"><p>A pricing mechanism issued by the contractor resulted in Aldi Stores Ltd v. Galliford (2000) coming before the courts. A contract was let for the construction of a store, employing the JCT IFC 84 conditions of contract. The price included for disposing of contaminated material to a licensed tip at a rate of £44.60 and the disposal of clean material at a rate of £8.50. During negotiations, the contractor agreed to absorb the rates for the disposal of both contaminated and clean material into the overall price for the construction of the store. The rates for the disposal of both contaminated and clean material were thus nil. When work got under way, it transpired that all the materials were contaminated and had to be disposed of at the licensed tip. The contractor claimed that this constituted a variation. No agreement was reached and the matter was referred to arbitration. The arbitrator held that there had been an error in the bill of quantities and that the contractor was entitled to an architect’s variation. A rate of £36.10 was awarded, being the difference between the rate for contaminated material and the rate for clean material. The employer appealed. It was the decision of the court that the arbitrator was wrong. There had been no change in the conditions under which the work had been carried out, nor a significant change in the quantity of the work. The work had simply been moved from one category to another, i.e. from uncontaminated material to contaminated material. As the rate for both categories was nil, there was no justification in amending the price.</p></div></details></div>
 <div class="checklist live"><h3>清单超量 · 改一个数量看差额</h3><p>用本节两种算法作算术比较。首 750 立方码按 £0.10，比较超出部分按 £0.10 或 £2 的差别。</p><label>实际开挖量（立方码）<input type="number" value="2230" step="1" min="750" max="10000000" id="amountInput" required></label><output id="illustrationTotal" aria-live="polite"></output><button type="button" id="restoreAmount">恢复示例</button></div><div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>原书归纳，无论单价异常低或高，清单量大幅增加本身不推翻约价。要另核合同的重定价条件、工作性质和套价依据。</p><details class="excerpt" data-source="7"><summary>查看英文原文 · Summary</summary><div lang="en"><p>There is legal authority for what should happen where an unrealistically low or high rate is included in a bill of quantities and the billed quantity is the subject of a substantial increase. The rate included in the bill of quantities is to apply, whether an unrealistically low or high rate applies.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>教学假设 · 管沟清单 100 米，实测 280 米。条款写同条件按实测量乘原价，施工条件相同。投标分析表算漏一班司机。你签哪份估值？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">你签哪份估值？</h3><p>教学假设 · 管沟清单 100 米，实测 280 米。条款写同条件按实测量乘原价，施工条件相同。投标分析表算漏一班司机。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>按 280 米套约价，留存错价记录</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>首 100 米沿用，余量补入司机成本</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>重做 280 米的机械和人工综合价</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 答对了。投标分析表解释亏损来源。题设没有触发另定价的条件，估值按实测数量和约价做。</p><p>B · 分段能展示成本变化，但清单数量未被写成换价界线，须先找这项授权。</p><p>C · 可用于内部测算损失，却还缺依据改变双方已约定的价，先核条文。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -480,6 +502,22 @@ exerciseValue.addEventListener('input',showAmount)
 document.getElementById('restoreAmount').onclick=()=>{exerciseValue.value=exerciseValue.defaultValue;showAmount()}
 showAmount()
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
+document.querySelectorAll('[data-focus11]').forEach(el=>el.addEventListener('click',()=>{
+ const t=document.querySelector(el.hash);const d=t.closest('details.more11');if(d)d.open=true;
+}));
 </script>
 </body>
 </html>

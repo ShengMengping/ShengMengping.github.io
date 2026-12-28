@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -400,10 +422,10 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <h2><span class="num">01</span>把少签和迟付记进两本账</h2>
 <figure class="proof11"><figcaption>ICE · 找出动词的对象</figcaption><dl class="row"><div><dt>证书 → 实付</dt><dd>本期证书 £80,000，按日足额付清。这段没有已签未付的差额。</dd></div><div><dt>应签 → 证书</dt><dd>教学假设应签 £100,000，少签 £20,000。这笔能否计息取决于条文怎样处理错误估值。</dd></div></dl></figure>
 <p>把两份表混起来，业主拿出一张准时汇款回单就能结束讨论。真正的争议在旧 ICE 第五版第 60(6) 条中的未签证，能否包括善意低估。</p><p>苏格兰判例看重工程师诚实履行判断职责。英格兰 Morgan Grenfell 案看重少签占用了对方资金，支持调高部分计息。第六、七版扩写了措辞，见 §11.15.9。仲裁确认数字的日期和本应取得资金的日期要分别记录。</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>已签款按时付清后，少签差额能否生息仍要查该版本怎样定义未足额签证。</p></aside>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>已签款按时付清后，少签差额能否生息仍要查该版本怎样定义未足额签证。</p></aside>
 <div class="counter11"><h3>只改一个条件</h3><p>只把善意估计偏低改成工程师按业主指示压低证书。 你会维持刚才的判断吗？</p>
 <details><summary>想好后，展开对照</summary><p>估值、付款和合同版本没变。对善意判断的保护理由减弱，先找指示信、原估值底稿和应签日，再核条款支持哪段利息。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>给每张证书加三栏，依次列原评估、更正额与依合同本应付款的时间。</p><p><a href="/posts/late-payment-interest/" data-related="25" data-local="11.25-Late-Payment-Interest.html">延伸题 · 11.25 ↗</a>　本金已正确签出但付晚了，另查迟付利率。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>少签含义</h2>
+<div class="desk11"><h3>回到项目上</h3><p>给每张证书加三栏，依次列原评估、更正额与依合同本应付款的时间。</p><p class="talk11"><b>Under-certification · 少签</b><i lang="en">When should the omitted amount have been certified?</i>漏签的金额原本应在哪一天签出？</p><p><a href="/posts/late-payment-interest/" data-related="25" data-local="11.25-Late-Payment-Interest.html">延伸题 · 11.25 ↗</a>　本金已正确签出但付晚了，另查迟付利率。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>少签含义</h2>
 <div class="overview"><div><p class="lede">同一笔少签款，法官可能追问工程师当时是否诚实，也可能追问到底少付了多久。先翻到合同版次和利息条款。</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>Where an architect/engineer undercertifies, is the contractor/subcontractor entitled to claim interest?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>少签<span class="gloss" lang="en">Undercertification</span></dt><dd>证书金额低于应签金额，须查差额成因。</dd></div><div><dt>未予签证<span class="gloss" lang="en">Failure to certify</span></dt><dd>旧条款争议在于已经签出一张低额证书是否也算未签。</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.15.1</em>工程已经结束，钱才追上来</h3><p>承包商常指工程师或建筑师故意压低估值。行业低迷、破产风险上升时，签证人尤其怕多付。到实际完工后才集中补款，有真实争议时差额可能更大。按作者观察，承包商常索要这段利息，却少有拿到。</p><details class="excerpt" data-source="1"><summary>查看英文原文 · § 11.15.1</summary><div lang="en"><p>Contractors frequently allege that engineers and architects deliberately undervalue work in interim certificates. The tendency has been to ensure that contractors are not overpaid where there is a recession in the construction industry, which may result in many contractors becoming insolvent. When undercertification occurs, there will often be a catching-up of payments after practical completion, with contractors being paid substantial sums long after the work has been completed. The amounts involved can be much greater where genuine disputes occur which are ultimately resolved. Contractors often claim interest on these late certifications, but rarely receive payment.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.15.2</em>ICE 第五版第 60(6) 条</h3><p>英国不少规则由判例发展，解释分歧会增加成本。这里约定工程师未按第 (2)、(3)、(5) 款签证，或业主未按规定付款，业主须就逾期款付息。争点在“未签证”包含哪些错误。</p><details class="excerpt" data-source="2"><summary>查看英文原文 · § 11.15.2</summary><div lang="en"><p>A great deal of the law as it applies in this country is judge-made. When judges fail to agree, confusion and additional cost is inevitably the result. Take, for example, the alternative ways in which the courts have interpreted clause 60(6) of the ICE 5th Edition. This clause states: In the event of failure by the Engineer to certify or the Employer to make payment in accordance with sub-clauses (2),</p><p>(3) and (5) of this clause the Employer shall pay to the contractor interest on any payment overdue.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.15.3</em>Nash Dredging（苏格兰，1987）</h3><p>Ross 法官看重工程师当时是否真诚相信证书反映应付款。比如对第 12 条索赔先签一笔，进一步考虑后调高，只要出于善意（good faith），最终数值偏低也不等于未签证。</p><details class="excerpt" data-source="3"><summary>查看英文原文 · § 11.15.3</summary><div lang="en"><p>Different judges in recent times have placed more than one interpretation as to what is meant by ‘failure by the Engineer to certify’. In the Scottish case of Nash Dredging v. Kestrel Maritime (1987), Lord Ross stated: Accordingly if it appeared at the end of the day that the sum certified by the engineer was less than ought to have been certified in my opinion the engineer could not be said to have failed to have certified, provided that it had been his honest opinion that the sum certified by him was the amount then due. In other words, there would be no failure to certify if the engineer, for example, issued a certificate concerning, say, a claim under clause 12 and, having given the matter further consideration, later increased the amount certified, provided he acted in good faith. This decision was clear and free from ambiguity.</p></div></details></div>
@@ -421,7 +443,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <div class="reading-block"><h3><em>§ 11.15.11</em>Charles Brand（2001）· 本金可抵销，利息还跑吗？</h3><p>奥克尼群岛 Loth 与 Rapness 渡轮码头用 ICE 第五版。三证共 £280,880 未付。业主称承包商另欠石材供应及服务款，承包商无力偿债，故能抵销。母公司注资恢复偿付能力后，抵销权结束，各方同意并已付本金，承包商再索息。</p><p>承包商援引第 60(6) 条未依约付款，业主则称合法抵销不算未付款。作者指出直接解释该措辞的案例很少。法院认为扣住本金是为另一合同债权提供保障，和因违约扣款有别。业主期间使用了钱，利息继续累积，应付给承包商。</p><details class="excerpt" data-source="11"><summary>查看英文原文 · § 11.15.11</summary><div lang="en"><p>Interest claimed in respect of money set off during a period of insolvency, was the subject matter in the case of Charles Brand Ltd v. Orkney Islands Council (2001). The contract, under which the ICE 5th Edition conditions applied, was for various works relating to new ferry terminals at Loth and Rapness in the Orkney Isles. A sum of £280,880 had been certified by the engineer in three certificates, but not paid by the employer. It was the employer’s case that it was owed money by the contractor in respect of a contract to supply stone and other services. The employer argued that it was entitled to a set-off as the contractor was insolvent. Subsequently, the contractor received an injection of working capital from its parent company. It was agreed by all concerned that, as the contractor was no longer insolvent, the money which had been set off should be, and was in fact, paid. The contractor lodged a claim for interest. A right of set-off existed whilst the contractor was insolvent, but this came to an end following the injection of capital. Clause 60(6) of the contract obliges the employer to pay interest to the contractor should payment not be made in accordance with the terms of the contract. It was the contractor’s case that the employer had failed to make payment as required by the contract and, therefore, payment of interest was due. Understandably, the employer argued that, due to the contractor’s insolvency, a right of set-off arose and therefore there was no question of a failure to make payment. Rather surprisingly, there seem to be few cases which give much guidance as to the meaning of the wording ‘failure to make payment’. The court took the view that the employer was entitled to withhold payment of the principal sum to provide it with security for a debt under a separate contract. It was not a matter of withholding money due to a breach of contract. The interest would, under the circumstances, continue to accrue and as the employer had the use of the money which was withheld, the interest should be paid to the contractor.</p></div></details></div>
 <div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>原书对 ICE 第五版及相近条文的归纳较谨慎，完全漏签、受业主干预或误解合同较可能支持计息。第六、七版把善意少签也纳入。书中讨论的 JCT 虽无同样明文，法院仍可能认可仲裁员从本应签证日起补偿整个资金占用期。</p><details class="excerpt" data-source="12"><summary>查看英文原文 · Summary</summary><div lang="en"><p>The situation with regard to interest on undercertification had been extremely unclear, because of conflicting legal decisions. Where the ICE 5th Edition and similarly worded conditions apply, it would seem that only in the event of a failure to certify at all, or undercertification due to influence by the employer, or a misunderstanding of the contract by the engineer, gives an entitlement to interest. Interest will, however, be recoverable under ICE 6th and 7th Editions, even where undercertification occurs in good faith. Where the JCT conditions apply, courts seem to take the view that an arbitrator has power to award interest from the date the certificate should have been issued. The contract does not make specific provision, but in some legal cases, the court has taken the view that it is equitable to allow the contractor compensation for not having use of the money during the whole period.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>一份合同只明订已签款逾期利息。业主晚付已签的 £60,000，另有 £9,000 估值差在仲裁中获支持。如何列利息？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">如何列利息？</h3><p>一份合同只明订已签款逾期利息。业主晚付已签的 £60,000，另有 £9,000 估值差在仲裁中获支持。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>把 £69,000 都从原付款日计合同息</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>把两笔都从仲裁决定日开始算</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>分列迟付及少签，分别说明起算权源</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 能表达资金占用，但该条只写已签部分。需补足 £9,000 的独立依据。</p><p>B · 裁决日确定部分金额，却会漏掉已经签发的 £60,000 实际迟付期间。查付款流水。</p><p>C · 答对了。前者有明文，后者先看仲裁决定及其他可用依据，别让两笔共享一个未经证明的起点。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -474,6 +496,19 @@ if(location.protocol==='file:'){
  document.querySelectorAll('[data-file]').forEach(a=>a.href=a.dataset.file);
 }
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
 </script>
 </body>
 </html>

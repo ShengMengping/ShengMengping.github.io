@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -398,12 +420,12 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 
 <section id="core" class="teach"><div class="wrap">
 <h2><span class="num">01</span>把第一次异议放回现场日历</h2>
-<figure class="proof11"><figcaption>证据时间轴</figcaption><dl class="track"><div><dt>作业当天</dt><dd>约好双方每日记录并签字，部分地点政府代表缺席。</dd></div><div><dt>提交工单</dt><dd>承包商交表。对方当时无人质疑具体用时，签字栏一直空着。</dd></div><div><dt>结算时</dt><dd>付款方以缺少双方签名拒付部分金额。此时还找得到哪台机械在哪个地点吗？</dd></div></dl></figure>
+<figure class="proof11"><figcaption>证据时间轴</figcaption><dl class="track"><div><dt>作业当天</dt><dd>合同约定双方逐日记录并签字，部分作业点政府代表没有到场。</dd></div><div><dt>承包商递交</dt><dd>单方记录按时送到。查送审登记，把作业日和交表日分开。</dd></div><div><dt>收件与核签</dt><dd>收件时对方没有质疑具体工时，签字栏仍然空着。</dd></div><div><dt>首次异议</dt><dd>到付款阶段政府才以缺少双签抗辩。回想一下，如果当时就指出某台挖机记重了，会留下什么？</dd></div></dl></figure>
 <p>2001 年口蹄疫防控中，JDM Accord 等承担扑杀、掩埋场准备和配套工作，双方约定按记录时间付费。政府要求双签有道理，一方填表，另一方当场制衡。可缺失的恰是政府原拟派出的核时人。</p><p>2004 年审理时，Thornton 法官把重点放在收到表格时有无质疑。按本案事实，政府须拿出有说服力的反证指出具体错误，否则应采纳已交工时。先确认合同允许这项工作按计日工计价，再用本案处理记录争执。见 §11.7.1–3。</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>按时交表、对方缺席又未及时质疑时，缺签本身不足以推翻记录。</p></aside>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>按时交表、对方缺席又未及时质疑时，缺签本身不足以推翻记录。</p></aside>
 <div class="counter11"><h3>只改一个条件</h3><p>仍然没签，但收表当天已书面指出下午两小时与另一地点的记录重叠。 你会维持刚才的判断吗？</p>
 <details><summary>想好后，展开对照</summary><p>工作、计价约定和送达时间都不变。及时提出的具体异议使“当时无人质疑”这一步失去支撑。取两处的原始日志、设备号和调派时间核查，先排除同名或录入错误，再确定有无重复。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>把收件回执和首次异议放进同一个文件夹，异议写到日期、人员或机号和争议时段。</p><p><a href="/posts/signed-daywork-sheets/" data-related="8" data-local="11.8-Signed-Daywork-Sheets.html">延伸题 · 11.8 ↗</a>　工单已签后能否凭效率估计减时，看 11.8。工时表背面另印租赁条件能否纳入合同，见 <a href="/posts/signed-time-sheets/">13.11</a>。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>计日记录</h2>
+<div class="desk11"><h3>回到项目上</h3><p>把收件回执和首次异议放进同一个文件夹，异议写到日期、人员或机号和争议时段。</p><p class="talk11"><b>Contemporaneous records · 同期记录</b><i lang="en">Please identify the hours in dispute and the records supporting your objection.</i>请指明有争议的时段，并提供支持异议的记录。</p><p><a href="/posts/signed-daywork-sheets/" data-related="8" data-local="11.8-Signed-Daywork-Sheets.html">延伸题 · 11.8 ↗</a>　工单已签后能否凭效率估计减时，看 11.8。工时表背面另印租赁条件能否纳入合同，见 <a href="/posts/signed-time-sheets/">13.11</a>。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>计日记录</h2>
 <div class="overview"><div><p class="lede">谁先拿出证据？先把记录送达的时间和对方第一次提出具体异议的时间放在一起。</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>Where a contractor undertakes work which he considers should be paid for on a daywork basis and submits daywork sheets as required under the terms of the contract to the architect/engineer, if the daywork records are not signed by the architect/engineer, how does this affect the contractor’s entitlement to payment?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>计日工<span class="gloss" lang="en">Daywork</span></dt><dd>依合同按实际人工、机械和材料等投入计价。</dd></div><div><dt>举证责任<span class="gloss" lang="en">Onus of proof</span></dt><dd>关注谁需要证明某段记录有错，以及凭什么证明。</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.7.1</em>按时递交后，表格留在了谁手里？</h3><p>大多数范本只在明确情形下允许额外工作按工料计价，并规定报建筑师或工程师核签的期限。承包商按时制表送审，表却迟迟未签。有人只是忘了，也有人对内容有异议。两者都可能只留下同一张空白签名栏。</p><details class="excerpt" data-source="1"><summary>查看英文原文 · § 11.7.1</summary><div lang="en"><p>Most standard forms of contract provide, under clearly defined circumstances, for extra work to be paid for on a time and materials basis, often referred to as ‘daywork’. There is usually a timescale within which the contractor is required to submit the daywork records to the architect/engineer for approval and signing. Contractors regularly complain that they go through the process of producing daywork records and submit them on time to the architect or engineer, only to have them left unsigned. The reasons for a failure on the part of the architect or engineer to sign the daywork records are not always clear. Sometimes it is due to forgetfulness, but it is often due to a disagreement with the information included in the daywork records.</p></div></details></div>
 </div></section>
 </details></div></div><section id="path"><div class="wrap"><h2><span class="num">02</span>现场缺席</h2>
@@ -413,7 +435,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <div class="reading-block"><h3><em>§ 11.7.3</em>Thornton 法官为何接受单方工时表？</h3><p>付款时，政府以没有双签为由拒绝全额支付。法官关注提交时无人质疑工时，因此要求政府证明具体错误。除非拿出有说服力的反证，承包商已交的工时表应获采纳，无须再逐项证明准确性。</p><details class="excerpt" data-source="3"><summary>查看英文原文 · § 11.7.3</summary><div lang="en"><p>When it came to payment, in the absence of daywork records signed by both parties, there was a refusal to make payment in full. It was considered by Judge Thornton that, as there had been no challenge to the time recorded when the timesheets were submitted, the onus was on the Secretary of State to prove that the information included on the timesheets was incorrect. Judge Thornton held that the timesheets submitted by JDM Accord should be allowed to stand without any further proof as to their accuracy, unless the Secretary of State could produce convincing evidence that the information on the timesheets was incorrect.</p></div></details></div>
 <div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>收表后既不签字又不质疑，将来可能要证明错误或照单全额签证。若有异议，收件时就要写清哪天、哪段工时有误。仍谈不拢，再走合同争议解决程序。</p><details class="excerpt" data-source="4"><summary>查看英文原文 · Summary</summary><div lang="en"><p>The case of JDM Accord v. The Secretary of State for the Environment, Food and Rural Affairs (2004) makes it clear that if, having received daywork records from the contractor, the architect or engineer does not sign them, he is at risk of either having to prove at a later stage that the information included in the records is wrong, or certifying them for payment in full. If the architect or engineer challenges the information included in daywork records at the time they are submitted, it is essential for full details to be provided of the hours alleged to be inaccurate. If no agreement can be reached, then the dispute resolution procedure included in the contract may have to be implemented.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>教学假设 · 夜班吊车已获准按计日工结算。表格按时送达，代表缺席未签。次月审价时，对方找到一份同期维修记录，显示同编号吊车当晚在车间。你怎么处理？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">你怎么处理？</h3><p>教学假设 · 夜班吊车已获准按计日工结算。表格按时送达，代表缺席未签。次月审价时，对方找到一份同期维修记录，显示同编号吊车当晚在车间。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>对照机身号、进出场与维修时段</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>沿用原申报量，等下一张签证</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>先按车间登记时长扣除对应工时</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 答对了。这份同期资料值得查。先核是否同一设备、时间有无重叠，才知道是否要调整。</p><p>B · 及时申报有证明力，但眼下出现了具体反证。应趁记录齐全把维修时段核清。</p><p>C · 维修记录比抽象质疑更具体，仍须查编号和进出车间时刻，也要排除预登记。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -466,6 +488,19 @@ if(location.protocol==='file:'){
  document.querySelectorAll('[data-file]').forEach(a=>a.href=a.dataset.file);
 }
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
 </script>
 </body>
 </html>

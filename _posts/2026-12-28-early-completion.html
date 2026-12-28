@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -400,10 +422,10 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <h2><span class="num">01</span>把财务预测和计量日分两行</h2>
 <figure class="proof11"><figcaption>教学演算 · 同价楼层，每层 £40,000</figcaption><dl class="row"><div><dt>资金预测</dt><dd>3 层 × £40,000 ＝ £120,000，供筹资使用。</dd></div><div><dt>估值日记录</dt><dd>5 层 × £40,000 ＝ £200,000，均在截止日前合格完成，差额 £80,000。</dd></div></dl></figure>
 <p>业主的资金安排有依据，承包商也交过现金流预测（cashflow forecast）。但预测反映当时预计需要筹多少钱。要把它当成支付上限，得另有条款让它承担这项功能。</p><p>书中 §11.14.3 所述按期估值看照约做好的工程价值，因此题设下计入五层，再按合同处理以往支付等扣项。反过来只做了两层，也不能按预测签三层。完工证书还有自己的一套实质或实际完工条件，另见第 2 段。</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>按月据实估值时用截止日合格实绩，拿预测去筹款。</p></aside>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>按月据实估值时用截止日合格实绩，拿预测去筹款。</p></aside>
 <div class="counter11"><h3>只改一个条件</h3><p>只把计价机制改为六层整体通过验收才支付该阶段款。 你会维持刚才的判断吗？</p>
 <details><summary>想好后，展开对照</summary><p>仍已妥善做完五层，预算照旧。这回六层里程碑还没达到。查有无分段确认或部分支付文字，再定本期应计，不能直接沿用五层乘单价。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>把月度估值基准日与批准的验收记录并排，标出现金预测上那两层提前量。</p><p><a href="/posts/interim-revaluation/" data-related="12" data-local="11.12-Interim-Revaluation.html">延伸题 · 11.12 ↗</a>　若是上期暂估数量有错，要另列更正。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>完工日期</h2>
+<div class="desk11"><h3>回到项目上</h3><p>把月度估值基准日与批准的验收记录并排，标出现金预测上那两层提前量。</p><p class="talk11"><b>Valuation date · 估值基准日</b><i lang="en">Can we reconcile the forecast with the work accepted by the valuation date?</i>能否把预测与估值日前已验收的工作对一下？</p><p><a href="/posts/interim-revaluation/" data-related="12" data-local="11.12-Interim-Revaluation.html">延伸题 · 11.12 ↗</a>　若是上期暂估数量有错，要另列更正。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>完工日期</h2>
 <div class="overview"><div><p class="lede">原计划下月才完工，工程今天已经达标。要把竣工日期、计价日期与业主的资金计划放在三张不同的表上。</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>When a contractor completes significantly early, may the architect/engineer legitimately delay certification to match the employer’s ability to pay from available cashflow?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>实际完工<span class="gloss" lang="en">Practical completion</span></dt><dd>按所用合同判断达到完工标准的时间。</dd></div><div><dt>节点付款<span class="gloss" lang="en">Milestone payment</span></dt><dd>用约定的工程节点组织资金计划，仍须依合同核实节点。</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.14.1</em>四份范本如何表述工期？</h3><p>JCT 2011 第 2.4 条要求开始工程或区段并有规律地勤勉推进，在有关完工日或之前完成。ICE 第六、七版第 43 条要求在附录规定时间内完成。NEC3 第 30.1 条写明在完工日或以前完成。GC/Works/1 第 34(1) 条要求截至约定的一个或多个日期完成。四者都容许提前。</p><details class="excerpt" data-source="1"><summary>查看英文原文 · § 11.14.1</summary><div lang="en"><p>Most standard forms provide for the contractor completing early.</p><p>• JCT 2011, by clause 2.4, states that the contractor ‘shall begin the construction of the Works or Section and regularly and diligently proceed with the completion of the same on or before the relevant Completion Date’.</p><p>• ICE 6th and 7th Editions, by clause 43, require the contractor to complete the work ‘within the time as stated in the appendix’.</p><p>• The Engineering and Construction Contract (NEC 3), by clause 30.1, states that ‘completion is on or before the completion date’.</p><p>• GC/Works/1, in condition 34(1), refers to completion ‘by the Date or Dates for Completion’. It is clear from all these clauses that the contractor is entitled to finish early.</p></div></details></div>
 </div></section>
 </details></div></div><section id="path"><div class="wrap"><h2><span class="num">02</span>签证时点</h2>
@@ -413,7 +435,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <div class="reading-block"><h3><em>§ 11.14.3</em>超前与滞后都要看实际完成量</h3><p>常用范本通常每月按已妥善完成的价值签证付款。进度超前、落后、预计早完或已经早完，都要按证书或其他估值文件对应日期据实处理。书中列 JCT 2011 第 4.9.2 条、ICE 第六及七版第 48 条、GC/Works/1 第 47 条和 NEC3 第 50 条。</p><p>GC/Works/1 与 JCT 2011 设计施工版还可按里程碑或阶段付款，有助于业主安排资金。FIDIC 第四版第 14.3 条要求提供现金流预测（cashflow forecast）。要据此提前筹资，承包商还须编制匹配阶段付款表的进度计划并按计划实施。</p><details class="excerpt" data-source="3"><summary>查看英文原文 · § 11.14.3</summary><div lang="en"><p>With regard to payment, the standard forms in regular use normally provide for certification and payment of the value of the works executed on a monthly basis. Certificates and payments must therefore be made on this basis, whether or not the contractor is ahead or behind programme and even if he is likely to finish early or has indeed already completed.</p><p>For example:</p><p>• JCT 2011, clause 4.9.2;</p><p>• ICE 6th and 7th Editions, clause 48;</p><p>• GC/Works/1, condition 47;</p><p>• Engineering and Construction Contract (NEC 3), clause 50. All provide for certification and payment of work properly carried out at the date of the certificate or other method of stating the value of work. Some standard forms, such as GC/Works/1 and JCT 2011 Design and Build, provide for milestone or stage payments. None of these provisions relate in any way to the employer’s ability to pay. The advantage of provisions for milestone or stage payments is that the employer is able to manage his cashflow in a more structured manner. FIDIC 4th Edition, in clause 14.3, attempts to address this problem by requiring the contractor to produce a cashflow forecast. This allows the employer to plan his cashflow in advance, on the assumption that a programme is produced by the contractor to complement the stage payment schedule and that the contractor adheres to his programme.</p></div></details></div>
 <div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>多数范本允许按期或提前完成，按已妥善完成的工作签付。书中所列安排没有授权建筑师或工程师为配合业主资金能力而压低估值或推迟签证。</p><details class="excerpt" data-source="4"><summary>查看英文原文 · Summary</summary><div lang="en"><p>Most standard forms of contract provide for completion of work on or before the completion date written into the contract. The payment provisions require certification and payment of work properly executed. There is no facility for the architect or engineer to reduce the value of amounts to be certified or delay certification to suit the employer’s ability to pay.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>教学假设 · 某项目按月实测，季度预测写本月安装 90 件。月底前验收 76 件，另 14 件次月才装。计量日未调整，应怎样报？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">计量日未调整，应怎样报？</h3><p>教学假设 · 某项目按月实测，季度预测写本月安装 90 件。月底前验收 76 件，另 14 件次月才装。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>本月列 76 件，余量进次月台账</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>按原定 90 件报量并附下月计划</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>本月按季度预算折算平均件数</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 答对了。按截止日核量，预测差额留在资金计划。次月再查余项是否合格。</p><p>B · 计划能讲清产量目标，仍欠本月截止前那 14 件的实际完成证据。</p><p>C · 平均数适合平滑资金预测，缺少把它当作已完工程的计量约定。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -466,6 +488,19 @@ if(location.protocol==='file:'){
  document.querySelectorAll('[data-file]').forEach(a=>a.href=a.dataset.file);
 }
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
 </script>
 </body>
 </html>

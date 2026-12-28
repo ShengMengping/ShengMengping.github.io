@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -397,13 +419,13 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 </div><a class="refs" href="#directory">全章目录 ↓</a></div></nav>
 
 <section id="core" class="teach"><div class="wrap">
-<h2><span class="num">01</span>从计划停工日倒着排</h2>
+<h2><span class="num">01</span>从吊车准备撤离的那天倒着数</h2>
 <figure class="proof11"><figcaption>按书中英国制度复盘 · 先确认适用范围</figcaption><dl class="track"><div><dt>最终付款日</dt><dd>查到期金额、到账流水和有效通知。单有申请日还排不出停工日。</dd></div><div><dt>预告送达</dt><dd>明确暂停意图和欠付理由。书中讨论的法定路径至少提前七天，催款函要看内容。</dd></div><div><dt>预告期届满</dt><dd>再查有无付清。仍欠款才按适用条件暂停，付清则该暂停权结束。</dd></div></dl></figure>
 <p>分包的理由很实际，再派一个班就多垫一天钱。付款人也有理由问，哪封信告诉过他何时会停、因何而停？按题设，三封催款信都没有给出暂停意图，直接撤机很难用这条路径解释。</p><p>照 §11.6.2–4 核程序。书中 JCT 2011 第 4.14 条还要求通知业主并抄送建筑师或合同管理员。Elvin 案谈的是自住住宅例外下严重拒付对继续履行的影响，不能拿来跳过这里的预告。</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>欠款给了你启动暂停程序的理由，暂停日还要从有效预告和届时欠款状态推算。</p></aside>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>欠款给了你启动暂停程序的理由，暂停日还要从有效预告和届时欠款状态推算。</p></aside>
 <div class="counter11"><h3>只改一个条件</h3><p>只把实际到账改为预告期内足额收到。 你会维持刚才的判断吗？</p>
 <details><summary>想好后，展开对照</summary><p>通知措辞、合同和原迟付不变。支撑继续暂停的欠款已消失。记下到账时刻，安排复工，并另留已发生的合理成本凭证。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>把最终付款日、暂停信送达回执和复查余额的时间写入同一张台账。</p><p><a href="/posts/withholding-documents/" data-related="23" data-local="11.23-Withholding-Documents.html">延伸题 · 11.23 ↗</a>　若只想暂缓交竣工资料，单独判断能否暂停部分义务。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>停工条件</h2>
+<div class="desk11"><h3>回到项目上</h3><p>把最终付款日、暂停信送达回执和复查余额的时间写入同一张台账。</p><p class="talk11"><b>Notice of intention to suspend · 拟暂停履约通知</b><i lang="en">Which unpaid sum is identified in the suspension notice?</i>暂停通知指明的是哪一笔欠款？</p><p><a href="/posts/withholding-documents/" data-related="23" data-local="11.23-Withholding-Documents.html">延伸题 · 11.23 ↗</a>　若只想暂缓交竣工资料，单独判断能否暂停部分义务。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>停工条件</h2>
 <div class="overview"><div><p class="lede">先分清暂停履约和结束合同。欠款数额相同，发了什么通知、合同是否受法例保护，都会改变结果。</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>Can a contractor/subcontractor legitimately walk off site if payment is not made when due?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>暂停履约<span class="gloss" lang="en">Suspension</span></dt><dd>合同仍在，符合条件时可暂时停止部分或全部义务。</dd></div><div><dt>终止合同<span class="gloss" lang="en">Termination</span></dt><dd>须另找终止依据。法院可能认可一方接受对方的毁约行为而结束合同。</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.6.1</em>适用范围先于天数</h3><p>书中从英国《1996 年住房拨款、建筑与重建法》讲起。按其叙述，1998 年 5 月 1 日后订立、符合法定定义的施工合同才进入这套停工制度。先核对工程性质和除外情形。</p><details class="excerpt" data-source="1"><summary>查看英文原文 · § 11.6.1</summary><div lang="en"><p>The law concerning a contractor/subcontractor’s rights to suspend work for non-payment is incorporated in the Housing Grants, Construction and Regeneration Act 1996. The Act applies to contracts entered into after 1 May 1998 and only applies to construction contracts as defined in the Act.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.6.2</em>第 112 条的三道门槛</h3><p>按原书引述的旧条文，到最终付款日（final date for payment）仍未付清到期款，且没有有效的扣款通知（notice to withhold payment），收款人可保留其他救济，向欠款方行使暂停权。</p><p>须至少提前七天告知暂停意图和具体理由。违约方付清到期款，暂停权随即终止。先把付款日、通知送达日与实际停工日分别标出。</p><details class="excerpt" data-source="2"><summary>查看英文原文 · § 11.6.2</summary><div lang="en"><p>Under the Act there is a right to suspend work for non-payment under section 112, which states:</p><p>(1) Where a sum due under a construction contract is not paid in full by the final date for payment and no effective notice to withhold payment has been given, the person to whom the sum is due has the right (without prejudice to any other right or remedy) to suspend performance of his obligations under the contract with the party by whom payment ought to have been made (the party in default).</p><p>(2) The right may not be exercised without first giving to the party in default at least seven days’ notice of an intention to suspend performance, stating the ground or grounds on which it is intended to suspend performance.</p><p>(3) The right to suspend performance ceases when the party in default makes payment of the amount due in full.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.6.3</em>修法后，能只停一部分吗？</h3><p>2009 年修法将暂停范围明确为任一或全部合同义务。修订后第 112(3A) 条允许追偿因行使暂停权而合理发生的成本和费用，金额也须合理。</p><details class="excerpt" data-source="3"><summary>查看英文原文 · § 11.6.3</summary><div lang="en"><p>The Local Democracy, Economic Development and Construction Act 2008, which amends the Housing Grants, Construction and Regeneration Act 1996, in section 112(1) indicates that the contractor’s and subcontractor’s right of suspension for non-payment extends to any or all of the obligations under the contract. Section 112(3A) provides for the recovery of a reasonable amount of costs and expenses reasonably incurred as a result of exercising the right of suspension.</p></div></details></div>
@@ -418,7 +440,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <div class="reading-block"><h3><em>§ 11.6.8</em>Elvin 案 · 住宅翻修欠了约 £40,000</h3><p>2003 年 Noble 夫妇自住房大修属住宅自住人例外。Elvin 因欠款停工，业主反指撤场构成毁约，又说一般欠付不足以结束合同。</p><p>法官认为拒付到期大额款项，尤其威胁今后不再付款，可能达到毁约程度。本案撤场由业主拒付引发，行为本身不构成承包商毁约，承包商胜诉。此案说明终止的可能性，不能据此推导普遍的临时停工权。</p><details class="excerpt" data-source="8"><summary>查看英文原文 · § 11.6.8</summary><div lang="en"><p>The case of C.J. Elvin Building Service Ltd v. Peter &amp; Alexa Noble (2003) also involved the suspension of work. A dispute arose concerning non-payment in respect of a contract to carry out extensive work at the home of Mr and Mrs Noble. The contract was not covered by the Act, as it involved undertaking work for a residential occupier. It seems, at the stage where the case came before the court, C.J. Elvin was owed in the region of £40,000. Work had been stopped due to non-payment. Mr and Mrs Noble argued that the stopping of work constituted a repudiatory breach and that non-payment by an employer is not generally a breach which will enable the contractor to treat the contract as ended. The judge held that the refusal to pay money which is due, particularly if it is a sizeable amount, or a threat not to pay any more, could amount to a repudiatory breach.</p><p>It was held that Elvin leaving the site had been triggered by Mr and Mrs Noble’s non-payment and could not therefore in itself be repudiatory. The court found in favour of the contractor. This case is another example of non-payment providing a right of termination of the contract, but not unless covered by the Construction Act, an entitlement to temporarily suspend the work.</p></div></details></div>
 <div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>原法提供停工和相应工期保护，未普遍补偿损失费用；JCT 2005 有专门安排。JCT 2011 和修法涉及合理费用，修法还涵盖部分停履。法例以外须另查合同及违约严重程度。</p><details class="excerpt" data-source="9"><summary>查看英文原文 · Summary</summary><div lang="en"><p>The Housing Grants, Construction and Regeneration Act 1996 provides for a contractor or subcontractor to suspend work for non-payment in respect of contracts classified by the Act as construction contracts. There is an entitlement to an extension of time in respect of the delay caused by the suspension. No provision is included in the Act for the recovery of loss and expense. Some contracts, such as JCT 2005, make specific provision for the recovery of loss and expense which is incurred as a result of a suspension of work. JCT 2011 provides for the recovery of reasonable costs and expenses resulting from the suspension. The Local Democracy, Economic Development and Construction Contract Act 2009, which amends the Housing Grants, Construction and Regeneration Act 1996, in section 112(1) indicates that the contractor’s and subcontractor’s right of suspension for non-payment extends to any or all of the obligations under the contract. Section 112(3A) provides for the recovery of a reasonable amount of costs and expenses reasonably incurred as a result of exercising the right of suspension. Where the provisions of the Construction Act do not apply, there is no right at common law for a contractor or subcontractor to suspend work on a temporary basis as a result of non-payment. However, it may give rise to an entitlement to terminate the contract, if it can be shown to be a repudiation of the contract.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>假设书中 JCT 2011 付款与暂停条件适用。债务届期未清，正式预告刚有效送达，班组明天要转场。你会怎么安排？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">你会怎么安排？</h3><p>假设书中 JCT 2011 付款与暂停条件适用。债务届期未清，正式预告刚有效送达，班组明天要转场。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>从第一次普通催款日起倒排转场</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>先把转场写成合同终止再谈复工</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>按预告期排候补计划，届满前复查</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 催款日期有助证明迟付，若没说拟暂停和理由，不能据它启动这一段时钟。</p><p>B · 终止需要另一项依据，题目只给了暂停的事实。应查终止事由及专门程序。</p><p>C · 答对了。给班组留出调度时间，同时核实七天预告、抄送与最新到账，才能决定能否暂停。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -471,6 +493,19 @@ if(location.protocol==='file:'){
  document.querySelectorAll('[data-file]').forEach(a=>a.href=a.dataset.file);
 }
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
 </script>
 </body>
 </html>

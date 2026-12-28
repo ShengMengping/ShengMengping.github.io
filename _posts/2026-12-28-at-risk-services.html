@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -397,13 +419,13 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 </div><a class="refs" href="#directory">全章目录 ↓</a></div></nav>
 
 <section id="core" class="teach"><div class="wrap">
-<h2><span class="num">01</span>按出图日期重排账单</h2>
+<h2><span class="num">01</span>给每张图找一份追加委托</h2>
 <figure class="proof11"><figcaption>设计委托时间轴 · 找到合意发生的节点</figcaption><dl class="track"><div><dt>1994 年 4 月起</dt><dd>双方承认初期由建筑师承担项目不成的风险。早期投入人力有记录。</dd></div><div><dt>1994 年 9 月 1 日</dt><dd>法院认定双方到这时已形成有约束力的合同。把图纸在此日切成两组。</dd></div><div><dt>1996 年 8 月前后</dt><dd>项目历经多轮工作，回查会面与指令。双方缺会议笔记。</dd></div><div><dt>1999 年 3 月</dt><dd>方案最终没有落实，建筑师开票 £240,000，客户连金额和差旅用途也质疑。</dd></div></dl></figure>
 <p>客户强调当初明说要冒险，项目又没建成。建筑师最能说明问题的是，客户后来还让他重新设计、追加不同物业的任务，并主张双方已谈妥收费。仅靠花销变大，难以圈出双方同意的那一天。</p><p>John Uff 法官把 1994 年 9 月 1 日作为合同成立日，此前工作自担风险，此后有报酬请求基础。客户说法官凭空挑日子，上诉法院未发现推翻依据。能取酬之后，£240,000 中哪些有依据仍要核。参看 §11.27.2–5。</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>风险服务从何时转为收费，要找双方同意转段的证据，累计工时只能帮你算价。</p></aside>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>风险服务从何时转为收费，要找双方同意转段的证据，累计工时只能帮你算价。</p></aside>
 <div class="counter11"><h3>只改一个条件</h3><p>只加一份客户签回的委托函，约定首次五星改图指令发出后按时计费。 你会维持刚才的判断吗？</p>
 <details><summary>想好后，展开对照</summary><p>设计内容、投入及项目取消都不变。现在有双方约定的切点，查第一份符合描述的指令日期。此前四星草图与此后新增任务仍要分别核范围。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>发出下一张图前，书面列出免费阶段最后一项成果、正式服务起点、授权人和收费办法。</p><p><a href="/posts/bank-and-trade-references/" data-related="30" data-local="11.30-Bank-and-Trade-References.html">延伸题 · 11.30 ↗</a>　要把商业期望变成开工条件，也得把它写进双方接受的文件。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>风险委托</h2>
+<div class="desk11"><h3>回到项目上</h3><p>发出下一张图前，书面列出免费阶段最后一项成果、正式服务起点、授权人和收费办法。</p><p class="talk11"><b>Services at risk · 自担风险的服务</b><i lang="en">Please confirm the date from which the additional design work is chargeable.</i>请确认额外设计工作从哪一天开始收费。</p><p><a href="/posts/bank-and-trade-references/" data-related="30" data-local="11.30-Bank-and-Trade-References.html">延伸题 · 11.30 ↗</a>　要把商业期望变成开工条件，也得把它写进双方接受的文件。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>风险委托</h2>
 <div class="overview"><div><p class="lede">最初的草图发展成四项设计，还有助手工资和差旅。哪一份证据能说明从某天起，客户已经接受有偿委托？</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>Architects, engineers and quantity surveyors are often required to provide services to commercial organisations at risk. In the absence of a specific undertaking to work indefinitely without fee, is a stage reached when a right to payment for services arises?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>风险服务<span class="gloss" lang="en">At risk</span></dt><dd>按最初安排，项目推进才收费，落空则自行承担。</dd></div><div><dt>有约束力的合同<span class="gloss" lang="en">Binding contract</span></dt><dd>后续委托能否成立，要看双方具体交流和行为。</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.27.1</em>原本只想投几天</h3><p>建筑师、工程师和工料测量师常先为商业客户承担风险，项目成才有报酬。起初会估工时、资源和潜在损失，进程拖长后投入大超预期。若项目取消，客户常援引最初安排拒付。</p><details class="excerpt" data-source="1"><summary>查看英文原文 · § 11.27.1</summary><div lang="en"><p>The majority of architects, engineers and quantity surveyors engaged by commercial organizations have at one time or another undertaken to provide services on a risk basis. If the project goes ahead, then payment is forthcoming; if not, it is a matter of leaving empty-handed. When the arrangement is entered into, some thought is usually given as to how much resource will be used and the likely sums of money which are at risk. It is common for the process to drag on with a much greater input being involved than anticipated, leaving substantial losses to be borne in the absence of the project proceeding. Employers rarely respond in a positive way to requests for some form of payment, as they usually draw attention to the original arrangement that the work was provided on a risk basis.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.27.2</em>Latchin 案（2003）· 一家酒店变成四项设计</h3><p>建筑师主张早期风险阶段已经结束，后来客户承诺付费。突尼斯项目涉及 Villa France 原酒店翻新至四星的草图和设计研究、提升至五星的再设计、旧网球俱乐部改公寓、私人别墅绘图。</p><details class="excerpt" data-source="2"><summary>查看英文原文 · § 11.27.2</summary><div lang="en"><p>Occasionally, it is argued that the arrangement for work to be undertaken on a risk basis came to an end at some stage, and thereafter there was an undertaking to make payment. This was the argument used by an architect in the case of Dinka Letchin Associates v General Mediterranean Holkins SA (2003). Mr Latchin, the architect, produced designs in connection with four projects in Tunisia. The first involved producing sketches and design studies for refurbishing an existing hotel, Villa France, to bring it up to a four-star standard. A further project involved upgrading the design to enable the hotel to be given a five-star classification. The development of the Old Tennis Club into apartments represented another project. A final scheme involved the production of drawings for a private villa.</p></div></details></div>
 </div></section>
@@ -415,7 +437,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <div class="reading-block"><h3><em>§ 11.27.5</em>法院选定 1994 年 9 月 1 日</h3><p>John Uff 法官认定该日双方已缔结有约束力的合同，之前工作属自担风险，之后有权取酬。被告上诉称法官凭空挑了日期，上诉法院没有发现推翻原判的依据。</p><details class="excerpt" data-source="5"><summary>查看英文原文 · § 11.27.5</summary><div lang="en"><p>Recorder Mr John Uff held that the parties did in fact enter into a binding contract on 1 September 1994 and therefore Mr Latchin was entitled to receive payment. Any work undertaken prior to this date was held to be on a risk basis. The decision was the subject of an appeal. It was argued on behalf of the defendant that Recorder Uff, in deciding that work undertaken after 1 September 1994 should be paid for, had merely plucked a date out of the air. The appeal was unsuccessful, as the Court of Appeal held there were no grounds for finding fault with Recorder Uff’s judgment.</p></div></details></div>
 <div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>作者认为，私人项目早期风险服务很普遍，也让许多方案有机会启动，却常未谈清做到哪里。没有统一的免费截止日。双方宜书面界定风险范围，阶段结束还需新工作时发函说明转入付费，并书面列明和议定收费基础。</p><details class="excerpt" data-source="6"><summary>查看英文原文 · Summary</summary><div lang="en"><p>As most architects, engineers and quantity surveyors who provide services in the private sector are well aware, it is part of the culture in the construction industry for work to be undertaken on a risk basis. Without this type of service, many schemes would probably never get under way. There is often no firm agreement as to the extent of the risk services to be provided. There is no hard and fast rule as to when the risk services come to an end and an entitlement to payment begins. For the benefit of both parties to such an agreement, it is essential, if disappointment and sometimes expensive legal actions are to be avoided, for the extent of the risk work to be properly defined and set out in writing. If a time arrives when the at risk agreement comes to an end and further work is required which will be the subject of payment, it is important, to ensure there is no misunderstanding, for a letter to be sent to the employer explaining the situation. It is also essential for the basis of the charges to be properly set out in writing and agreed.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>教学假设 · 勘察顾问说免费做一次桌面研究，客户后来发邮件确认按报价另做两孔钻探。融资告吹，客户说没动工就不付。你先整哪张账？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">你先整哪张账？</h3><p>教学假设 · 勘察顾问说免费做一次桌面研究，客户后来发邮件确认按报价另做两孔钻探。融资告吹，客户说没动工就不付。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>按委托邮件和钻孔记录分开计费</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>从第一天工时起按钻孔报价折算</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>把勘察报酬挂到项目取得融资时</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 答对了。两孔有新增收费委托，先核授权、报价和完成量。初次研究仍按原约处理。</p><p>B · 早期工时能证明投入，两孔的委托没有追溯改写桌面研究的价格。先分段。</p><p>C · 融资解释取消原因，但尚缺钻探款以融资成功为条件的约定。请核正式委托。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -468,6 +490,19 @@ if(location.protocol==='file:'){
  document.querySelectorAll('[data-file]').forEach(a=>a.href=a.dataset.file);
 }
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
 </script>
 </body>
 </html>

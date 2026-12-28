@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -397,13 +419,13 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 </div><a class="refs" href="#directory">全章目录 ↓</a></div></nav>
 
 <section id="core" class="teach"><div class="wrap">
-<h2><span class="num">01</span>把同意时的库存和换厂周期放在一起</h2>
+<h2><span class="num">01</span>库存能撑到另一家交货吗？</h2>
 <figure class="proof11"><figcaption>经济胁迫 · 因果链</figcaption><dl class="track"><div><dt>六个月前</dt><dd>车厂预告新车型将更换供货商。旧车型尚有剩余供货期，供应商要求涨价。</dd></div><div><dt>谈判当时</dt><dd>既有供应面临中断，库存只够 24 小时。问替代供货能否赶上生产线。</dd></div><div><dt>同意之后</dt><dd>查信件能否把停供威胁、实际选择和接受加价连成一条线。</dd></div></dl></figure>
 <p>供应商失去后续订单，争取改善余下交易价格在商业上不难理解。车厂要追回差额，必须解释是什么让正常议价变成了被迫同意。</p><p>Opel 案的谈判信件显示，不同意就停止既有供应的威胁促成了同意。库存只剩一天，车厂没有现实替代，法院允许追回差额。Kolmar 案里也无法及时换货源。回看 §11.19.5–7，分别找不当压力和因果证据。</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>经济胁迫要能证明不当压力使当事人当时没有现实选择，并因此接受新条件。</p></aside>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>经济胁迫要能证明不当压力使当事人当时没有现实选择，并因此接受新条件。</p></aside>
 <div class="counter11"><h3>只改一个条件</h3><p>只把库存从 24 小时增加到足够合格替代厂交首批货。 你会维持刚才的判断吗？</p>
 <details><summary>想好后，展开对照</summary><p>威胁和涨幅不变，缺少出路这一步变弱。仍查替代厂当日的产能、认证和实际运输能力，纸面有报价未必来得及交货。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>把加价邮件到达时刻、库存可用小时及替代供应商最早交货承诺放在一页。</p><p><a href="/posts/full-and-final-settlement/" data-related="10" data-local="11.10-Full-and-Final-Settlement.html">延伸题 · 11.10 ↗</a>　若压力来自少付已到期的尾款，再查结清协议。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>商业压力</h2>
+<div class="desk11"><h3>回到项目上</h3><p>把加价邮件到达时刻、库存可用小时及替代供应商最早交货承诺放在一页。</p><p class="talk11"><b>Practical alternative · 现实可行的替代办法</b><i lang="en">What was the earliest confirmed delivery from another supplier?</i>另一家供应商当时确认的最早交货日是哪天？</p><p><a href="/posts/full-and-final-settlement/" data-related="10" data-local="11.10-Full-and-Final-Settlement.html">延伸题 · 11.10 ↗</a>　若压力来自少付已到期的尾款，再查结清协议。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>商业压力</h2>
 <div class="overview"><div><p class="lede">谈判很艰难，和只剩一天库存、对方威胁立即断供，法院会看哪些不同的证据？</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>Where agreement is reached whereby one party to a construction contract agrees to pay the other a sum of money, can the paying party refuse to make the payment on the grounds that he was financially coerced into the agreement? What is meant by economic duress?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>经济胁迫<span class="gloss" lang="en">Economic duress</span></dt><dd>核对压力是否不正当、是否导致同意。</dd></div><div><dt>现实替代选择<span class="gloss" lang="en">Practical alternative</span></dt><dd>当时能否找到替代供应、替换队伍或其他实际出路？</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.19.1</em>少收的情形 · D &amp; C Builders（1966）</h3><p>小承包商已完工，付款人却把接受低于应得的余额作为放款条件。承包商因缺钱屈从。原书认为这种受胁迫的和解有可能撤销，承包商仍可追应得金额。</p><details class="excerpt" data-source="1"><summary>查看英文原文 · § 11.19.1</summary><div lang="en"><p>If an agreement is reached under duress in the form of economic pressure, it is possible to have the agreement set aside. This could occur where a small contractor has completed the work and is promised payment of a final balance only if he accepts a sum which is less than his due entitlement. As the contractor is short of money, he accepts the offer. Such an agreement is unlikely to be enforceable, leaving the contractor to demand payment of his due entitlement, which was the situation in D &amp; C Builders Ltd v. Rees (1966).</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.19.2</em>多付也可能受迫</h3><p>固定价分包知道总包找不到替代人选，借机迫使其答应额外付款。作者认为在这种情况下，额外承诺也可能难以执行。</p><details class="excerpt" data-source="2"><summary>查看英文原文 · § 11.19.2</summary><div lang="en"><p>The case of economic pressure could also be used to secure agreement to a payment in excess of the due entitlement. A subcontractor who has a fixed-price contract may coerce the main contractor into agreeing to make additional payments where it was impossible to secure a replacement subcontractor. An agreement reached under these circumstances is unlikely to be enforceable.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.19.3</em>Williams v. Roffey（1990）· 加价承诺为何有效？</h3><p>公寓翻新木工分包报价过低，中途资金困难，要求加价否则停工。总包认为换人完成费用更高，答应追加。法院认定总包保留原班服务、节省另聘成本，获得实际利益。作者觉得出乎意料，但法官认为事实不足以证明经济胁迫，承诺有效。</p><details class="excerpt" data-source="3"><summary>查看英文原文 · § 11.19.3</summary><div lang="en"><p>The courts will not always hold that an agreement which is secured under financial pressure is unenforceable. In the case of Williams v. Roffey Bros &amp; Nicholls (Contractors) Ltd (1990), a subcontractor underpriced the carpentry work in connection with the refurbishment of a block of flats. Part way through the work, the subcontractor got into financial difficulties and threatened to stop work unless the contractor agreed to increase the contract prices. The contractor considered that, if the subcontractor stopped work, it would cost considerably more to engage a replacement and therefore agreed to an extra payment. The court held that the agreement was binding, as the contractor derived the benefit of retaining the subcontractor’s services and thus avoided paying more to have the work completed. This seems a strange decision, but the judge, who is the only person whose opinion is relevant, considered the facts did not demonstrate economic duress.</p></div></details></div>
@@ -418,7 +440,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <div class="reading-block"><h3><em>§ 11.19.8</em>衰退期的“共担痛苦”</h3><p>作者还举总包以分担损失（pain-sharing）要求降价，或以将来另找分包和供应商施压的情形。若能证明受不正当压力而别无出路，事后可能要求补偿。书中提醒，当场未抗议，也不能仅据此认定付款自愿。</p><details class="excerpt" data-source="8"><summary>查看英文原文 · § 11.19.8</summary><div lang="en"><p>It is not uncommon, where recessionary forces are at work, for contractors to put pressure on their subcontractors or suppliers to reduce prices in the name of pain-sharing, or the issue of threats to seek alternative subcontractors or suppliers for future contracts. Where subcontractors and suppliers submit to such threats, they would be fully entitled to seek recompense at a later stage, on the basis that they had no alternative to submitting to the financial pressure being applied. It is not necessary to protest at the time the threats are made and it doesn’t mean that the payments made as a result of the coercion were made voluntarily.</p></div></details></div>
 <div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>商业议价常伴财务压力。原书要求识别不正当手段，如威胁违约、拒绝收尾或停止供货，并证明受压方当时没有可行替代，只得接受。案情不同，结果也会不同。</p><details class="excerpt" data-source="9"><summary>查看英文原文 · Summary</summary><div lang="en"><p>Courts will not enforce an agreement which has been reached by coercion using financial pressure. However, financial pressure in itself is not sufficient to have the agreement set aside. It is recognised that parties are constantly bargaining and haggling, which is all part of the hurly-burly of commercial negotiating. The financial pressure must be illegitimate, by being accompanied by a threat to breach the contract, for example not finishing off the work or refusing to continue supplying goods. The injured party must also be able to demonstrate that there was no practicable alternative but to submit to the financial pressure.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>教学假设 · 唯一吊装队要求提高原定价格才肯完成最后一吊。现场签了单却没写抗议，次日希望追回。补什么资料最重要？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">补什么资料最重要？</h3><p>教学假设 · 唯一吊装队要求提高原定价格才肯完成最后一吊。现场签了单却没写抗议，次日希望追回。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>以签单时未写保留作为自愿成交依据</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>保留拒吊原话和当日可替代吊装窗口</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>用投标时吊装成本证明临时涨幅过高</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 签名有证明力，还须核对现场有无别的出路，以及签名前刚发生什么。</p><p>B · 答对了。核对原义务、威胁及是否来得及换人。未当场抗议值得解释，仍可用其他同期材料查明。</p><p>C · 成本帮助量差价，仍缺迫使同意的手段和替代方案证据。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -471,6 +493,19 @@ if(location.protocol==='file:'){
  document.querySelectorAll('[data-file]').forEach(a=>a.href=a.dataset.file);
 }
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
 </script>
 </body>
 </html>

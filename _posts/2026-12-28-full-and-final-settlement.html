@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -400,10 +422,10 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <h2><span class="num">01</span>先把信封里外的动作配成一对</h2>
 <figure class="proof11"><figcaption>和解与清偿 · Accord and satisfaction</figcaption><dl class="row"><div><dt>付款人的动作</dt><dd>计入自己认为合理的变更和延误金额，寄票附全部结清条件。部分变更价格仍有争议。</dd></div><div><dt>收款人的动作</dt><dd>律师明确表示只收部分款，并继续起诉。兑现能说明收钱，双方是否交换让步另找证据。</dd></div></dl></figure>
 <p>从付款人看，寄票时已写清条件，对方用掉钱似乎就选了这笔交易。但接受行为要连同回函读，还要查这次少收换回了什么有价值的对价（consideration）。</p><p>Newton Moor 中，法院没有从信、支票与收款中找到相应利益，未认定成立和解清偿。Stour Valley 也允许已书面拒绝结清条件、又存入支票的人追余额。看 §11.10.6–7，尤其留意当时是否真的谈过交换。</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>判断余额有没有放弃，要把结清要约、接受行为和换来的实际利益一起读。</p></aside>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>判断余额有没有放弃，要把结清要约、接受行为和换来的实际利益一起读。</p></aside>
 <div class="counter11"><h3>只改一个条件</h3><p>只把付款条件改为双方商定以提前两个月付款换取减额。 你会维持刚才的判断吗？</p>
 <details><summary>想好后，展开对照</summary><p>支票金额和工程账不变。收款人这次多了提前取得资金的利益。核实提前付款是否确已履行，连同合意范围审查，不能沿用单方重算时缺少对价的理由。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>存票前找附函里的 full and final settlement，保留明确说明只作部分收款的回函和发送时间。</p><p><a href="/posts/economic-duress/" data-related="19" data-local="11.19-Economic-Duress.html">延伸题 · 11.19 ↗</a>　若签结清书是迫于断供威胁，再查同意过程。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>结清条件</h2>
+<div class="desk11"><h3>回到项目上</h3><p>存票前找附函里的 full and final settlement，保留明确说明只作部分收款的回函和发送时间。</p><p class="talk11"><b>Part payment · 部分付款</b><i lang="en">We acknowledge receipt as part payment and reserve our claim for the balance.</i>我方确认收到部分款项，并保留追讨余额的权利。</p><p><a href="/posts/economic-duress/" data-related="19" data-local="11.19-Economic-Duress.html">延伸题 · 11.19 ↗</a>　若签结清书是迫于断供威胁，再查同意过程。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>结清条件</h2>
 <div class="overview"><div><p class="lede">支票背后的信、兑现前后的回复、付款人让出了什么，都可能比“全部及最终结清”几个字更重要。</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>Can a debtor enforce acceptance of a lesser sum in full and final settlement?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>全部及最终结清<span class="gloss" lang="en">Full and final settlement</span></dt><dd>先读清拟结束的索赔范围，再查对方是否真正接受。</dd></div><div><dt>和解与清偿<span class="gloss" lang="en">Accord and satisfaction</span></dt><dd>核对双方合意及支持减额安排的对价（consideration）。</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.10.1</em>少付一笔，要求结清全部</h3><p>债务人常以支付低于欠款的金额施压。有人要求先签减额结清书，有人直接寄来注明全额结清的小额支票。</p><details class="excerpt" data-source="1"><summary>查看英文原文 · § 11.10.1</summary><div lang="en"><p>Pressure is often applied by a debtor trying to reduce the amount he owes by making an offer to pay a sum which is less than the amount due. The methods involved vary, from requiring the creditor to sign an agreement ‘in full and final settlement’, made out in a lesser amount than the amount owed, to sending a cheque for the lesser amount, stated to be ‘in full and final settlement’.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.10.2</em>为什么承包商会签？</h3><p>总包或分包商常被要求确认最终结算和索赔余额全部结清，不签就不放款。即便认为应得更多，也可能因急需现金而签名。</p><details class="excerpt" data-source="2"><summary>查看英文原文 · § 11.10.2</summary><div lang="en"><p>It is common procedure for contractors and subcontractors to be expected to sign a statement to the effect that they agree to payment of the balance due on the final account and claim on a ‘full and final settlement’ basis. Frequently, the contractor or subcontractor is informed that payment will not be made unless the form is signed. The contractor or subcontractor often signs, as he needs the money, even though he considers a greater entitlement is due.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.10.3</em>提前付款有什么不同？</h3><p>按原书对既定债权的讨论，少收必须换得实际利益。比如比合同日期提前收到约定的小额款，提前付款可构成对价。接受这样的安排后不能再追余款。没有这类对价的单纯让步不具约束力。</p><details class="excerpt" data-source="3"><summary>查看英文原文 · § 11.10.3</summary><div lang="en"><p>Where one party, i.e. the contractor or subcontractor, agrees to a sum which is considerably less than his due entitlement, there must be consideration for the agreement to take a lesser sum. In other words, the contractor or subcontractor must have received some benefit. For example, if the payment were to be made earlier than contractually required, then early payment would amount to consideration for payment of the lesser sum. If the early payment is accepted, the contractor or subcontractor would then have no claim to the balance. This is sometimes referred to as ‘accord and satisfaction’. If an agreement is purportedly made whereby the contractor or subcontractor agrees to forego part of his entitlement in the absence of any such consideration, the agreement will not be binding.</p></div></details></div>
@@ -420,7 +442,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <div class="reading-block"><h3><em>§ 11.10.10</em>Hurst（2004）· 谁知道变更也算在内？</h3><p>上诉法院批评施工管理方 Mace 明知款项包含变更，却任由不知情的分包商与客户签署结清协议。法院认定行为有违良知，因单方错误（unilateral mistake）更正协议，另认定 Hurst 的项目经理没有订立最终结清协议所需授权。</p><details class="excerpt" data-source="10"><summary>查看英文原文 · § 11.10.10</summary><div lang="en"><p>In its decision in Hurst Stores &amp; Interiors Ltd v. ML Property Ltd (2004), the Court of Appeal criticised construction managers Mace for allowing a subcontractor to enter into a ‘full and final settlement’ agreement with the client without the subcontractor understanding the implications. The subcontractor had not known that the settlement payment included variations, whilst Mace did. The court rectified the agreement for unilateral mistake, finding that Mace had acted unconscionably. The court also found that the project manager acting for Hurst did not possess the necessary authority to enter into a full and final settlement agreement.</p></div></details></div>
 <div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>少收既定余额要有提前付款等利益。真实争议中，业主放弃延误索赔或损害赔偿请求的全部或一部，也可能形成交换。若只愿把支票算作暂收款（payment on account），原书建议明确写出这一点。</p><details class="excerpt" data-source="11"><summary>查看英文原文 · Summary</summary><div lang="en"><p>An agreement showing a balance due on a final account which is less than the contractor’s proper entitlement will only be binding as accord and satisfaction provided the contractor receives some benefit from the agreement, such as payment earlier than otherwise would be the case. If no benefit is derived, then the agreement will not be binding. However, where a bona fide dispute exists and a delay or damages claim or part of a claim is given up by the employer in return for a promise to accept less on the part of the contractor, the agreement may be binding. When a cheque is sent in full and final settlement and is banked, it is advisable for the creditor to make it clear that the cheque is accepted as a payment on account.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>教学假设 · 工程尾款尚有 £12,000，业主提出放弃一项真实有争议的误期索赔来换取减额。双方签了互免书。你先核什么？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">你先核什么？</h3><p>教学假设 · 工程尾款尚有 £12,000，业主提出放弃一项真实有争议的误期索赔来换取减额。双方签了互免书。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>按尾款到账日判断是否提前付款</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>查互免覆盖的请求和放弃的索赔</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>把原证书差额保留到下次计量</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 提前付款是可能的利益，本题另给了放弃误期索赔的利益，仍要读互免书。</p><p>B · 答对了。放弃真实争议请求可能构成交换。把文件覆盖的工程、金额及保留事项标清。</p><p>C · 证书能证明旧数额，但后来双方可能已达成新的和解。要核对互免范围。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -473,6 +495,19 @@ if(location.protocol==='file:'){
  document.querySelectorAll('[data-file]').forEach(a=>a.href=a.dataset.file);
 }
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
 </script>
 </body>
 </html>

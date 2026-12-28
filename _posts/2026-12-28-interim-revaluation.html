@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -397,13 +419,13 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 </div><a class="refs" href="#directory">全章目录 ↓</a></div></nav>
 
 <section id="core" class="teach"><div class="wrap">
-<h2><span class="num">01</span>先算本期，再追另一份合同</h2>
+<h2><span class="num">01</span>先算本期能收多少，再问能追回多少</h2>
 <figure class="proof11"><figcaption>累计估值演算 · 教学假设</figcaption><dl class="track"><div><dt>上期</dt><dd>累计认证 £100,000，已付 £100,000。总包已向下游转付相关款项。</dd></div><div><dt>本期重估</dt><dd>新增 £30,000，前期缺陷调减 £12,000。累计 £100,000 ＋ £30,000 − £12,000 ＝ £118,000。</dd></div><div><dt>本期应计</dt><dd>£118,000 − 上期已付 £100,000 ＝ £18,000。暂忽略税费和保留金，假设合同允许调整。</dd></div></dl></figure>
 <p>少拿 £12,000，和把这 £12,000 从分包银行账户收回来，中间还隔着一份分包合同。期中款通常只是暂付款（payment on account）。上期证书即使写着妥善完成，通常也不等于业主最终接受质量。</p><p>Fairclough 案里，原指定分包的聘用结束，另有人收尾。法院允许业主减账，总包已在 Gunite 无力偿债前付款，最终承担损失。数字是教学演算，判例事实见 §11.12.3。若新估值低于已付总额，另要查索回已付款的权利与程序。</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>期中估值能否调低先查证书效力和更正限制，差额能否追回要沿付款链另查。</p></aside>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>期中估值能否调低先查证书效力和更正限制，差额能否追回要沿付款链另查。</p></aside>
 <div class="counter11"><h3>只改一个条件</h3><p>只把上例合同改为书中 ICE 第六版第 60(8) 条。 你会维持刚才的判断吗？</p>
 <details><summary>想好后，展开对照</summary><p>指定分包身份、已签证且总包已付款都保持原样。这时原书所列限制正好挡住对该笔的删减。不能把 £18,000 原样抄到本期证书上。先核指定文件、证书和实际转账，缺一项就要重查该限制。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>在估值底稿分列上期累计、本期新增、前期更正和已付。把下游追回情况另建一行，保留签证日期和付款流水。</p><p><a href="/posts/title-to-materials/" data-related="16" data-local="11.16-Title-to-Materials.html">延伸题 · 11.16 ↗</a>　如果早先证书确认的是场内材料，还要查 11.16 的所有权链。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>暂付性质</h2>
+<div class="desk11"><h3>回到项目上</h3><p>在估值底稿分列上期累计、本期新增、前期更正和已付。把下游追回情况另建一行，保留签证日期和付款流水。</p><p class="talk11"><b>Cumulative valuation · 累计估值</b><i lang="en">Please show the correction separately from work done this month.</i>请把前期更正与本月完成的工程量分列。</p><p><a href="/posts/title-to-materials/" data-related="16" data-local="11.16-Title-to-Materials.html">延伸题 · 11.16 ↗</a>　如果早先证书确认的是场内材料，还要查 11.16 的所有权链。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>暂付性质</h2>
 <div class="overview"><div><p class="lede">总包按证书把钱付给了分包商。下期证书调低已完工程价值时，谁能把这笔钱追回来？</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>Once the value of a contractor/subcontractor’s work has been certified and paid, can it be devalued in a later certificate?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>期中证书<span class="gloss" lang="en">Interim certificate</span></dt><dd>通常记录阶段估值，暂计入最终应付总额。</dd></div><div><dt>追扣<span class="gloss" lang="en">Clawback</span></dt><dd>后期下调累计估值，经济效果相当于追回此前多付部分。</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.12.1</em>一笔暂付款，两份现金流</h3><p>总包和分包都靠期中付款周转。教材和判例将其视为对最终应付额的暂付款（payment on account）。早期签付项目在后期可能被调低。总包若按原证书付清下游，再追回多付款就可能很困难。</p><details class="excerpt" data-source="1"><summary>查看英文原文 · § 11.12.1</summary><div lang="en"><p>Contractors and subcontractors rely upon interim certificates and payments to keep their businesses going. Major difficulties can arise where work certified and paid for in the early part of a contract is later revalued at a lower price and an adjustment made in a subsequent certificate. The contractor who has already paid a subcontractor based upon the earlier certificate may have difficulty in recovering the overpayment. Legal textbooks and decisions of the courts make it clear that interim certificates and payments are in fact payments on account of the final sum which is due. Amounts which have been certified and paid may be the subject of a reduced valuation in a later certificate, which in essence amounts to a clawback of sums already paid.</p></div></details></div>
 </div></section>
 </details></div></div><section id="path"><div class="wrap"><h2><span class="num">02</span>缺陷追扣</h2>
@@ -415,7 +437,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <div class="reading-block"><h3><em>§ 11.12.5</em>NEC3 允许更正错误估值</h3><p>《工程与施工合同》第 50.5 条允许项目经理（project manager）在以后证书中纠正先前评估有误的金额。</p><details class="excerpt" data-source="5"><summary>查看英文原文 · § 11.12.5</summary><div lang="en"><p>The Engineering and Construction Contract (NEC 3), under clause 50.5, provides for the project manager to correct any wrongly assessed amount in a later certificate.</p></div></details></div>
 <div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>期中款先计入最终价，建筑师或工程师通常可在后期证书调低先前估值。要排除这种调整，应找到具体限制文字，尤其留意 ICE 指定分包的保护。</p><details class="excerpt" data-source="6"><summary>查看英文原文 · Summary</summary><div lang="en"><p>Payment of an interim certificate represents a payment on account of the final sum due. It is always open to the architect or engineer to certify a sum and later reduce the amount certified in respect of work executed. There are exceptions; for example, sums certified and paid in respect of nominated subcontractors’ work under ICE 6th and 7th Editions cannot be reduced in a later certificate. There must, however, be specific wording in the contract which prevents the reduction in later certificates of sums which have been certified in earlier certificates.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>教学假设 · NEC3 项目，上期累计签付 £90,000，本期新增 £14,000。项目经理核实上期重复计了 £6,000，双方同意金额，无其他扣项。下游尚未回款，本期怎样列？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">下游尚未回款，本期怎样列？</h3><p>教学假设 · NEC3 项目，上期累计签付 £90,000，本期新增 £14,000。项目经理核实上期重复计了 £6,000，双方同意金额，无其他扣项。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>本期计 £8,000，另列下游追收</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>先报 £14,000，等下游把钱退回</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>本期报 £2,000，再预留追收风险</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 按题设更正后累计 £98,000，扣已付 £90,000。另查分包能否追收，避免把追回当作已实现。</p><p>B · 答对了。保护现金流的考虑很实际，但下游回款没有决定第 50.5 条的纠错时点。上游应单列更正。</p><p>C · 已在累计值中纠正 £6,000。再减一次需有另一笔独立依据，不能用同一误差重复扣除。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -468,6 +490,19 @@ if(location.protocol==='file:'){
  document.querySelectorAll('[data-file]').forEach(a=>a.href=a.dataset.file);
 }
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
 </script>
 </body>
 </html>

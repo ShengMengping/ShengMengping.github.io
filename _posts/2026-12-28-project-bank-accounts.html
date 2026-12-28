@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -397,13 +419,13 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 </div><a class="refs" href="#directory">全章目录 ↓</a></div></nav>
 
 <section id="core" class="teach"><div class="wrap">
-<h2><span class="num">01</span>在汇款路径上找到钱第一次变少的位置</h2>
+<h2><span class="num">01</span>沿汇款路径查，£12,000 在哪一步消失？</h2>
 <figure class="proof11"><figcaption>项目银行账户 · Project bank account</figcaption><dl class="track"><div><dt>估值台账</dt><dd>申请 £52,000，核定 £40,000。分包对估值有异议。</dd></div><div><dt>业主 → 项目账户</dt><dd>假设主合同当期应存 £100,000，实际清算到账 £100,000。</dd></div><div><dt>项目账户 → 两家</dt><dd>账户持有人指示银行付分包 £40,000、总包 £60,000。两笔合计与入账相符。</dd></div></dl></figure>
 <p>原来分包要等业主付给总包，再等总包拨下来。直付能省掉中间等待，难怪分包会问，为什么账户里明明有十万，却只汇四万？</p><p>按书中 JCT 2009 协议，先依各合同识别应付款，再由业主入金，资金清算后账户持有人立即指示分付并告知分包金额。题目从估值阶段就差了 £12,000，银行按指令算对了。向估价人要分项差额表。原书对破产保护仍留有疑问，见 §11.21.6–7。</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>项目银行账户缩短收款路径，分包应收多少仍由计价与付款机制决定。</p></aside>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>项目银行账户缩短收款路径，分包应收多少仍由计价与付款机制决定。</p></aside>
 <div class="counter11"><h3>只改一个条件</h3><p>只把实际清算到账额降到 £88,000。 你会维持刚才的判断吗？</p>
 <details><summary>想好后，展开对照</summary><p>分配指令和原估值不变，新增的问题是指令合计高于可用余额。先查银行清算单和业主补款安排。新缺口恰好也为 £12,000，须和估价争议分别登记。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>向账户持有人索取本期分配表、清算时间和银行指令编号，按收款人逐行对账。</p><p><a href="/posts/retention-money/" data-related="4" data-local="11.4-Retention-Money.html">延伸题 · 11.4 ↗</a>　若目标是隔离保留金，另查独立账户与信托。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>资金路径</h2>
+<div class="desk11"><h3>回到项目上</h3><p>向账户持有人索取本期分配表、清算时间和银行指令编号，按收款人逐行对账。</p><p class="talk11"><b>Cleared funds · 已清算到账资金</b><i lang="en">When did the cleared funds become available for distribution?</i>款项何时清算完毕，可供分配？</p><p><a href="/posts/retention-money/" data-related="4" data-local="11.4-Retention-Money.html">延伸题 · 11.4 ↗</a>　若目标是隔离保留金，另查独立账户与信托。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>资金路径</h2>
 <div class="overview"><div><p class="lede">想象业主只付一次，银行按指令把钱同时划给总包和参与的分包商。速度提高后，估值争议和破产风险还剩多少？</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>What is a project bank account and how do the advantages compare with the disadvantages?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>项目银行账户<span class="gloss" lang="en">Project bank account</span></dt><dd>业主把已认证款存入项目账户，银行直接分配。</dd></div><div><dt>信托地位<span class="gloss" lang="en">Trust status</span></dt><dd>查账户资金为谁持有，尤其关注总包破产时能否隔离。</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.21.1</em>缩短付款链，少等几周</h3><p>主要目标是保障付款并缩短资金到达供应链的时间。主要分包款不再先经总包转手，可与总包同期收到，书中预计少于 21 天，行业原先常等 40、60 甚至 80 天。英国政府商务办公室估算普及后可节省 2.5%。作者怀疑这个比例或许偏乐观，但认为实际节约的绝对额仍会很大。</p><details class="excerpt" data-source="1"><summary>查看英文原文 · § 11.21.1</summary><div lang="en"><p>The main purpose of a project bank account is to ensure payment security and shorten the time required for payment to find its way down the supply chain. A mechanism is required whereby money is passed direct to major subcontractors without it passing through the hands of the main contractor. This is achieved by opening a project bank account, into which the employer pays sums certified and which in turn pays out direct to subcontractors. It has been estimated by the Office of Government Commerce that a saving of 2.5% can be achieved if project bank accounts become the norm. Payment through the agency of a project bank account will mean that the subcontractors will receive payment at the same time as the main contractor and, as this is likely to be less than 21 days, it therefore represents a major step forward from the 40, 60 and sometimes 80 days which are commonplace in the construction industry. The Office of Government Commerce’s estimate of a saving of 2.5% may be kite-flying, but whatever the correct percentage happens to be, the sums involved would be very substantial.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.21.2</em>谁签字，谁能看到账时间？</h3><p>总包和分包的估值与签证仍走原范本程序。账户通常由业主与总包代表签字放款。为建立信任，所有通过此账户收款的分包商应获知资金预计何时进账、何时划出，账户也接受审计（audit）。</p><details class="excerpt" data-source="2"><summary>查看英文原文 · § 11.21.2</summary><div lang="en"><p>Where a project bank account is used, the normal methods of ascertaining and certifying sums which are due to the main contractor and subcontractors, as required by the standard contracts in common use, will remain unchanged. Once the bank account has been set up, it will normally require signatories on behalf of the employer and main contractor to enable money to be moved out of the account. There is also a need for the account to be transparent for all subcontractors who are to be paid from the account, in order for trust to be developed. They will be informed when a payment is due to arrive into the account and the time when payments to subcontractors will be made. The account will also be subject to audit.</p></div></details></div>
 </div></section>
@@ -417,7 +439,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <div class="reading-block"><h3><em>§ 11.21.7</em>作者为何支持又保留疑问？</h3><p>新安排会招来怀疑，推广需数年。它能推动供应链及时收款，却不会消除估值争议或阻止动辄抵销。作者在出版时仍期待判例检验信托地位与破产规则的关系，总体持欢迎态度。</p><details class="excerpt" data-source="7"><summary>查看英文原文 · § 11.21.7</summary><div lang="en"><p>Like any new idea, there will always be doubters and it will take a number of years before it is adopted on a large scale. The process is intended to provide a system for ensuring that all members of the supply chain receive payment promptly. It will not remove the disputes concerning the value of work executed, nor will it curb those who are swift to apply set-off. A test case will be needed to ensure that the Trust Status of the money held in the project bank account takes precedence over the Insolvency Rules. However, it seems a positive move for the industry and should be welcomed.</p></div></details></div>
 <div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>估值签证照合同，业主入金，清算后银行按指令直付。JCT 2009 项目银行账户协议可配合 JCT 主合同。破产时款项能否凭信托隔离，原书把它留作待裁判确认的问题。</p><details class="excerpt" data-source="8"><summary>查看英文原文 · Summary</summary><div lang="en"><p>The purpose of the project bank account is to offer to subcontractors a secure and speedy method of payment. Where a project bank account is set up, money due under the main contract is paid into the account by the employer. Once the money is cleared into the account, subcontractors receive their entitlement, which is paid promptly from the account. No changes to the certification process under the contract are required. Where a main contractor becomes insolvent, money paid into the account would normally be frozen and the Insolvency Rules applied; that is, all unsecured creditors rank equal. This means that the subcontractors would receive little of the money they were owed. In an attempt to overcome this problem, the money in the account is held in trust for the subcontractors. It will, however, require a court decision to establish that the Trust Status takes precedence over the Insolvency Rules. Finally, the JCT published a Project Bank Account Agreement in 2009, which is suitable for use on JCT main contracts. Like any new idea, there will always be doubters; however, it seems a positive move for the industry and should be welcomed.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>教学假设 · 安装队收到应收通知 £32,000，银行也已足额收到项目款，三日后仍未见转账。土建队同日已收。先查哪个环节？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">先查哪个环节？</h3><p>教学假设 · 安装队收到应收通知 £32,000，银行也已足额收到项目款，三日后仍未见转账。土建队同日已收。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>请造价人员重做安装队的月度估值</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>调出安装队的银行指令及退汇状态</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>请业主按全部认证额重汇到项目账户</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 估值能解释金额。双方在金额上没有差异，重做估值无法说明为何未转入。</p><p>B · 答对了。通知确认应分数，上游已到账。沿这家收款人自己的支付指令查漏发或退汇。</p><p>C · 补入金适合清算未足。题设已足额，先找个别收款指令，避免重复入金。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -470,6 +492,19 @@ if(location.protocol==='file:'){
  document.querySelectorAll('[data-file]').forEach(a=>a.href=a.dataset.file);
 }
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
 </script>
 </body>
 </html>

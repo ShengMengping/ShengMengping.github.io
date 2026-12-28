@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -397,13 +419,13 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 </div><a class="refs" href="#directory">全章目录 ↓</a></div></nav>
 
 <section id="core" class="teach"><div class="wrap">
-<h2><span class="num">01</span>给两份合同画两条连线</h2>
+<h2><span class="num">01</span>两份合同之间，谁先把它们连起来？</h2>
 <figure class="proof11"><figcaption>合同关联图 · 比较功能和履行行为</figcaption><dl class="row"><div><dt>供货 → 安装</dt><dd>供应方主动把供货收款与继续另一份安装工作挂钩。保留它设条件的函件。</dd></div><div><dt>安装 → 供货</dt><dd>储罐装不好，压力容器也用不上。查工艺接口和实际使用条件。</dd></div></dl></figure>
 <p>单看合同编号，卖方交了货就要收款，另一份合同可以另行争。上诉法院看到了功能依存和当事人自己加上的付款联系。若让一方先拿钱却撇开安装抗辩，会有明显不公，法院允许上诉。见 §11.13.6。</p><p>也可以走另一条路径。Action 案想拿另项估算当确定债务（liquidated debt），对方未承认，连是否欠款都要审。若想依赖明订抵销权，还须核对合同范围、成员单位及时间。</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>跨合同扣款要说清走哪条路，估算金额、紧密关联和明文授权各有自己的证明门槛。</p></aside>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>跨合同扣款要说清走哪条路，估算金额、紧密关联和明文授权各有自己的证明门槛。</p></aside>
 <div class="counter11"><h3>只改一个条件</h3><p>只删除供应方把收款与继续安装挂钩的那封信。 你会维持刚才的判断吗？</p>
 <details><summary>想好后，展开对照</summary><p>同厂、两个合同和设备依存仍在。功能联系还支持抗辩，但少了当事人主动挂钩的事实。须查其他沟通及接口依赖是否已强到分开处理显失公平。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>做两列合同编号和主体，再附具体交叉条款原文、债项确认书或两项工作相互依赖的证据。</p><p><a href="/posts/set-off-and-abatement/" data-related="22" data-local="11.22-Set-Off-and-Abatement.html">延伸题 · 11.22 ↗</a>　若争的是本项工作本来值多少钱，转看减价。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>抵销依据</h2>
+<div class="desk11"><h3>回到项目上</h3><p>做两列合同编号和主体，再附具体交叉条款原文、债项确认书或两项工作相互依赖的证据。</p><p class="talk11"><b>Cross-contract set-off · 跨合同抵销</b><i lang="en">Please identify the clause that extends set-off to this other contract.</i>请指明允许抵销延伸到另一份合同的条款。</p><p><a href="/posts/set-off-and-abatement/" data-related="22" data-local="11.22-Set-Off-and-Abatement.html">延伸题 · 11.22 ↗</a>　若争的是本项工作本来值多少钱，转看减价。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>抵销依据</h2>
 <div class="overview"><div><p class="lede">乙项目欠款双方都认，甲项目多付却只有总包自己算过。能不能跨合同抵销，要查债务状态、交易关联及授权。</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>Can a contractor deduct claims for overpayments levied on one contract from monies due on another in respect of a subcontractor’s work?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>法律抵销<span class="gloss" lang="en">Legal set-off</span></dt><dd>核对双方债项是否到期、可确定且无争议。</dd></div><div><dt>衡平抵销<span class="gloss" lang="en">Equitable set-off</span></dt><dd>查反请求是否紧密关联到单独强制付款会明显不公。</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.13.1</em>先分开列账</h3><p>常见情形是总包承认欠某分包商一笔毫无争议的款，却称另一份或多份合同有正当索赔或超付，合计超过本期应付，于是全数不付。</p><details class="excerpt" data-source="1"><summary>查看英文原文 · § 11.13.1</summary><div lang="en"><p>It is quite common for a contractor who has an indisputable debt due to a subcontractor to refuse to make payment on the grounds that legitimate claims have been levied, or overpayments have been made, on another contract or contracts which are greater than the sum due. Hence no payment is made.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.13.2</em>收款公司已无力偿债</h3><p>书中按《1986 年破产法》讨论法定抵销（statutory set-off）或相互交易（mutual dealings）。对无力偿债公司的请求可能减少乃至抵尽欠它的金额。Bouygues v. Dahl-Jensen（2000）中，法院拒绝执行裁决员决定的申请，要求总分包依当时《1986 年破产规则》结账。</p><details class="excerpt" data-source="2"><summary>查看英文原文 · § 11.13.2</summary><div lang="en"><p>Where money is owed to a company which is insolvent, claims against the insolvent company can be used to reduce or eliminate the amount of money owed in compliance with the provisions of the Insolvency Act 1986. This is sometimes referred to as statutory set-off or mutual dealings. In the case of Bouygues (UK) Ltd v Dahl-Jensen (2000), an application was made to the court for the enforcement of an adjudicator’s decision. It was refused, on the grounds that accounting between the main contractor and subcontractor should be undertaken pursuant to the Insolvency Rules 1986.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.13.3</em>双方都有偿付能力时</h3><p>按本节，普通法律抵销可用已经到期应付的债项减少对债权人的欠款。若拟抵销的金额仍有争议，这条路就有困难。</p><details class="excerpt" data-source="3"><summary>查看英文原文 · § 11.13.3</summary><div lang="en"><p>If both the creditor and debtor are solvent, money owed to the creditor can be reduced in respect of debts which are due and payable, applying what is known as legal set-off. Legal set-off is not applicable if the amount which is the subject of a set-off is in dispute.</p></div></details></div>
@@ -417,7 +439,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <div class="reading-block"><h3><em>§ 11.13.7</em>GC/Works/1 第 51 条如何扩大范围？</h3><p>总包常在分包中明订跨合同抵销权。书中主合同示例保留其他救济，允许业主从本合同或其他合同现在或将来应付承包商或其集团成员的款中，扣回双方集团相关成员间依任一相关合同可收回或应付的款。承包商集团各成员也享有相应对等权利。读条文要同时圈出主体、合同和时间范围。</p><details class="excerpt" data-source="7"><summary>查看英文原文 · § 11.13.7</summary><div lang="en"><p>Contractors often overcome the difficulties of setting off overpayments and claims arising on one contract from monies due on another by including an express right in the terms of the subcontract. The main contract GC/Works/1 gives the employer such rights of set-off where, in condition 51, it states, in rather long winded wording: Without prejudice and in addition to any other rights and remedies of the Employer, whenever under or in respect of the Contract, or under or in respect of any other Contract between the Contractor or any other member of the Contractor’s Group and the Employer or any other member of the Employer’s Group, any sum of money shall be recoverable from or payable by the contractor or any other member of the Contractor’s Group by or to the Employer or any other member of the Employer’s Group, it may be deducted by the Employer from any sum or sums then due or which at any time thereafter may become due to the Contractor or any other member of the Contractor’s Group under or in respect of the Contract, or under or in respect of any other contract between the contractor or any other member of the Contractor’s Group and the Employer or any other member of the Employer’s Group. Without prejudice and in addition to any other rights and remedies of the Contractor, each member of the Contractor’s Group shall have rights reciprocal to those of each member of the Employer’s Group under this Condition.</p></div></details></div>
 <div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>原书列出四种可能依据。交易紧密不可分，如同一开发工程分期分别发包；收款人无力偿债；双方有金额确定、无争议的到期债；或分包明文授权。争议索赔往往难满足第三项。</p><details class="excerpt" data-source="8"><summary>查看英文原文 · Summary</summary><div lang="en"><p>It would seem that, for a contractor to be able to set off from monies due on one contract overpayments or claims on another, he must be able to demonstrate one or more of the following:</p><p>• An equitable right, on the basis that the contracts in question are closely and inseparably connected (for example, separate phases of a development which have been let as separate contracts).</p><p>• The insolvency of the party to whom money is owed.</p><p>• A legal right to set off mutual debts, which must be liquidated and not contested (an unlikely contingency in the field of contested claims).</p><p>• A clause in the subcontract which gives the contractor the necessary powers of set-off.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>教学假设 · 同一公司做两条无关道路。甲路尾款已确定，乙路疑似多付，只有业主 QS 一份估算，合同没有跨项约定，双方经营正常。怎么审？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">怎么审？</h3><p>教学假设 · 同一公司做两条无关道路。甲路尾款已确定，乙路疑似多付，只有业主 QS 一份估算，合同没有跨项约定，双方经营正常。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>把乙路估算写成借项后净额支付</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>用同一年度框架编号证明两路关联</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>列乙路争议另核，先排甲路应付款</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 借项便于记账，却不能自己把争议变成确定债务。要查认可和基础工程量。</p><p>B · 同一框架值得查，但还缺交叉授权或具体履行上的依赖关系。</p><p>C · 答对了。估算还未形成可直接确定的债，项目也无题设关联。先对乙路原始计量，勿混入甲路。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -470,6 +492,19 @@ if(location.protocol==='file:'){
  document.querySelectorAll('[data-file]').forEach(a=>a.href=a.dataset.file);
 }
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
 </script>
 </body>
 </html>

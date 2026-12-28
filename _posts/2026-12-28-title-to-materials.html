@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -400,10 +422,10 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <h2><span class="num">01</span>沿送货单往回找真正的卖方</h2>
 <figure class="proof11"><figcaption>资金与货权 · 现场散料</figcaption><dl class="track"><div><dt>钱款 → 总包</dt><dd>业主已支付材料估值。到这里能证明主合同下支付过钱。</dd></div><div><dt>钱款 ⇢ 供应商</dt><dd>总包破产前未结清采购款。核供应商的保留所有权条件。</dd></div><div><dt>货权 → 现场</dt><dd>给未安装板材找批号。材料在现场，能否处分它另查产权链。</dd></div></dl></figure>
 <p>业主的反问很合理，钱由专业人员核过才付，难道还不能用？在 §11.16.2 的案例里，供货方对材料仍保有权利，业主因此面临再次付钱的问题。</p><p>签证人也受合同约束。原书所列 ICE、JCT 与 GC 版本并未把出示完整产权证明写成现场散料付款的通用前提。想加一道门槛应先看专用条件。即便总包付了直接供应商，也要防再上一层仍保留权利。</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>现场材料进入证书后，谁有权取走它仍取决于供货链和材料是否已并入结构。</p></aside>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>现场材料进入证书后，谁有权取走它仍取决于供货链和材料是否已并入结构。</p></aside>
 <div class="counter11"><h3>只改一个条件</h3><p>只把仓内整齐堆放的板材改成已成为建筑结构一部分的板材。 你会维持刚才的判断吗？</p>
 <details><summary>想好后，展开对照</summary><p>付款和保留条款未变。按原书的安装界线，已并入结构的材料不能再照原样依保留条款取回。留存隐蔽验收与安装日期，剩余散料另盘。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>给已计价存料表加“上游保留条款”和“实际固定日期”，用批号连到送货凭证。</p><p><a href="/posts/off-site-materials/" data-related="3" data-local="11.3-Off-Site-Materials.html">延伸题 · 11.3 ↗</a>　货物还在工厂时，查另一组列项和投保证据。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>重复付款</h2>
+<div class="desk11"><h3>回到项目上</h3><p>给已计价存料表加“上游保留条款”和“实际固定日期”，用批号连到送货凭证。</p><p class="talk11"><b>Retention of title · 保留所有权</b><i lang="en">Has the supplier released title to the goods on this delivery note?</i>供应商是否已经放行此送货单所列货物的所有权？</p><p><a href="/posts/off-site-materials/" data-related="3" data-local="11.3-Off-Site-Materials.html">延伸题 · 11.3 ↗</a>　货物还在工厂时，查另一组列项和投保证据。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>重复付款</h2>
 <div class="overview"><div><p class="lede">业主已经把材料款付给总包，供应商却上门要把管材运走。谁有所有权，与签证时必须交哪些证明，要分两步查。</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>Can an architect/engineer refuse to include an amount of money in a certificate in respect of materials stored on site if the contractor or subcontractor cannot prove he has good title to the materials?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>所有权保留<span class="gloss" lang="en">Retention of title</span></dt><dd>卖方交了货，仍按有效约定保留所有权到付清。</dd></div><div><dt>未固定材料<span class="gloss" lang="en">Unfixed materials</span></dt><dd>已到现场、尚未成为建筑结构组成部分的材料。</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.16.1</em>供应商为何保留所有权？</h3><p>货到后总包可能尚未付钱就无力偿债。清算人或接管人取得材料利益，供应商可能只收回发票价的一小部分，甚至一无所获。因此供应商会在交易条件里保留产权。</p><p>条款有效时，可取回货物，或向想使用材料的接管人、业主等要求全额付款。Hendy Lennox（1983）认可的写法是，除非公司另作书面说明，售予买家的货物付清全部购买价前仍属公司。</p><details class="excerpt" data-source="1"><summary>查看英文原文 · § 11.16.1</summary><div lang="en"><p>Suppliers in the recent past have been at risk, after having delivered materials to site, of not receiving payment. From time to time, a contractor may become insolvent without having paid the supplier for his materials. The supplier will often lose out, as the liquidator or receiver will take the benefit of the materials and pay out to the supplier only a small fraction of their invoiced price for the materials and often nothing at all. Many suppliers set out to protect themselves from this type of risk by including in their terms of trading what has become known as a ‘retention of title clause’. The purpose of this clause is to enable the supplier to retain ownership until he has been paid. If the supplier has delivered the materials to site and the contractor becomes insolvent before paying him, the goods can be reclaimed or payment in full demanded from the receiver, employer or whoever wishes to make use of them. This is subject to the retention of title clause being effective. The court held in Hendy Lennox (Industrial Engineers) Ltd v. Grahame Puttick Ltd (1983), that the following represented an effective retention of title clause: Unless the company shall otherwise specify in writing, all goods sold by the company to the purchaser shall be and remain the property of the company, until the full purchase price thereof shall be paid to the company.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.16.2</em>一次到货，两次花钱</h3><p>业主已付现场材料款，总包却在付分包或供货人前破产。下游若有有效保留所有权条款，业主要使用材料可能还得再付。Dawber Williamson Roofing v. Humberside（1979）正是这种结果。</p><details class="excerpt" data-source="2"><summary>查看英文原文 · § 11.16.2</summary><div lang="en"><p>Employers are often concerned that they may pay for materials stored on site and, subsequently, the contractor becomes insolvent before paying subcontractors and suppliers. If the unpaid subcontractors or suppliers have effective retention of title clauses in their contracts with the contractor, they can demand payment from the employer if he intends to use the materials. Under these circumstances, the employer may finish up paying twice for the materials, as happened in Dawber Williamson Roofing Ltd v. Humberside County Council (1979).</p></div></details></div>
 </div></section>
@@ -416,7 +438,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <div class="reading-block"><h3><em>§ 11.16.6</em>NEC3 用了另一套表述</h3><p>书中《工程与施工合同》以已完工作价格（Price of the Work Done）表述计价，没有专门提及现场存料付款。</p><details class="excerpt" data-source="6"><summary>查看英文原文 · § 11.16.6</summary><div lang="en"><p>The Engineering and Construction Contract (NEC 3) refers to payment being made in respect of ‘the Price of the Work Done’, with no specific reference to payment for materials stored on site.</p></div></details></div>
 <div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>按列举的 ICE、JCT、GC 范本，重复付款风险可能留给业主。专业人员可以提醒风险，但缺少产权证明本身不足以剔除合格未安装材料。把举证设为付款先决条件（condition precedent）须有专门文字，查整条供应链仍有难度。</p><details class="excerpt" data-source="7"><summary>查看英文原文 · Summary</summary><div lang="en"><p>An employer who pays for materials delivered to site, but unfixed, may find that he finishes up paying twice where the main contractor becomes insolvent, if the supplier has an effective retention of title clause in his terms of trading. Attempts can be made to avoid this, but it seems clear that the standard forms of contract place this type of risk onto the employer. The contracts in regular use, e.g. ICE 6th and 7th Editions, JCT 2011, GC/Works/1 and the like, all include for payment in interim certificates of unfixed materials on site. No mention is made in any of these contracts to proof of title being demonstrated by the contractor as a condition precedent to payment. Quantity surveyors, architects and engineers may decide to warn employers of the possible shortcomings of this type of payment clause, but are not entitled to exclude unfixed materials on site from interim certificates solely on the grounds that good title cannot be proved. It would require a specially drafted clause in the contract fully to protect the employer, and even this may be difficult to implement.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>教学假设 · 电缆盘留在工地尚未安装。总包提供了付给贸易商的回单，制造商却说贸易商没付它。怎么答复？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">怎么答复？</h3><p>教学假设 · 电缆盘留在工地尚未安装。总包提供了付给贸易商的回单，制造商却说贸易商没付它。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>沿同批电缆再查厂家销售条件</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>以总包的转账记录完成权属移交</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>以领料单签发日推定已固定安装</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 答对了。回单证明一层结算。还要看上一手是否有效保留货权，以及本批是否已转让。</p><p>B · 这笔转账值得存档，但无法说明贸易商有多少权利可转。须补厂家文件。</p><p>C · 领料单说明计划用途，电缆仍整盘在场。查实际敷设记录与可识别性。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -469,6 +491,19 @@ if(location.protocol==='file:'){
  document.querySelectorAll('[data-file]').forEach(a=>a.href=a.dataset.file);
 }
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
 </script>
 </body>
 </html>

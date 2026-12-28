@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -400,10 +422,10 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <h2><span class="num">01</span>把信用审查放回订约时点</h2>
 <figure class="proof11"><figcaption>书面报价与口头接受 · 苏格兰案</figcaption><dl class="track"><div><dt>报价被接受时</dt><dd>书面报价加口头接受。核对当时双方是否同意把银行和商业证明设为发货前提。</dd></div><div><dt>楼板制成后</dt><dd>商业证明已经收到，银行证明催过仍未提供。供应商坚持收齐才交。</dd></div><div><dt>到期与拒绝</dt><dd>到期拒交与到期前已明确表示将不交，分别涉及现实违约与预期违约。</dd></div></dl></figure>
 <p>Miller 顾虑的正是交货后追不回钱。上游 Muir 一度想绕过 Pierce 直接聘它，这给了 Miller 继续施工的另一条路，却没有得到 Pierce 的同意。</p><p>法院在书面报价和口头接受中找不到交银行证明的义务。Pierce 可终止，Miller 被判赔 £12,835.88，上诉维持。到履行日拒送构成重大违约（material breach）。提前清楚拒绝履行时，还要另审预期违约。见 §11.30.2–4。</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>把资信文件当成拒绝供货的依据，先证明双方已把它约成这次交货的前提。</p></aside>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>把资信文件当成拒绝供货的依据，先证明双方已把它约成这次交货的前提。</p></aside>
 <div class="counter11"><h3>只改一个条件</h3><p>只在原报价中加入“收到买方银行资信证明后始负发货义务”，且原报价照旧被接受。 你会维持刚才的判断吗？</p>
 <details><summary>想好后，展开对照</summary><p>仍只收到商业证明。这次银行证明缺失可能影响发货义务是否到期。查有无后来放弃条件、补充约定和符合要求的替代文件，再判断买方能否终止。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>在发报价前写清资信出具人、形式、最迟提交日及未收到时哪一项履约会推迟，存下接受记录。</p><p><a href="/posts/economic-duress/" data-related="19" data-local="11.19-Economic-Duress.html">延伸题 · 11.19 ↗</a>　若以断供迫使买方事后追加条件，还要查压力和替代选择。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>信用风险</h2>
+<div class="desk11"><h3>回到项目上</h3><p>在发报价前写清资信出具人、形式、最迟提交日及未收到时哪一项履约会推迟，存下接受记录。</p><p class="talk11"><b>Credit references · 资信证明</b><i lang="en">Where did we agree that dispatch was conditional on a bank reference?</i>我们在哪份约定里把银行资信证明设为发货前提？</p><p><a href="/posts/economic-duress/" data-related="19" data-local="11.19-Economic-Duress.html">延伸题 · 11.19 ↗</a>　若以断供迫使买方事后追加条件，还要查压力和替代选择。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>信用风险</h2>
 <div class="overview"><div><p class="lede">钢夹层在工厂已经做好，供应商却不肯运到现场。法院翻回书面报价和口头承诺，寻找双方究竟约定过什么。</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>Can a contractor or subcontractor refuse to commence work until satisfactory bank and trade references are provided?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>银行资信<span class="gloss" lang="en">Bank reference</span></dt><dd>核对签约前是否约定提交、提交时间及审查条件。</dd></div><div><dt>商业资信<span class="gloss" lang="en">Trade reference</span></dt><dd>来自交易伙伴的信用资料，不能替代另一份约定要求的文件。</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.30.1</em>开工前担心收不到钱</h3><p>提供货物或服务时，采购方到期付不出钱是一大风险。银行和往来商家的证明可以增强信心。文件迟迟不到，总包或分包不愿开工可以理解，接下来要看拒绝履约有没有依据。</p><details class="excerpt" data-source="1"><summary>查看英文原文 · § 11.30.1</summary><div lang="en"><p>One of the principal fears when providing goods or services is the inability on the part of the purchaser to make payment when due. Some comfort can be achieved if bank and trade references are produced by the purchaser. Should this information be slow in arriving, there may be a reluctance on the part of the contractor or subcontractor to commence work. A refusal to commence work would be understandable, but will the contractor or subcontractor be at fault in doing so?</p></div></details></div>
 </div></section>
 </details></div></div><section id="path"><div class="wrap"><h2><span class="num">02</span>交货争议</h2>
@@ -414,7 +436,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <div class="reading-block"><h3><em>§ 11.30.4</em>上诉时为何还要看履行日期？</h3><p>上诉至首席郡法院法官（Sheriff Principal），原判获支持。拒送楼板构成重大违约（material breach），Pierce 可以终止。若尚未到履行日就明确拒绝，可能构成预期违约（anticipatory breach），对方也可能因此取得终止权。</p><details class="excerpt" data-source="4"><summary>查看英文原文 · § 11.30.4</summary><div lang="en"><p>Miller appealed to the Sheriff Principal, who supported the decision of the Sheriff. He concluded that Miller was not entitled to be provided with bank and trade references. The refusal to deliver the mezzanine floor was a material breach of contract, giving Pierce the right to terminate. If the refusal to perform is made before performance of the contract is due, this will be regarded as an anticipatory breach, giving the other party the right of termination.</p></div></details></div>
 <div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>投入资源前查资信有商业价值。原书提醒，若要坚持对方提供，就把要求写进合同。没有条文而以拒绝履约施压，可能违约；履行期前发出拒绝履行的威胁，也可能形成预期违约并引发终止。</p><details class="excerpt" data-source="5"><summary>查看英文原文 · Summary</summary><div lang="en"><p>It makes good commercial sense to require the provision of bank and trade references, before committing resources to a contract. However, there must be a provision included in the contract that these references will be provided. In the absence of a provision in the contract, there will be no right to insist upon them being produced. Any attempt to apply pressure to have them produced by refusing to perform the contract will be considered a breach of contract. If the threat is made before the date required for performance, it may be regarded as an anticipatory breach of contract. In either case, a right of termination will arise.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>教学假设 · 柜体供货合同订立后，供应商内部提高客户信用等级要求。合同只约定交付日，销售希望等财务复查后才发车。你怎样拟函？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">你怎样拟函？</h3><p>教学假设 · 柜体供货合同订立后，供应商内部提高客户信用等级要求。合同只约定交付日，销售希望等财务复查后才发车。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>把内部评级表作为延期条款的附件发出</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>询问替代担保并同步核对既定交期</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>先请现场改排交期，再向买方解释原因</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 内部评估能解释担心，但要改变发车义务还要取得对方接受。</p><p>B · 答对了。可争取补充保障，要避免把单方内部政策直接当成新履约条件。查买方是否同意变更。</p><p>C · 排程可以减少等待，仍缺修改交付日期的授权。应先取得有权方书面同意。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -467,6 +489,19 @@ if(location.protocol==='file:'){
  document.querySelectorAll('[data-file]').forEach(a=>a.href=a.dataset.file);
 }
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
 </script>
 </body>
 </html>

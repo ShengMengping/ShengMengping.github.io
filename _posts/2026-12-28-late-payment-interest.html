@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -400,10 +422,10 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <h2><span class="num">01</span>先给利率一行批注，再算钱</h2>
 <figure class="proof11"><figcaption>单利工作纸 · 教学数字</figcaption><dl class="track"><div><dt>起点</dt><dd>假定约定的最后付款日是 4 月 30 日，5 月 1 日开始迟付，5 月 30 日结清。按题设计 30 天。</dd></div><div><dt>日息</dt><dd>£36,500 × 假设年率 10% ÷ 365 ＝ £10。换利率前先查合同约定的救济。</dd></div><div><dt>合计</dt><dd>£10 × 30 ＝ £300。若期间收到部分本金，按各段未偿余额重算。</dd></div></dl></figure>
 <p>承包商真的在为这笔钱借款，资金损失可以理解。业主追问利率也有道理，贷款利率、合同迟付利率和法定利率支持的请求不一样。</p><p>按 §11.25.5–6 的英国历史背景，先找合同是否已提供实质救济（substantial remedy），再判断合资格的商业债是否适用书中基准加八个百分点的法定单利。若按实际融资损失索赔，另查可预见性、因果和利息凭证。三种数字别叠加算同一损失。</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>先确定计息依据和最后付款日，再用各段实际欠付本金乘对应日息。</p></aside>
-<div class="counter11"><h3>只改一个条件</h3><p>只改第十天末到账 £18,250，其余在第三十天末付清。 你会维持刚才的判断吗？</p>
-<details><summary>想好后，展开对照</summary><p>起点、年率和总历时不变。前十天每天 £10，后廿天每天 £5，共 £200。拿银行入账日确认分段，再把本金还款与利息分开冲账。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>在利息表表头写明利率和出处，逐笔匹配约定付款日、实收日与未偿本金。</p><p><a href="/posts/undercertification-interest/" data-related="15" data-local="11.15-Undercertification-Interest.html">延伸题 · 11.15 ↗</a>　如果钱少在签证阶段，还要论证少签期间能否计息。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>索息依据</h2>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>先确定计息依据和合同到期日，再用各段实际欠付本金乘对应日息。</p></aside>
+<p><a class="toolJump" data-focus11 href="#amountInput">用单利工具改变天数 ↘</a></p><div class="counter11"><h3>只改一个条件</h3><p>只改第十天末到账 £18,250，其余在第三十天末付清。 你会维持刚才的判断吗？</p>
+<details><summary>想好后，展开对照</summary><p>起点、年率和总历时不变。前十天每天 £10，后二十天每天 £5，共 £200。拿银行入账日确认分段，再把本金还款与利息分开冲账。</p></details></div>
+<div class="desk11"><h3>回到项目上</h3><p>在利息表表头写明利率和出处，逐笔匹配约定付款日、实收日与未偿本金。</p><p class="talk11"><b>Outstanding principal · 未偿本金</b><i lang="en">What principal remained outstanding after the part payment cleared?</i>部分付款到账后还有多少本金未付？</p><p><a href="/posts/undercertification-interest/" data-related="15" data-local="11.15-Undercertification-Interest.html">延伸题 · 11.15 ↗</a>　如果钱少在签证阶段，还要论证少签期间能否计息。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>索息依据</h2>
 <div class="overview"><div><p class="lede">发票晚付三十天，先找利息权利从哪里来。证明实际融资损失、适用法定单利、按约定利率计算，所需资料各不相同。</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>Where payment is made late, is there a legal entitlement to claim interest?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>单利<span class="gloss" lang="en">Simple interest</span></dt><dd>按未付本金计算，先核年率、天数和起算条件。</dd></div><div><dt>复利<span class="gloss" lang="en">Compound interest</span></dt><dd>利息进入后续计息基数。书中损失路径要求举证。</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.25.1</em>1893 年的起点</h3><p>迟付挤占承包商和分包商现金流，甚至影响正常经营。英国早期常引 Chatham and Dover Railway 案。上议院认为，合同债务到期迟付，普通法不允许直接以一般损害赔偿（general damages）判利息。</p><details class="excerpt" data-source="1"><summary>查看英文原文 · § 11.25.1</summary><div lang="en"><p>Late payment in the construction industry creates a regular problem for contractors and subcontractors. This situation affects cashflow and, quite often, an ability to trade in the normal manner. For many years, the law in England refused to recognise an entitlement to compensation for late payment. The case which was frequently quoted in support of a refusal to pay compensation is Chatham and Dover Railway Co v South Eastern Railway Co (1893). In this case the House of Lords decided that the common law does not permit the award of interest by way of general damages for delay in the payment of a debt when it was contractually due.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.25.2</em>Wadsworth（1981）· 为买房另借的钱</h3><p>被告没有支付约定款，原告要用它购房，只能办抵押贷款。上诉法院接受将这笔利息作为特别损失（special damage）追索。President of India v. La Pintada（1985）获上议院认可这一思路。</p><details class="excerpt" data-source="2"><summary>查看英文原文 · § 11.25.2</summary><div lang="en"><p>The law progressed slowly on this matter; however, in the Court of Appeal case of Wadsworth v Lydall (1981), it was recognised that under certain circumstances damages for breach of contract in the form of interest could be recovered. In this case, the defendant had failed to pay an agreed sum which the plaintiff required to finance the purchase of property. The plaintiff raised the money by way of a mortgage and claimed interest as special damage, which was accepted by the court. This decision was given the seal of approval by the House of Lords in President of India v La Pintada (1985).</p></div></details></div>
 </div></section>
@@ -417,7 +439,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <div class="reading-block"><h3><em>§ 11.25.7</em>苏格兰段落 · 留意原书的立法状态</h3><p>原书对比债务原从起诉日起息、损害赔偿起点由法院酌定，继而将统一从应付日计、基准加 1.5 个百分点、无惩罚目的且可另约的安排写作 2007 年苏格兰利息法。</p><p>校注：苏格兰法院 2026 年判决第 16 段指出，2008 年 1 月的利息法案草案未获苏格兰议会继续推进。不能把这组数字当成已经核实的苏格兰适用利率。末尾练习只演示自选年率下的单利。</p><details class="excerpt" data-source="7"><summary>查看英文原文 · § 11.25.7</summary><div lang="en"><p>The law with regard to interest is different in Scotland, where it is governed by the Interest (Scotland) Act 2007. Prior to the Act coming into force, interest on debt claims ran from the date on which the court action is raised. This can be contrasted with claims for damages, where interest claims start at a date which is left for the court at its discretion to decide. The Act combines the two and allows for interest to run from the date when the payment becomes due. A rate of 1.5% above the Bank of England rate has been fixed, which, unlike the law as it applies in England, is not intended to be penal. Parties to a contract, however, may provide for different arrangements with regard to interest from the provisions of the Interest (Scotland) Act 2007.</p></div></details></div>
 <div class="checklist live"><h3>单利练习 · 改变逾期天数</h3><p>假设本金 £36,500，年率固定为 10%，按 365 天单利。这里的年率只是练习参数。</p><label>逾期天数<input type="number" value="30" step="1" min="0" max="36500" id="amountInput" required></label><output id="illustrationTotal" aria-live="polite"></output><button type="button" id="restoreAmount">恢复示例</button></div><div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>原书分三路：违约索赔要证明实际损失，可能涉及复利；适用 1998 年法时讨论基准加八个百分点的单利；合同已有实质救济则先看约定，如 JCT 示例加五个百分点。苏格兰的历史比较见上节校注。</p><details class="excerpt" data-source="8"><summary>查看英文原文 · Summary</summary><div lang="en"><p>There are three possible ways is which interest may be claimed in the event of late payment. 1. It may be argued that the late payment constitutes a breach of contract. This being the case, there would be an entitlement to claim interest on a compound basis. To succeed with this type of claim it would be essential to demonstrate that the interest claimed equated to an actual loss sustained by the claimant. 2. The Late Payment of Commercial Debts (Interest) Act 1998 provides for simple interest to be claimed from the date payment was agreed to be made. If there was no such agreement, then from a date 30 days after the date of the performance of the obligation provided for by the contract. The interest rate has been set at a penal level of 8% above Bank of England rate, to encourage prompt payment. In Scotland, an interest rate of 1.5% above Bank of England rate, for interest on both late payment and damages, has been fixed by the Interest (Scotland) Act 2007. 3. This Late Payment of Commercial Debts (Interest) Act 1998 does not apply where the contract includes a substantial remedy for late payment. Most standard forms of contract now include a clause requiring interest to be paid in the event of late payment. The JCT family of contracts has an interest clause which provides an interest rate of 5% above the Bank of England rate.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>教学假设 · 本金 £18,250，约定年单利 8%，按 365 天计，迟付 20 天，第十天末付一半。合同救济适用，算得多少？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">合同救济适用，算得多少？</h3><p>教学假设 · 本金 £18,250，约定年单利 8%，按 365 天计，迟付 20 天，第十天末付一半。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>£60，按前后两段分别计</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>£80，以最初本金计满二十天</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>£40，以最终余额倒算二十天</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 答对了。头十天每天 £4，后十天每天 £2。入账日决定本金何时减半。</p><p>B · 日息 £4 算对了，遗漏了中期收款。后十天应只计未清余额。</p><p>C · 余额能说明后半期的资金占用，前十天仍欠足额，应补前段差额。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -481,6 +503,22 @@ exerciseValue.addEventListener('input',showAmount)
 document.getElementById('restoreAmount').onclick=()=>{exerciseValue.value=exerciseValue.defaultValue;showAmount()}
 showAmount()
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
+document.querySelectorAll('[data-focus11]').forEach(el=>el.addEventListener('click',()=>{
+ const t=document.querySelector(el.hash);const d=t.closest('details.more11');if(d)d.open=true;
+}));
 </script>
 </body>
 </html>

@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -397,13 +419,13 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 </div><a class="refs" href="#directory">全章目录 ↓</a></div></nav>
 
 <section id="core" class="teach"><div class="wrap">
-<h2><span class="num">01</span>拿同一份申请换三本合同</h2>
+<h2><span class="num">01</span>翻开 1998、2005 和 2011 三个版本</h2>
 <figure class="proof11"><figcaption>JCT 承包商设计系列 · 假定申请有效且合同估值为 £95,000</figcaption><dl class="track"><div><dt>1998 版</dt><dd>题设两类通知均缺，按书中分支，申请金额 £120,000 可能成为当期应付款。</dd></div><div><dt>2005 版</dt><dd>缺业主付款通知时回到第 4.8 条的合同计算。按假定数据为 £95,000。</dd></div><div><dt>2011 设计施工版</dt><dd>付款通知漏发或不合要求，要再查询有无及时合规的减额通知。题设两者均无，回到 £120,000。</dd></div></dl></figure>
 <p>业主认为多报的部分没有工程支持，这在讨论真实价值时很有力。承包商主张的却是本期通知机制指定的应付数。换一份范本，沉默的后果就会变。</p><p>按书中 JCT 2011 设计施工版，取约定申请日和实际收件日较晚者为到期日。付款通知从这里向后数五天，减额通知（pay less notice）从最终付款日向前数五天。把两支箭头分别放进下方日期工具，见 §11.20.6。</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>漏回申请会不会按申报额付，要查所用版本把漏发通知的后果写在哪个金额上。</p></aside>
-<div class="counter11"><h3>只改一个条件</h3><p>只增加一份按时送达、列明 £95,000 及计算依据的有效付款通知。 你会维持刚才的判断吗？</p>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>漏回申请会不会按申报额付，要查所用版本把漏发通知的后果写在哪个金额上。</p></aside>
+<p><a class="toolJump" data-focus11 href="#dateReview">用日期工具倒推两道期限 ↘</a></p><div class="counter11"><h3>只改一个条件</h3><p>只增加一份按时送达、列明 £95,000 及计算依据的有效付款通知。 你会维持刚才的判断吗？</p>
 <details><summary>想好后，展开对照</summary><p>金额与申请日不变。2011 设计施工版下，业主漏发这一步已消失，本期先按有效通知金额审查。仍有估值争议，可另查工作量和费率。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>截取收件回执，登记版本、申请日、收件日、付款到期日与最终付款日，分别设置两个提醒。</p><p><a href="/posts/withholding-notice/" data-related="24" data-local="11.24-Withholding-Notice.html">延伸题 · 11.24 ↗</a>　有关退件信是否说清金额和依据，看旧制案例。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>旧版申请</h2>
+<div class="desk11"><h3>回到项目上</h3><p>截取收件回执，登记版本、申请日、收件日、付款到期日与最终付款日，分别设置两个提醒。</p><p class="talk11"><b>Basis of calculation · 计算依据</b><i lang="en">Please attach the calculation supporting the sum stated in the notice.</i>请附上支持通知所列金额的计算表。</p><p><a href="/posts/withholding-notice/" data-related="24" data-local="11.24-Withholding-Notice.html">延伸题 · 11.24 ↗</a>　有关退件信是否说清金额和依据，看旧制案例。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>旧版申请</h2>
 <div class="overview"><div><p class="lede">把一张偏高的期中申请分别放进 JCT 1998、2005 和 2011 文本，漏发通知的后果并不相同。</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>Are there any circumstances when a standard form of construction contract is applicable, whereby an employer will be obliged to pay in full the amount included in a contractor’s application for payment, even though the sum has not been certified and is overvalued?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>到期日<span class="gloss" lang="en">Due date</span></dt><dd>2011 设计施工版以约定申请日与实收申请日较晚者为起点。</dd></div><div><dt>最终付款日<span class="gloss" lang="en">Final date for payment</span></dt><dd>减额通知的期限从此日往前倒数，别和到期日后五天混用。</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.20.1</em>1998 版曾经很特别</h3><p>JCT 承包商设计版（With Contractor’s Design）初版允许承包商在某些情况下就申请金额收款。即使尚未认证、申报价偏高，也可能触发这一结果。</p><details class="excerpt" data-source="1"><summary>查看英文原文 · § 11.20.1</summary><div lang="en"><p>JCT With Contractor’s Design, 1998 Edition, when first published, was unusual as a standard form of construction contract in allowing, under certain circumstances, a contractor to submit an application for payment and be entitled to be paid the sum claimed, even though the amount included in the application may be overvalued.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.20.2</em>申请里该列哪些？</h3><p>承包商须报付款申请（application for payment）。方案 A 按阶段付，只列已完成阶段。方案 B 列妥善施工的价值、业主要求的变化及已到场材料。算金额前先找选用的方案。</p><details class="excerpt" data-source="2"><summary>查看英文原文 · § 11.20.2</summary><div lang="en"><p>JCT With Contractor’s Design 1998 requires the contractor to submit an application for payment. If Alternative A applies, the contractor is entitled to stage payments and the application will include work in respect of completed stages. Where Alternative B applies, the contractor’s application should include the value of work properly executed, together with any changes to the Employer’s Requirements and materials delivered to site.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.20.3</em>收件后五天内出什么？</h3><p>第 30.3.3 条要求业主自收件起最迟五天书面说明拟付金额，并在最终付款日前支付。按原书对第 30.3.5 条的归纳，若缺少第 30.3.3 条及相关第 30.3.4 条扣款通知，申请所列金额会成为当期应付款。展开英文可查原文的交叉引注。</p><details class="excerpt" data-source="3"><summary>查看英文原文 · § 11.20.3</summary><div lang="en"><p>Clause 30.3.3 requires the employer, not later than five days from receiving the contractor’s application for payment, to produce a written statement indicating the sum it is proposed will be paid and to make payment by the final date for payment. A problem may arise for the employer if the written statement required by clause 30.3.3 is not produced. Should the employer fail to send a written statement as required by this condition, clause 30.3.5 obliges the employer to pay the contractor the amount included in the contractor’s application.The wording of the clause 30.3.3 states: Where the Employer does not give any written notice pursuant to clause 30.3.3 and/or 30.3.4 (withholding notice) the Employer shall pay the Contractor the amount stated in the Application for Payment.</p></div></details></div>
@@ -423,7 +445,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <label>最终付款日<input type="date" id="endpay" value="2024-06-25"></label>
 <output id="dateReview" aria-live="polite"></output></div><div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>按原书，1998 年版漏回可能照申请付，2005 年版回到合同估值，2011 设计施工版恢复申请额风险并留有减额通知机会。三版承包商设计的最终报表都要看完工后三个月、三日取晚再一个月。业主设计路径先查建筑师签证，再查替代通知和减额期限。</p><details class="excerpt" data-source="10"><summary>查看英文原文 · Summary</summary><div lang="en"><p>JCT 1998 With Contractor’s Design requires the Contractor to submit an application for payment. If the employer fails to respond within five days, then the sum included in the contractor’s application has to be paid. This provision has not been carried forward to JCT 2005. Under the provisions of this contract, if the employer fails to respond to the contractor’s application for payment within five days, the contractor is only entitled to be paid a sum calculated in accordance with the contract. JCT 2011 Design and Build, in line with the Local Democracy, Economic Development and Construction Act 2009, reverts back to the provisions of JCT 1998 With Contractor’s Design, whereby, if the employer fails to produce a payment notice on time, the contractor becomes entitled to payment in accordance with his application. JCT 1998, 2005 and 2011, where the work has been designed by the contractor, require the contractor to submit a Final Statement within three months of Practical Completion. A period of one month from the issue of the Final Statement, or the end of the Defects Liability/Correction Period, or the date of the Notice of Making Good Defects, whichever is the latest, is allowed for disputes to be raised by the employer. If the employer fails to dispute any matters, then the Final Statement becomes conclusive. The Local Democracy, Economic Development and Construction Act 2009, section 143(3), has resulted in a revised payment mechanism, which has been incorporated into JCT 2011 contracts for employer-designed projects. These new provisions include a requirement for the contractor to send in an interim payment notice if the architect fails to issue an interim certificate. The interim payment notice must state the sum the contractor considers to be due and the basis on which it has been calculated. Unless the employer, or the architect or quantity surveyor on his behalf, serves on the contractor a pay less notice not later than five days before the final date for payment, then the employer is bound to pay the contractor the sum included in the contractor’s interim payment notice. The pay less notice must state the sum considered to be due and the basis on which it has been calculated. It should be stressed that these provisions only apply if the architect fails to issue an interim certificate, which would be rather unusual.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>教学假设 · 按本节 2011 设计施工版，约定 6 日申请，9 日才收到，最终付款日另定为 28 日。连续数日且无排除日。什么日期应写入通知日历？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">什么日期应写入通知日历？</h3><p>教学假设 · 按本节 2011 设计施工版，约定 6 日申请，9 日才收到，最终付款日另定为 28 日。连续数日且无排除日。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>付款通知最迟 11 日，减额最迟 23 日</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>付款通知最迟 14 日，减额最迟 21 日</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>付款通知最迟 14 日，减额最迟 23 日</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 末项倒推正确。首项漏掉了收件更晚这个事实，须从 9 日起算。</p><p>B · 第一项正确，第二项套用了另一套七天安排。按题设范本回推五天。</p><p>C · 答对了。从较晚的 9 日加五天，再由 28 日倒减五天。把两份回执分栏。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -489,6 +511,22 @@ function updateDates(){
 dateInputs.forEach(node=>node.addEventListener('input',updateDates))
 updateDates()
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
+document.querySelectorAll('[data-focus11]').forEach(el=>el.addEventListener('click',()=>{
+ const t=document.querySelector(el.hash);const d=t.closest('details.more11');if(d)d.open=true;
+}));
 </script>
 </body>
 </html>

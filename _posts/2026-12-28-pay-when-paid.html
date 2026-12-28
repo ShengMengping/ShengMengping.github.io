@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -397,13 +419,13 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 </div><a class="refs" href="#directory">全章目录 ↓</a></div></nav>
 
 <section id="core" class="teach"><div class="wrap">
-<h2><span class="num">01</span>在两个截止日之间插入破产事件</h2>
+<h2><span class="num">01</span>第 17 天和第 28 天各从哪儿来？</h2>
 <figure class="proof11"><figcaption>Hills v Dawn · 原书所述日期</figcaption><dl class="track"><div><dt>到期后第 17 天</dt><dd>法定替补方案的最终付款日。若这一套适用，分包原本已可收款。</dd></div><div><dt>两日之间</dt><dd>业主发生无力偿债事件。付款条款能否启动，取决于此时付款走到哪一步。</dd></div><div><dt>到期后第 28 天</dt><dd>分包自己约定的最终付款日。争议在这项约定会不会跟着其他缺漏一起消失。</dd></div></dl></figure>
 <p>Hills 认为没有写申请日期就应整套换成法定方案。法院认为缺项可以单补，保留了这份合同的 28 天。现在回头看，选择时钟本身就能改变风险落点。见 §11.11.7。</p><p>再分开读 pay when paid 和 pay if paid。前者可能只排付款时间，后者试图把收到款写成有权获付的前提。原书的新西兰旧案用来说明文字解释。书中英国第 113 条背景下，还须核对条件付款限制和破产例外，不能绕过法例只比关键词。</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>先分清条文是在排付款日，还是把上游收款设为取得报酬的条件，再查这种条件能否生效。</p></aside>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>先分清条文是在排付款日，还是把上游收款设为取得报酬的条件，再查这种条件能否生效。</p></aside>
 <div class="counter11"><h3>只改一个条件</h3><p>只把业主破产改为业主对质量有异议而暂未付款。 你会维持刚才的判断吗？</p>
 <details><summary>想好后，展开对照</summary><p>原分包的期限和申请缺口都保留。28 天的判断没有因此变动，但破产例外失去事实支点。应回到分包自身付款日，另查质量争议和通知。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>在付款条款中分别标出 due date、final date for payment 和上游收款被赋予的作用。</p><p><a href="/posts/employers-insolvency/" data-related="5" data-local="11.5-Employers-Insolvency.html">延伸题 · 11.5 ↗</a>　确认存在破产例外后，再核任命程序能否落进事件定义。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>付款条件</h2>
+<div class="desk11"><h3>回到项目上</h3><p>在付款条款中分别标出 due date、final date for payment 和上游收款被赋予的作用。</p><p class="talk11"><b>Condition precedent · 先决条件</b><i lang="en">Does the clause set a date or make receipt a condition of payment?</i>这句话是在规定日期，还是把收款列为付款条件？</p><p><a href="/posts/employers-insolvency/" data-related="5" data-local="11.5-Employers-Insolvency.html">延伸题 · 11.5 ↗</a>　确认存在破产例外后，再核任命程序能否落进事件定义。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>付款条件</h2>
 <div class="overview"><div><p class="lede">读到“收到上游款项才付款”，先圈出具体动词。条款可能安排付款时间，也可能试图把上游不付款的风险交给分包商。</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>How can subcontractors avoid ‘pay when paid’ clauses?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>有条件才付<span class="gloss" lang="en">Pay if paid</span></dt><dd>把收到上游款设成付款义务产生的先决条件。</dd></div><div><dt>收款后再付<span class="gloss" lang="en">Pay when paid</span></dt><dd>可能只约定时间，仍须结合适用法规和完整文字判断。</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.11.1</em>谁承担上游不付的风险？</h3><p>总包使用非标准分包条件时，常把自己收款设为向下付款的先决条件（condition precedent），把风险沿合同链传下去。这类文字常被统称为 pay when paid。</p><details class="excerpt" data-source="1"><summary>查看英文原文 · § 11.11.1</summary><div lang="en"><p>Contractors, ever ready to pass risk down the line to subcontractors when employing non-standard conditions, usually include a clause making payment to themselves a condition precedent to payment to the subcontractors. This type of clause is often referred to as ‘pay when paid’.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.11.2</em>第 113(1) 条的例外</h3><p>原书以 1998 年 5 月 1 日后订约为适用起点。按英国《1996 年住房拨款、建筑与重建法》，把第三方付款设为施工合同付款条件的规定通常无效。例外涉及该第三方，或其付款直接或间接构成该第三方付款条件的更上游一方无力偿债（insolvency）。</p><p>分包行业协会极力游说，认为不应让分包承担业主破产风险。原书指出后续修法仍保留这一例外。</p><details class="excerpt" data-source="2"><summary>查看英文原文 · § 11.11.2</summary><div lang="en"><p>The law concerning ‘pay when paid’ clauses has become subject to statutory control as a result of the Housing Grants, Construction and Regeneration Act 1996, which applies to contracts entered into after 1 May 1998. The Act seeks to outlaw ‘pay when paid’ clauses, except in respect of insolvency on the part of the original paying party. Section 113(1), which could have been drafted with phraseology of a more digestible nature, states: A provision purporting to make payment under a construction contract conditional on the payer receiving payment from a third person is ineffective, unless that third person, or any other person payment by whom is under the contract (directly or indirectly) a condition of payment by that third person, is insolvent. This provision has not been amended by the Local Democracy, Economic Development and Construction Act 2008, despite aggressive lobbying by subcontracting trade associations. It was felt that subcontractors should not be expected to bear the risk of insolvency on the part of the employer, this being an exception to the general rule which outlaws ‘pay when paid’ clauses.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.11.3</em>JCT 示例 · 从哪一天数 21 天？</h3><p>常用标准分包文本按分包合同自身的付款约定办，通常无需等待业主实际付款。书中 JCT 标准建筑分包以主合同期中证书规定签发日为到期日（due date），一般每月一次。最终付款日（final date for payment）为到期日后 21 天。</p><details class="excerpt" data-source="3"><summary>查看英文原文 · § 11.11.3</summary><div lang="en"><p>The standard forms of subcontract in general use provide for payment to the subcontractor in accordance with the terms of the subcontract, regardless of whether the main contractor has received payment from the employer. For example, the JCT Standard Building Subcontract provides for the main contractor to pay the subcontractor by the final date for payment, which is 21 days after the date on which the payment becomes due. The due date for payment is the date for issue of the interim certificate under the main contract, which is normally issued monthly.</p></div></details></div>
@@ -418,7 +440,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <div class="reading-block"><h3><em>§ 11.11.8</em>William Hare（2010）· 破产程序的名字也要对得上</h3><p>Shepherd 条款写的是依《1986 年破产法》作出管理令（administration order）导致未收款。实际业主按《2002 年企业法》自行启动管理程序。分包条款在新法生效后才起草，却没涵盖这一路径。Shepherd 要法院按意图解释，法院依文字判 William Hare 胜诉。</p><details class="excerpt" data-source="8"><summary>查看英文原文 · § 11.11.8</summary><div lang="en"><p>In the case of William Hare Ltd v Shepherd Construction Ltd (2010), the wording of the ‘pay when paid’ clause entitled Shepherd to avoid paying William Hare if non-payment to Shepherd was the result of the employer becoming insolvent on the making of an administration order under Part 11 of the Insolvency Act 1986. Unfortunately for Shepherd, the employer did not go into administration by reference to the Insolvency Act 1986, but by self-certification under the Enterprise Act 2002. This appears to be a shortcoming in the wording of the clause in the subcontract, which was drawn up after the Enterprise Act 2002 came into force. It was argued on behalf of Shepherd that the task of the court was to give effect to the intention of the parties and not the literal words. The court disagreed and found in favour of William Hare.</p></div></details></div>
 <div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>按原书，1996 年法大幅限制这种风险转移，常用标准文本已舍弃。遇定制条款，先分清 if 和 when，再看业主无力偿债例外及具体程序写得是否精确。法定范围外仍可能碰到此类约定。</p><details class="excerpt" data-source="9"><summary>查看英文原文 · Summary</summary><div lang="en"><p>Following the implementation of the 1996 Act, contractors’ ‘pay when paid’ clauses became limited in their effect to situations where the employer has become insolvent. The standard forms of contract have abandoned entirely ‘pay when paid’. Some contractors may decide to amend the standard forms or to use bespoke conditions that make it clear that ‘pay when paid’ still applies when the employer is insolvent. In New Zealand the courts have differentiated between ‘pay when paid’ clauses referred to as ‘if’ clauses and those termed ‘when’ clauses. A ‘when’ clause indicates merely the time for payment whereas an ‘if’ clause makes it plain that payment will only be made after payment has been received. The William Hare case highlighted a shortcoming in the wording of a ‘pay when paid’ clause. From a contractor’s point of view, if ‘pay when paid’ is to be used relating to the insolvency of the employer, very clear wording is required. The Construction Act only applies to construction contracts as defined by the Act, and hence ‘pay when paid’ clauses are still likely to appear in non-construction contracts.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>教学假设 · 分包写明每月 10 日独立到期，另写上游款到账后两日内转付。业主正常经营，拖了两个月。总包该怎样复核？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">总包该怎样复核？</h3><p>教学假设 · 分包写明每月 10 日独立到期，另写上游款到账后两日内转付。业主正常经营，拖了两个月。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>用上游到账日替换分包到期日</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>从业主首次逾期日起适用破产例外</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>查独立到期义务和转付时间能否并读</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 转付句确有时点，但会抹掉另行约定的 10 日。应找明确的先决条件和适用限制。</p><p>B · 迟付提供现金流线索，尚不能证明发生法定破产程序。先核实业主状态。</p><p>C · 答对了。已有到期约定，转付措辞未清楚说明丧失债权。还须核适用法，再排付款计划。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -471,6 +493,19 @@ if(location.protocol==='file:'){
  document.querySelectorAll('[data-file]').forEach(a=>a.href=a.dataset.file);
 }
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
 </script>
 </body>
 </html>

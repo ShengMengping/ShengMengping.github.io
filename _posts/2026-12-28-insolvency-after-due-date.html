@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -397,13 +419,13 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 </div><a class="refs" href="#directory">全章目录 ↓</a></div></nav>
 
 <section id="core" class="teach"><div class="wrap">
-<h2><span class="num">01</span>从 16 日往回数五天</h2>
+<h2><span class="num">01</span>在五月的日历上倒推五天</h2>
 <figure class="proof11"><figcaption>2003 年苏格兰住宅项目 · JCT 1998 承包商设计版</figcaption><dl class="track"><div><dt>5 月 2 日</dt><dd>承包商申请 £396,630。</dd></div><div><dt>5 月 11 日</dt><dd>依本案提前五日的约定，这是基于现有事项发通知的截止点。</dd></div><div><dt>5 月 16 日</dt><dd>最终付款日已过，业主未付。</dd></div><div><dt>5 月 22 日</dt><dd>行政接管人获任命，距离当时应付款已有六天。</dd></div><div><dt>5 月 30 日</dt><dd>业主依第 27.3.4 条终止聘用。接着读第 27.6.5.1 条。</dd></div></dl></figure>
 <p>承包商有旧第 111 条和已经过去的最终付款日支持。苏格兰内庭采纳了它的理解。业主 Wimpey 则依赖有效终止后停止进一步付款的文字。要在 11 日基于接管发通知，它得预见 22 日才发生的事。</p><p>上议院以三比二支持业主，考虑了法例留给双方安排付款条件的余地及通知不可能及时发出。合同关于不合理欠付且已积累至少 28 天的例外本案未满足。书中判例、条文校注和修法联系分别见 §11.26.2、5–7。</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>本案拒付既靠终止后停付的合同文字，也靠触发事件晚于通知期限这个事实。</p></aside>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>本案拒付既靠终止后停付的合同文字，也靠触发事件晚于通知期限这个事实。</p></aside>
 <div class="counter11"><h3>只改一个条件</h3><p>只把接管人任命日从 22 日提前到 8 日。 你会维持刚才的判断吗？</p>
 <details><summary>想好后，展开对照</summary><p>11 日通知截止、16 日最终付款和后续终止不变。事件现在早于截止点，来不及预告的理由不再成立。先查有无按期通知，再回读付款例外和适用制度。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>给支付日历附上任命文件与终止通知，另从最早可发终止通知的日期检查条款中的旧欠款例外。</p><p><a href="/posts/employers-insolvency/" data-related="5" data-local="11.5-Employers-Insolvency.html">延伸题 · 11.5 ↗</a>　若无力偿债的是业主，去看下一层分包支付风险。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>日期顺序</h2>
+<div class="desk11"><h3>回到项目上</h3><p>给支付日历附上任命文件与终止通知，另从最早可发终止通知的日期检查条款中的旧欠款例外。</p><p class="talk11"><b>Date of appointment · 委任生效日</b><i lang="en">Was the receiver appointed before the notice deadline expired?</i>接管人是否在通知截止前已获委任？</p><p><a href="/posts/employers-insolvency/" data-related="5" data-local="11.5-Employers-Insolvency.html">延伸题 · 11.5 ↗</a>　若无力偿债的是业主，去看下一层分包支付风险。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>日期顺序</h2>
 <div class="overview"><div><p class="lede">5 月 11 日是通知截止日，16 日是最终付款日，22 日才任命接管人。业主怎能在 11 日预告一件尚未发生的事？</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>Where, under a JCT contract, an interim payment is due to be made to the contractor, but the final date for payment has passed without a payment having been made by the employer and no withholding notice has been served, and subsequently the contractor becomes insolvent, can the employer use insolvency as a legitimate reason for not making the payment?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>接管人<span class="gloss" lang="en">Administrative receiver</span></dt><dd>本案以接管人获任命的时间对照通知期限。</dd></div><div><dt>终止聘用<span class="gloss" lang="en">Determination of employment</span></dt><dd>再看终止后付款条文怎样处理既有期中款和保留金。</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.26.1</em>谁来追已经签发的期中款？</h3><p>施工企业陷入偿债困难时往往还有业主欠款，接管方与业主就应付金额争执。Melville Dundas v. George Wimpey 是原书所说上议院首次就 1996 年建筑法作出裁判的案件。</p><details class="excerpt" data-source="1"><summary>查看英文原文 · § 11.26.1</summary><div lang="en"><p>Insolvency is a common occurrence in the construction industry, often at a time when the contractor is owed money by the employer. There is then often a dispute between the representatives of the insolvent contractor and employer concerning the unpaid sums. This was the situation which resulted in the House of Lords making its first decision relating to the Housing Grants, Construction and Regeneration Act 1996 in the case of Melville Dundas Ltd (in receivership) and others v George Wimpey (UK) Ltd and others.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.26.2</em>苏格兰住宅项目的四个日期</h3><p>合同 £7,088,270，JCT 承包商设计版 1998。2003 年 5 月 2 日 Melville Dundas 申请 £396,630。5 月 16 日是最终付款日，业主未付。5 月 22 日行政接管人获委任，5 月 30 日 Wimpey 依第 27.3.4 条终止承包商聘用。</p><p>业主对此期一分未付，援引第 27.6.5.1 条：触发上述终止后，要求继续付款或释放、进一步释放保留金的规定不再适用。</p><p>校注：按判决第 2–3 段，该条尚有例外，业主不合理欠付且在最早可发终止通知前已累积至少 28 天的到期款可能仍可追索。本案未达这一时间门槛。</p><details class="excerpt" data-source="2"><summary>查看英文原文 · § 11.26.2</summary><div lang="en"><p>Wimpey engaged Melville Dundas in relation to the construction of a housing development in Scotland for the sum of £7,088,270. The contract incorporated the terms and conditions of the JCT Standard Form of Building Contract With Contractor’s Design 1998 Edition. On 2 May 2003, Melville Dundas applied for an interim payment in the sum of £396,630. The final date for payment was 16 May 2003, but Wimpey had failed to make payment by this date. Administrative Receivers were appointed for Melville Dundas on 22 May 2003. This was followed, on 30 May 2003, with Wimpey terminating the employment of Melville Dundas, as they were entitled to do, by clause 27.3.4 of the conditions of the contract. Wimpey did not pay the sum of £396,630 or any sum in respect of that interim application, relying on the wording of clause 27.6.5.1, which stated that with regard to clause 27.3.4 of the conditions of contract relating to payment after termination: the provisions of this contract which require any further payment or release of or further release of retention to the contractor shall not apply. The wording of this clause means that, once the contractor’s employment has been terminated, the employer is under no obligation to make any further payments to the contractor.</p></div></details></div>
 </div></section>
@@ -417,7 +439,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <div class="reading-block"><h3><em>§ 11.26.7</em>原书怎样联系修法？</h3><p>作者把修订后的第 111(10) 条与本案联系起来。复盘要一并核查合同是否授权在无力偿债时停付，以及无力偿债是否发生在相应通知期限之后。</p><details class="excerpt" data-source="7"><summary>查看英文原文 · § 11.26.7</summary><div lang="en"><p>S111(10) of the Local Democracy, Economic Development and Construction Act 2009 mirrors the Melville Dundas decision.</p></div></details></div>
 <div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>书中结论以本案 JCT 终止和付款文字为前提。业主依约终止聘用时，最终付款日已经过去，先前又来不及就此事件通知，所以判例允许拒付这笔期中款。换一组日期或换一版条文，应重做核对。</p><details class="excerpt" data-source="8"><summary>查看英文原文 · Summary</summary><div lang="en"><p>It seems clear from the decision in the case of Melville Dundas Ltd v George Wimpey Ltd, that where a JCT form of contract applies, once a contractor has become insolvent, the employer can rely on the wording of the contract to terminate the contractor’s employment and then refuse to pay any sums where the final date for payment has passed by the time the contractor’s employment had been determined. This is now the situation as provided for by the Local Democracy, Economic Development and Construction Act 2009.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>教学假设 · 同一版条款，最终付款日 20 日，预留五天。任命书 14 日生效，业主商务部 17 日才收内部转发。能沿用本案的时间理由吗？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">能沿用本案的时间理由吗？</h3><p>教学假设 · 同一版条款，最终付款日 20 日，预留五天。任命书 14 日生效，业主商务部 17 日才收内部转发。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>用 17 日作为破产事件发生日倒排</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>先查 14 日生效证据和 15 日前通知记录</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>沿用终止后停付结论，另备内部邮件</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 邮件说明团队何时知悉。条文若以正式任命为准，要先看任命书的生效日。</p><p>B · 答对了。事件已在截止前发生。内部转发迟到不足以说明像原案那样事前根本没有这个事件，另查送达情况。</p><p>C · 终止后条款很重要，还缺对照通知截止时事件是否已发生的分析。先对齐 14 日和 15 日。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -470,6 +492,19 @@ if(location.protocol==='file:'){
  document.querySelectorAll('[data-file]').forEach(a=>a.href=a.dataset.file);
 }
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
 </script>
 </body>
 </html>

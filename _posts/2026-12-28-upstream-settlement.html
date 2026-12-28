@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -397,13 +419,13 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 </div><a class="refs" href="#directory">全章目录 ↓</a></div></nav>
 
 <section id="core" class="teach"><div class="wrap">
-<h2><span class="num">01</span>拆开和解支票背后的两名受损人</h2>
+<h2><span class="num">01</span>谁的损失，谁来赔？</h2>
 <figure class="proof11"><figcaption>逐层核损 · 不要把总和直接向下复制</figcaption><dl class="track"><div><dt>业主 Whitehall</dt><dd>法院识别其损失 £108,987。主合同文字下，Build 对业主没有本案所主张的相应侵权责任。</dd></div><div><dt>总包 Build</dt><dd>自身损失 £43,512。这是法院分析 Hunt 潜在责任时留下的一笔。</dd></div><div><dt>拆除商 Hunt → 下游</dt><dd>Hunt 支付 £152,500，约为 £43,512 的 3.5 倍。两数的用途完全不同。</dd></div></dl></figure>
 <p>Hunt 可以拿出比原索赔 £248,145 更低的成交价，以及和下游共同委托独立 QS 的估价材料。下游则能指出，即使上面确实损失了一大笔，也要看这些责任能否沿合同链传下来。</p><p>Coulson 法官把关键问题留给事实证据。审和解是否合理，无须先证明原本依法就必须付出整笔和解金。反过来，本次只裁了先决问题，没有终局判给 £43,512 或 £152,500。见 §11.29.4–6。</p><p>回到原书的延误索赔问题，若分包没有参加谈判，日后要解释两次判断。第一，为什么当时接受这个总额。第二，其中多少归这家分包、如何分得出来。火灾案例帮助理解第一步。</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>沿合同链传递和解金额，要能分别解释总价为什么合理、这一家为什么分到这个数。</p></aside>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>沿合同链传递和解金额，要能分别解释总价为什么合理、这一家为什么分到这个数。</p></aside>
 <div class="counter11"><h3>只改一个条件</h3><p>只把和解包里那份独立估价撤掉。 你会维持刚才的判断吗？</p>
 <details><summary>想好后，展开对照</summary><p>火灾、责任分析和和解款都不变。少了一项支持当时价格合理的材料。可再找同期报价、修复工程量和谈判让步记录，不能用原索赔打了几折来代替。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>把和解组成表（build-up）按受损人、事件、责任、原报额、谈定额和下游分摊逐行保留。</p><p><a href="/posts/cross-contract-set-off/" data-related="13" data-local="11.13-Cross-Contract-Set-Off.html">延伸题 · 11.13 ↗</a>　把上游损失从另一合同款项中扣回还涉及抵销权限。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>上游和解</h2>
+<div class="desk11"><h3>回到项目上</h3><p>把和解组成表（build-up）按受损人、事件、责任、原报额、谈定额和下游分摊逐行保留。</p><p class="talk11"><b>Allocation of settlement · 和解款分配</b><i lang="en">Please show how the settlement was allocated across the affected trades.</i>请列明和解款如何在受到影响的各工种间分摊。</p><p><a href="/posts/cross-contract-set-off/" data-related="13" data-local="11.13-Cross-Contract-Set-Off.html">延伸题 · 11.13 ↗</a>　把上游损失从另一合同款项中扣回还涉及抵销权限。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>上游和解</h2>
 <div class="overview"><div><p class="lede">分包商没有参加谈判，总包却拿出业主签的和解书，说你的延误索赔只能拿这一份。先要求看金额怎样分出来。</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>Where a claim is made by a subcontractor against a main contractor for matters such as delays which have been caused by the employer or its agents, can the subcontractor be forced to accept payment based upon a settlement made between the employer and main contractor in respect of these matters?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>和解<span class="gloss" lang="en">Settlement</span></dt><dd>问双方当时掌握哪些事实，为什么按这个数结束争议。</dd></div><div><dt>分摊<span class="gloss" lang="en">Allocation</span></dt><dd>从总额追到分包项目，核实分给这一家的金额是否合理。</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.29.1</em>索赔沿合同链往上走</h3><p>分包因延误增加开支，总包说原因在业主、建筑师或工程师。总包自己也受拖延，向业主索赔时一并报入分包请求。双方协商出包含该项的和解额。总分包后来打官司，这个数能挡住分包继续追索吗？</p><details class="excerpt" data-source="1"><summary>查看英文原文 · § 11.29.1</summary><div lang="en"><p>Subcontractors who incur additional expenditure due to delays are often advised by the main contractor that the cause of the delay lies with the employer or its agent, such as the architect or engineer. The main contractor in turn will probably have been the subject of delay, for which a claim has been made against the employer, including the subcontractor’s claim. As a result of negotiations, the main contractor reaches a settlement with the employer which includes an amount in respect of the claim received from the subcontractor. In any legal proceedings between the main contractor and subcontractor, can the main contractor legitimately resist the claim from the subcontractor for the payment of more money than included in the settlement with the employer?</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.29.2</em>分包为什么怀疑总包没尽力？</h3><p>分包可能认为分到的钱远低于应得。尤其当总包准备把谈到的这一部分全部转交下游，自身不留差额，分包就会质疑它是否真的像为自己索款一样争取。</p><details class="excerpt" data-source="2"><summary>查看英文原文 · § 11.29.2</summary><div lang="en"><p>The subcontractor may argue the settlement made between the employer and the main contractor, which included a sum in respect of the subcontract work, was well below the subcontractor’s entitlement. It may be considered that, as it was the intention to pass down to the subcontractor entirely the element of the settlement which related to the subcontract work, the main contractor did not press that element of the claim as forcefully as it ought to have done.</p></div></details></div>
 </div></section>
@@ -417,7 +439,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <div class="reading-block"><h3><em>§ 11.29.7</em>总包要留下一张怎样的底稿？</h3><p>即使分包未参加协商，和解总价及分包部分的分摊若据事实都合理，也可能约束它。总包应留完整金额组成（build-up），以后据此向分包付款或追偿都需要。只签一个没有计算明细的包干总数，会限制日后处理分包争议的选择。</p><details class="excerpt" data-source="7"><summary>查看英文原文 · § 11.29.7</summary><div lang="en"><p>With these decisions in mind, it is clear that a subcontractor can be bound by an agreement made between employer and main contractor relating to the subcontractor’s work, in which the subcontractor has had no say in the matter. This is subject, however, to the settlement and the allocation of the sum agreed in respect of work subcontracted, based upon the facts, being reasonable. Main contractors are advised, when reaching a settlement with employers, to ensure they have a comprehensive build-up of how the settlement sum has been calculated, where the sum includes amounts which reflect work which is subcontracted. This will be essential if subsequently they are seeking to pay, or recover, amounts included in the settlement from subcontractors. Often contractors enter into a lump sum settlement figure with the employer without there being a build-up. This would restrict the options available to the contractor when attempting to reach a settlement with a subcontractor whose dispute with the main contractor formed a part of the deal struck with the employer.</p></div></details></div>
 <div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>英格兰鼓励协商。对由业主或代理人造成的延误，若上游和解及对分包工作的分配经事实支持且合理，未参加谈判的分包也可能受约束。原书强调合理性需结合证据判断。</p><details class="excerpt" data-source="8"><summary>查看英文原文 · Summary</summary><div lang="en"><p>There is a principle in English law, where disputes arise, whereby negotiated settlements are encouraged. This principle, when applied, can involve third parties being bound by agreements which affect their financial entitlements, even though they have no involvement in the negotiations. For the settlement to be binding upon third parties based upon the facts, they must be reasonable. Where a claim is made by a subcontractor against a main contractor for matters such as delays which have been caused by the employer or its agents, the subcontractor can be forced to accept a settlement made between the employer and main contractor in respect of these matters, provided that, based upon the facts, the settlement is reasonable.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>教学假设 · 两家分包都受上游延期影响。业主一揽子付 £90,000，总包拟按分包合同价六四分。甲有完整现场日志，乙受影响仅一周。先做哪件事？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">先做哪件事？</h3><p>教学假设 · 两家分包都受上游延期影响。业主一揽子付 £90,000，总包拟按分包合同价六四分。甲有完整现场日志，乙受影响仅一周。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>按六四先发最终分配书，附件放合同总价</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>沿用上游总额的折让率乘各自报价</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>按延误窗口和受影响资源重建分配表</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 总价比例透明，未解释乙的一周影响为何对应四成。先比较暴露时段。</p><p>B · 同率便于初步测算，但原报价强弱和可证明范围可能不同。再核每家组成。</p><p>C · 答对了。总额已知，还要说明各家实际损失与让步。工期、资源和谈判底稿能检验分配依据。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -470,6 +492,19 @@ if(location.protocol==='file:'){
  document.querySelectorAll('[data-file]').forEach(a=>a.href=a.dataset.file);
 }
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
 </script>
 </body>
 </html>

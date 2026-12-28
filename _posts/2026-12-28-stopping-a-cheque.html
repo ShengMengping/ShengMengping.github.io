@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -400,10 +422,10 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <h2><span class="num">01</span>把签发、交付和发现缺陷依次排开</h2>
 <figure class="proof11"><figcaption>支票路径 · 注意中间的交付</figcaption><dl class="track"><div><dt>第一步</dt><dd>ABB 按申请开出 £70,000 支票。留存签发底联。</dd></div><div><dt>第二步</dt><dd>支票交给 Isovel。收款人取得据票主张的凭据。</dd></div><div><dt>第三步</dt><dd>ABB 得知 Miller 因施工不符下调估值，要求止付。</dd></div></dl></figure>
 <p>ABB 的想法是，若工作价值归零，这张支票还对应什么对价？它也希望用自己的反请求挡下票款。Isovel 的切入点却是已经收到的付款票据。</p><p>在 §11.18.1，法官把已交付的支票比作手中现金，不接受以工程无价值或反请求抗辩票款，判付 £70,000。缺陷本身还要在工程合同下另理，别用银行操作代替那场争议。</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>本案支票已交付，后来发现质量问题不足以凭工程反请求挡住票款。</p></aside>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>本案支票已交付，后来发现质量问题不足以凭工程反请求挡住票款。</p></aside>
 <div class="counter11"><h3>只改一个条件</h3><p>只把缺陷发现时点提前到签好支票、尚未交付之时。 你会维持刚才的判断吗？</p>
 <details><summary>想好后，展开对照</summary><p>金额和缺陷不变，收款人据已交付支票追款的前提欠缺。立即核交接登记，再查主债的到期、估值和通知。这一步仍可能有合同款要付。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>对齐银行指示、原件交接签收与首次缺陷报告的时间，分开建票据和工程争议档案。</p><p><a href="/posts/full-and-final-settlement/" data-related="10" data-local="11.10-Full-and-Final-Settlement.html">延伸题 · 11.10 ↗</a>　支票旁还写着“最终结清”，另看收款人的行为。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>支票交付</h2>
+<div class="desk11"><h3>回到项目上</h3><p>对齐银行指示、原件交接签收与首次缺陷报告的时间，分开建票据和工程争议档案。</p><p class="talk11"><b>Delivery of the cheque · 支票交付</b><i lang="en">Who took delivery of the original cheque and when?</i>谁在什么时候接收了支票原件？</p><p><a href="/posts/full-and-final-settlement/" data-related="10" data-local="11.10-Full-and-Final-Settlement.html">延伸题 · 11.10 ↗</a>　支票旁还写着“最终结清”，另看收款人的行为。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>支票交付</h2>
 <div class="overview"><div><p class="lede">把付款工具换成已经开出并交付的支票，先前的工程估值争议就有了另一层问题。</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>Where a cheque is issued in respect of construction work undertaken, can it be stopped before it is honoured if it subsequently becomes obvious that the work is defective?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>支票<span class="gloss" lang="en">Cheque</span></dt><dd>记录签发、交付及兑付三个时点。</dd></div><div><dt>汇票<span class="gloss" lang="en">Bill of exchange</span></dt><dd>书中法院借此解释已交付支票的独立付款作用。</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.18.1</em>Isovel v. ABB（2001）· £70,000 支票</h3><p>休闲中心工程中，Miller Construction 下游的机电分包商 ABB 把部分工作再分给 Isovel。按书中对再分包的理解，Isovel 可就 Miller 付给 ABB 的相应金额获付。Isovel 申请后，ABB 开出并交付 £70,000 支票。</p><p>这之后才发现 Miller 因不合规下调机电工程估值。ABB 认为 Isovel 的工作应估零，于是止付。Isovel 针对支票起诉。</p></div>
 </div></section>
 </details></div></div><section id="path"><div class="wrap"><h2><span class="num">02</span>停付争议</h2>
@@ -413,7 +435,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <div class="reading-block"><h3><em>§ 11.18.2</em>签发、交付、发现缺陷</h3><p>原书紧接着从 Isovel 案提炼时间界线：在该工程付款情境下，签发并交付后，出票人再主张停付已经太晚。核对时要保留交票和发现不合规的先后证据。</p><details class="excerpt" data-source="2"><summary>查看英文原文 · § 11.18.2</summary><div lang="en"><p>It is clear from the Isovel case that cheques, once made out and issued, cannot be stopped by the sender.</p></div></details></div>
 <div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>原书强调，已开出交付支票后才发现工作存在缺陷，按本案不能据此拒付。记住判词将支票比作手中现金的理由。</p><details class="excerpt" data-source="3"><summary>查看英文原文 · Summary</summary><div lang="en"><p>Where a cheque is issued, it cannot subsequently be stopped if it transpires the work is defective. In Isovel Contracts Ltd v. ABB (2001), the court considered that a cheque is like a bill of exchange and is as good as cash in the hand.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>教学假设 · 出票人交票后收到试压不合格报告。对方已就票据追款，项目团队另有返工报价。怎样给律师装卷？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">怎样给律师装卷？</h3><p>教学假设 · 出票人交票后收到试压不合格报告。对方已就票据追款，项目团队另有返工报价。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>先递交票证据，另附缺陷请求资料</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>把返工报价直接抵减票面金额</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>用新一期零估值替换原交票记录</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 答对了。让律师先确定票据请求的依据，并另核缺陷责任、费用及追讨渠道。</p><p>B · 报价可证明潜在损失，按书中案例仍缺在票据上直接抵扣的依据。</p><p>C · 新估值反映后来的工程判断，无法消除已交票的客观经过。应分别留档。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -466,6 +488,19 @@ if(location.protocol==='file:'){
  document.querySelectorAll('[data-file]').forEach(a=>a.href=a.dataset.file);
 }
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
 </script>
 </body>
 </html>

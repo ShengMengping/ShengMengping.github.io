@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -400,10 +422,10 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <h2><span class="num">01</span>把催收工具放回各自的用途</h2>
 <figure class="proof11"><figcaption>程序岔口 · 分清对象</figcaption><dl class="track"><div><dt>工程裁决</dt><dd>先付后争（pay now, argue later）支持迅速取得工程款，另查执行路径。</dd></div><div><dt>个人破产程序</dt><dd>债务人提出实质反请求，可能影响法定催款书能否维持。Shaw 案走到这里。</dd></div><div><dt>公司清盘程序</dt><dd>另查公司对应的呈请、异议和制止途径。书中的公司示例不能用来给个人填表。</dd></div></dl></figure>
 <p>债权人已赢一次，再让对方说同一件事仿佛架空了裁决。法官在 Shaw 案里关心的是，能否在这项反请求尚须处理时动用个人破产程序。对方本可在裁决中提出、甚至提过却失败，也未必就丧失这里的抗辩机会。</p><p>本案法定催款书因实质反请求被撤销。撤销这一步不会自动改写原裁决。沿 §11.28.5–6 的校注区分个人和公司，书中的旧门槛和期限仅供理解原文。还要问自己，债务人若真的停业，项目能收回多少？</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>胜诉证明你有追款依据，走破产程序还须另审债务争议和实质反请求。</p></aside>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>胜诉证明你有追款依据，走破产程序还须另审债务争议和实质反请求。</p></aside>
 <div class="counter11"><h3>只改一个条件</h3><p>只把有材料的反请求换成“资金下月才到”的邮件。 你会维持刚才的判断吗？</p>
 <details><summary>想好后，展开对照</summary><p>债权、债务人身份与裁决保持不变。Shaw 中的程序阻碍减弱，现金短缺仍要处理。查有无其他真实争议、可执行资产及可取得的担保，再定回收路径。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>用注册资料确认债务主体，向经办人要反请求的金额明细和附件，另列债权可执行资产与回收顺位。</p><p><a href="/posts/disputed-certificates/" data-related="17" data-local="11.17-Disputed-Certificates.html">延伸题 · 11.17 ↗</a>　对方只是要求完整审理时，另查快速判付的门槛。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>催款期限</h2>
+<div class="desk11"><h3>回到项目上</h3><p>用注册资料确认债务主体，向经办人要反请求的金额明细和附件，另列债权可执行资产与回收顺位。</p><p class="talk11"><b>Substantial cross-claim · 实质反请求</b><i lang="en">What evidence supports the amount of the cross-claim?</i>反请求金额有哪些证据支持？</p><p><a href="/posts/disputed-certificates/" data-related="17" data-local="11.17-Disputed-Certificates.html">延伸题 · 11.17 ↗</a>　对方只是要求完整审理时，另查快速判付的门槛。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>催款期限</h2>
 <div class="overview"><div><p class="lede">催款让一家暂时周转困难的公司把你排到前面，也可能让一家本来能付款的公司停业。读原书时先分公司和个人。</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>Where money remains unpaid, is the service of a statutory demand and a petition to the court for a winding-up petition an effective method of debt collection?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>法定催款书<span class="gloss" lang="en">Statutory demand</span></dt><dd>正式书面警告，书中的回应期为 21 天。</dd></div><div><dt>清盘呈请<span class="gloss" lang="en">Winding-up petition</span></dt><dd>请求法院将公司清盘。提出申请和法院下令是两个环节。</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.28.1</em>有利润也会倒闭</h3><p>应收发票迟迟不变现，公司可能因缺现钱失去经营能力。债权人常向欠款人施压。原书说，正式催款在合适情况下可能促成付款，后文又警示滥用。</p><details class="excerpt" data-source="1"><summary>查看英文原文 · § 11.28.1</summary><div lang="en"><p>Unpaid invoices are one of the main reasons why companies go out of business; it is the lack of ready cash rather than lack of profits which spells the end. Pressure, by one means or another, is usually applied to the debtor to try and secure payment. The service of a statutory demand for the money is considered a legitimate method, which may get results.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.28.2</em>书中的 £750 和 21 天</h3><p>按本节公司债务例子，到期债超过 £750 即可发书面警告，留 21 天处理。期满仍不付可能进入法院清盘申请。若一时付不起，也可能谈成分期付款（instalments）或提供资产担保（security）。</p><details class="excerpt" data-source="2"><summary>查看英文原文 · § 11.28.2</summary><div lang="en"><p>A statutory demand is a written warning, giving a debtor 21 days to pay a debt. It can be served as soon as the debt is due, but only applies if the debt is more than £750. Should the debt remain unpaid at the end of the 21-day period, a petition can be made to the court for a winding-up order to be made. If the debtor is unable to pay the amount due, the service of a statutory demand may result in the debtor agreeing to a payment plan involving instalments, or to an offer of an asset as security.</p></div></details></div>
 </div></section>
@@ -418,7 +440,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <div class="reading-block"><h3><em>§ 11.28.8</em>法院担心程序被滥用</h3><p>作者提醒，法院曾严厉批评把法定催款书当普通收债工具的做法，认为可能构成滥用法院程序（abuse of process）。</p><details class="excerpt" data-source="8"><summary>查看英文原文 · § 11.28.8</summary><div lang="en"><p>Courts, however, have been very robust in their adverse criticism of using a statutory demand as a means of debt collection, as it is regarded as an abuse of the court process.</p></div></details></div>
 <div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>法定催款以可能采取破产或清盘程序为后盾。短期现金压力可能促付，真正的债务争议却可能阻断程序并带来费用风险。先分清债务人身份与争议内容。</p><details class="excerpt" data-source="9"><summary>查看英文原文 · Summary</summary><div lang="en"><p>A statutory demand is a written warning to a debtor to pay a debt which contains the threat that, in the event of a failure to pay, the court will be petitioned to liquidate the debtor. The debtor may have failed to pay the debt as a result of a bona fide dispute. This being the case, the court will set aside the statutory demand. The threat of having a company liquidated can have the effect of securing payment when a debtor is suffering a temporary cashflow problem. However, courts have been very critical of the use of a statutory demand as a means of collecting debts, as it is regarded as an abuse of the court process.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>教学假设 · 供应商对公司有到期货款，收货方拿出同期退货签收单，金额覆盖大半本金。催收员套用个人破产的撤销期限。你先改哪一处？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">你先改哪一处？</h3><p>教学假设 · 供应商对公司有到期货款，收货方拿出同期退货签收单，金额覆盖大半本金。催收员套用个人破产的撤销期限。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>先沿个人期限排好呈请，再扣退货</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>改按公司路径审查，先勾稽退货债项</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>按开票全额发出要求，把退货留到听证</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 时间管理有价值，但公司和个人的程序入口不同。先按债务主体重排。</p><p>B · 答对了。两份资料同时改变程序和欠款净额。核公司身份、是否有真实争议和剩余无争议数。</p><p>C · 发票支持交易，却已有同期反证。先查退货影响，以免把真实争议带进错误程序。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -471,6 +493,19 @@ if(location.protocol==='file:'){
  document.querySelectorAll('[data-file]').forEach(a=>a.href=a.dataset.file);
 }
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
 </script>
 </body>
 </html>

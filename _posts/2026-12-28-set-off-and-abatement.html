@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -397,13 +419,13 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 </div><a class="refs" href="#directory">全章目录 ↓</a></div></nav>
 
 <section id="core" class="teach"><div class="wrap">
-<h2><span class="num">01</span>遮住净额，只读两行借方摘要</h2>
+<h2><span class="num">01</span>先遮住 £92,000，读扣款理由</h2>
 <figure class="proof11"><figcaption>两张估值底稿 · 假设争议金额合理</figcaption><dl class="row"><div><dt>焊缝缺陷 · 减价 abatement</dt><dd>交付价值 £100,000 − 缺陷造成的减值 £8,000 ＝ £92,000。问的是钢结构本身值多少。</dd></div><div><dt>另欠租金 · 抵销 set-off</dt><dd>钢结构仍值 £100,000。总包另主张租金债权 £8,000，须独立证明债权及抵销依据。</dd></div></dl></figure>
 <p>把返修费用拿出来，分包可能说：“你已经在向我索赔了。”这时要追问，拿这张报价是为了衡量收到的钢结构值多少，还是另要对方赔一项损失？</p><p>温布利球场 Multiplex 案中，法院认为缺陷会降低钢结构价值，必要修复费可用来衡量减值。即便文件写抵销，也要看实际算法。旧第 111 条下 KNS 区分两类主张。通知制度有后续变化，先看 §11.22.7 的年代限定。</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>在这笔工程价里衡量交付减值，另有债权要拿来冲账才进入抵销审查。</p></aside>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>在这笔工程价里衡量交付减值，另有债权要拿来冲账才进入抵销审查。</p></aside>
 <div class="counter11"><h3>只改一个条件</h3><p>只把 £8,000 的来由从焊缝本身的减值换成业主另向总包收取的停业损失。 你会维持刚才的判断吗？</p>
 <details><summary>想好后，展开对照</summary><p>钢结构的原申请与拟付净额没变。这笔损失已经转到工程之外，须查独立损失、分包责任、因果和抵销程序。收到业主索赔函还不能说明损失应由这家分包承担。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>在付款意见旁先写一行完整的算式，分清调低工作价值和冲抵另一债项，再按所适用制度核通知。</p><p><a href="/posts/cross-contract-set-off/" data-related="13" data-local="11.13-Cross-Contract-Set-Off.html">延伸题 · 11.13 ↗</a>　拟拿另一项目的债项来冲时，补查跨合同依据。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>抵销要件</h2>
+<div class="desk11"><h3>回到项目上</h3><p>在付款意见旁先写一行完整的算式，分清调低工作价值和冲抵另一债项，再按所适用制度核通知。</p><p class="talk11"><b>Diminution in value · 价值减损</b><i lang="en">How does the repair estimate reflect the reduction in value?</i>这份修复估算如何反映成果的价值减损？</p><p><a href="/posts/cross-contract-set-off/" data-related="13" data-local="11.13-Cross-Contract-Set-Off.html">延伸题 · 11.13 ↗</a>　拟拿另一项目的债项来冲时，补查跨合同依据。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>抵销要件</h2>
 <div class="overview"><div><p class="lede">收到 £100,000 申请，核完准备付 £90,000。差的 £10,000 是工作本来就不值那么多，还是你有另一笔债要抵？</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>What is the difference between set-off and abatement?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>抵销<span class="gloss" lang="en">Set-off</span></dt><dd>以对收款人的反请求减少或消灭应付额。</dd></div><div><dt>减价<span class="gloss" lang="en">Abatement</span></dt><dd>对交付成果本身重新估值，核实原请求有多少成立。</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.22.1</em>两种扣减要分别列示</h3><p>面对金钱请求，收件人往往想减少甚至消除请求额。原书分成两种路径，一条核算对方欠自己的款，一条核算自己买到的成果价值。</p><details class="excerpt" data-source="1"><summary>查看英文原文 · § 11.22.1</summary><div lang="en"><p>Where claims for money are made, those on the receiving end may often be looking for a way of reducing or eliminating the sum claimed. There are two main methods by which this can be achieved. A reduction or elimination of the sum claimed may be achieved by way of set-off; or the use of a technique known as ‘abatement’ may be applied.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.22.2</em>反请求的金额与联系</h3><p>Axel Johnson（1992）说明，债额确定或金额很容易查明的请求，即使存在争议也可能适合抵销。若金额未定，要紧密关联到不考虑反请求就支持原请求显然不公，才谈衡平抵销（equitable set-off）。</p><p>Hanak v. Green（1958）中，业主因未妥善完成索赔，承包商可用合同外额外工作、业主拒工人进场造成的损失及侵害工具的赔偿作衡平抵销。同一合同的误期约定赔偿和修复请求通常也可能符合。Gilbert Ash（1974）允许总包从建筑师给分包的证书款中抵销缺陷与延误请求。</p><details class="excerpt" data-source="2"><summary>查看英文原文 · § 11.22.2</summary><div lang="en"><p>Where the party who receives the claim has a counterclaim, he may reduce or eliminate the amount claimed by way of set-off. To qualify, the counterclaim must be for a liquidated debt or money claims which can easily and without difficulty be ascertained, which may be appropriate even if disputed, as explained in the case of Axel Johnson Petroleum AB v M G Mineral Group AG (1992). If the amount of the counterclaim is not for a liquidated debt, then to qualify for set-off the sum must be so related to the claim that it would be manifestly unjust to allow the claim without taking into account the counterclaim, referred to as ‘equitable set-off’. In the case of Hanak v Green (1958), the employer claimed damages for failure to complete properly. The contractor was held to be entitled to an equitable set-off in respect of a claim for extra work done outside the contract, loss caused by the employer’s refusal to admit the contractor’s workmen and damages for trespass to tools. Liquidated damages for delay and claims for correcting defects on the same contract will usually be regarded as grounds for equitable set-off. In Gilbert Ash (Northern) v Modern Engineering (1974), a main contractor was held entitled to set off its claims for defective work and delays from sums certified by the architect as due to a subcontractor.</p></div></details></div>
 </div></section>
@@ -417,7 +439,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <div class="reading-block"><h3><em>§ 11.22.7</em>旧第 111 条为何区分二者？</h3><p>KNS v. Sindall（2001）在旧扣款通知制度下认为，抵销需要 withholding notice，估值减价当时不适用，理由是尚未到期应付的金额无从扣留。书中提到修订后这一点尚有讨论空间，不宜把旧案直接套入减额通知制度。</p><details class="excerpt" data-source="7"><summary>查看英文原文 · § 11.22.7</summary><div lang="en"><p>The difference between set-off and abatement became relevant in respect of the requirement for a withholding notice under section 111 of the Housing Grants, Construction and Regeneration Act 1996, if payment was not to be made in respect of sums which were otherwise due.</p><p>It was held in the case of KNS Industrial Services (Birmingham) Ltd v Sindall Ltd (2001) that whilst a withholding notice was required in respect of a set-off, it was not applicable where the dispute relates to abatement. The judge, in arriving at a decision, said ‘one cannot withhold what is not due’. The wording of Section 111 has been amended by the Local Democracy, Economic Development and Construction Act 2011 and it will be a matter of debate as to whether a withholding notice will, under the new wording, be applicable in respect of abatement.</p></div></details></div>
 <div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>先辨别有没有独立反请求，再分确定债项和紧密关联的衡平抵销。若分包完工估值高于总包核价，争的是成果应值多少，这才是本节的减价问题。</p><details class="excerpt" data-source="8"><summary>查看英文原文 · Summary</summary><div lang="en"><p>Where claims for money are made, those on the receiving end may often be looking for a way of reducing or eliminating the sum claimed. There are two main methods by which this can be achieved. A reduction or elimination of the sum claimed may be sought by way of set-off, or by the use of a technique known as abatement. Where the party who receives the claim has a counterclaim, he may, subject to certain rules, reduce or eliminate the amount claimed; this is referred to as set-off. To qualify, the counterclaim must be for a liquidated debt or for money claims which can easily and without difficulty be ascertained and may be appropriate, even if disputed. If the amount of the counterclaim is not for a liquidated debt, then to qualify for set-off the amount of the set-off must be so related to the claim that it would be manifestly unjust to allow the claim without taking into account the counterclaim; this is referred to as equitable set-off. Abatement arises where there is a difference of opinion in respect of the value of the work. For example, a subcontractor, in its application for payment, may include the value of work completed at a sum which is much higher than that placed upon it by the main contractor. Before making payment, the main contractor will usually substitute his own valuation of the work; the value of the work is thus abated.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>教学假设 · 幕墙接缝返修报价 £4,500，同一缺陷又被列为独立费用 £4,500。两行都准备本期减。你先做什么？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">你先做什么？</h3><p>教学假设 · 幕墙接缝返修报价 £4,500，同一缺陷又被列为独立费用 £4,500。两行都准备本期减。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>把其中一笔改成抵销，保留两行金额</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>把两笔合并成 £9,000 修复暂估</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>把两行对应到缺陷编号和实际损失</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 改名分清了主张形式，仍可能对同一损失扣两次。要追到两笔各自的事实。</p><p>B · 合并便于呈报，现有证据仅见一份报价。先区分返修与另行造成的损害。</p><p>C · 答对了。估值和请求权可以从不同角度解释同一费用，先去重，再核有没有另一项真实损失。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -470,6 +492,19 @@ if(location.protocol==='file:'){
  document.querySelectorAll('[data-file]').forEach(a=>a.href=a.dataset.file);
 }
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
 </script>
 </body>
 </html>

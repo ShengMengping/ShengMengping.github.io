@@ -376,6 +376,28 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 .more11>summary,.counter11 summary{display:none}
 .track>div:before{border:1px solid var(--rust)}
 }
+.teach .desk11 .talk11{font-size:.96em;background:var(--paper);padding:.85em 1.1em;border-left:2px solid #afc2cb;margin:1.1em 0;overflow-wrap:anywhere}
+.teach .talk11 b,.teach .talk11 i[lang]{display:block;color:var(--ink)}
+.teach .talk11 i[lang]{font:italic 1.1em/1.58 Georgia,serif;margin:.4em 0}
+.teach a:focus-visible,.teach summary:focus-visible{outline-offset:3px}
+#rule:focus{outline-offset:4px}
+.quiz [id=question]{line-height:1.55}
+main :is(h1,h2,h3,p,summary,button,figure,aside){overflow-wrap:anywhere}
+@media print{.more11[open]>summary{display:none}.teach .proof11{break-inside:auto}.teach .proof11 dl>div{break-inside:avoid}.teach aside{break-inside:avoid}}
+
+h2 .num,.teach h2 .num{white-space:nowrap;flex:none;word-break:keep-all}
+.teach h2{font-size:clamp(1.16em,3.2vw,1.6em);align-items:baseline;line-height:1.56;text-wrap:pretty}
+.teach p,.teach dt,.teach dd,.opening11{text-wrap:pretty}
+#rule{scroll-margin-top:calc(var(--bar) + 20px)}
+.quiz .note{line-height:1.5}
+@media(max-width:680px){.teach .track>div{padding-left:1.28em}.teach h2{font-size:1.28em}.teach .proof11 figcaption{line-height:1.55}.hero .copy .tag{flex-wrap:wrap;row-gap:.32em}}
+@media print{.teach .proof11{break-inside:auto}.teach h2,h3{break-after:avoid}.more11>section{margin-inline:0}#path,#cases,#exercise{break-before:auto}.teach figure{page-break-inside:auto}.teach section{break-before:auto}}
+
+.teach .toolJump{margin-top:.8em;font-weight:600;color:#315570;text-decoration:underline;text-underline-offset:.22em;line-height:1.7}
+#calc,#gate,#trust,#amountInput,#dateReview{scroll-margin-top:calc(var(--bar) + 23px)}
+.teach details summary{padding:.9em 0;cursor:pointer}.teach .opening11 small{letter-spacing:0}
+.teach details summary:focus-visible{outline:2px solid var(--rust)}
+@media screen and (max-width:480px){.teach h2{letter-spacing:0;line-height:1.5}.teach .num{gap:9px;white-space:nowrap;flex:0 0 auto}.teach .proof11 dd{line-height:1.72}}
 /*end11*/</style>
 </head>
 <body id="top">
@@ -400,10 +422,10 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <h2><span class="num">01</span>给退件信做一次逐行批注</h2>
 <figure class="proof11"><figcaption>旧第 111 条 · 左边案情意译，右边教学改写</figcaption><dl class="row"><div><dt>原回函</dt><dd>“附件不足。按公司规定请用标准表，先找现场经理批准，再交财务。”批注：找到了处理流程，缺扣款数和实体理由。</dd></div><div><dt>模拟改写</dt><dd>“拟扣 £3,000。漏装两扇门，按每扇 £1,000 计 £2,000。另扣经确认的吊车租金 £1,000，见租赁单。”批注：两项金额可逐笔反查，实体依据与程序仍待核。</dd></div></dl></figure>
 <p>Capital 说，既然一直要求按标准表报，退件已经让 Windglass 知道为何处理不了。争议点是这个格式有无写进双方合同，以及退件有没有告诉分包哪笔钱因何被扣。案中没有约束双方的格式义务，函中也找不出金额和相应理由。</p><p>裁决员认为通知无效。后来补提的延期与缺陷没能挡住当期付款。法院驳回对裁决权限的挑战并命付款。原书列的裁决额与两份申请之和有出入，保留 §11.24.7 的数字，别拿差额自行倒算利息。</p><p>这里讲的是旧扣款通知（withholding notice）。修订后减额通知还要说明通知时认为应付多少及其计算基础。上图的 £3,000 只示范旧制内容核对。两种制度都还要另核发送人、时限与送达。</p>
-<aside id="rule"><small>核心原则　<i lang="en">Golden Rule</i></small><p>旧制下，多项扣款须在规定时间内把每个理由与对应金额配成对。</p></aside>
+<aside id="rule" tabindex="-1"><small>核心原则　<i lang="en">Golden Rule</i></small><p>旧制下，多项扣款须在规定时间内把每个理由与对应金额配成对。</p></aside>
 <div class="counter11"><h3>只改一个条件</h3><p>只把模拟信的寄达时间改为通知截止日后一天。 你会维持刚才的判断吗？</p>
 <details><summary>想好后，展开对照</summary><p>分项金额、理由和收件人都不变。文字够细仍补不上迟到的一天。先找送达条款、回执与倒推表，再另管后续实体请求。</p></details></div>
-<div class="desk11"><h3>回到项目上</h3><p>把回函打印成三列，圈拟扣金额、所依据的具体事实和送达证据，分清它是退件、付款还是减额通知。</p><p><a href="/posts/payment-applications/" data-related="20" data-local="11.20-Payment-Applications.html">延伸题 · 11.20 ↗</a>　比较旧制和 JCT 2011 申请及通知的金额后果。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>金额理由</h2>
+<div class="desk11"><h3>回到项目上</h3><p>把回函打印成三列，圈拟扣金额、所依据的具体事实和送达证据，分清它是退件、付款还是减额通知。</p><p class="talk11"><b>Grounds for withholding · 扣款理由</b><i lang="en">Please allocate the proposed deduction to each stated ground.</i>请按所列理由分别注明拟扣金额。</p><p><a href="/posts/payment-applications/" data-related="20" data-local="11.20-Payment-Applications.html">延伸题 · 11.20 ↗</a>　比较旧制和 JCT 2011 申请及通知的金额后果。</p></div></div></section><div id="study"><div class="wrap"><details class="more11"><summary>原书精读 · 展开中文详解、英文原文和原书小结</summary><section id="studyBody"><div class="wrap"><h2><span class="num">01</span>金额理由</h2>
 <div class="overview"><div><p class="lede">一封信解释了为什么财务不处理申请，却没有写扣多少、哪笔为什么扣。Windglass 案把这两类信息的差别讲得很清楚。</p><details class="excerpt" data-source="0"><summary>查看英文原文 · 本节问题</summary><div lang="en"><p>Where a party to a construction contract is due to make a payment to the other party, any intention to reduce the sum due under the contract by way of set-off, for example in respect of delay, will require a withholding notice to be served. What information must be included in the withholding notice to ensure that it is valid?</p></div></details></div><figure><figcaption>术语对照</figcaption><dl class="items"><div><dt>扣款通知<span class="gloss" lang="en">Withholding notice</span></dt><dd>原书此节讨论旧制度，在规定时间前逐项说明金额和理由。</dd></div><div><dt>减额通知<span class="gloss" lang="en">Pay less notice</span></dt><dd>修法后的用词和应列内容另见 11.20。先识别制度再数天数。</dd></div></dl></figure></div><div class="reading-block"><h3><em>§ 11.24.1</em>旧第 111 条要求写到多细？</h3><p>原书引 1996 年法，若要扣住本来应付的款项，须有有效通知。第 110(2) 条的通知符合要求也可兼用。一个理由写拟扣金额及依据；多个理由分别写每一理由及对应金额。</p><p>须在最终付款日前预留规定期间。书中旧版法定方案（Scheme for Construction Contracts）给的是提前七天，这里不能套用 11.20 范本中的五天。</p><details class="excerpt" data-source="1"><summary>查看英文原文 · § 11.24.1</summary><div lang="en"><p>Section 111 of the Housing Grants, Construction and Regeneration Act 1996 includes the following provisions regarding withholding notices: A party to a construction contract may not withhold payment under the final notice of payment of a sum due under the contract unless he has given an effective notice of intention to withhold payment. The notice mentioned in section 110(2) may suffice as a notice of intention to withhold payment if it complies with the requirements of this section. To be effective the notice must specify:</p><p>• The amount proposed to be withheld and the grounds for withholding payment or</p><p>• If there is more than one ground, each ground and the amount attributable to it, and must be given not later than the prescribed the prescribed period before the final date for payment. The ‘prescribed period’ provided in the Scheme for Construction Contracts is seven days before the final date for payment.</p></div></details></div>
 <div class="reading-block"><h3><em>§ 11.24.2</em>书面、按时、内容看实质</h3><p>Strathmore（2001）强调书面；VHE（2001）强调在最终付款日前满足规定时限。对形式，法院倾向务实判断，通常不会接受为制造无效而生造的形式争论。</p><details class="excerpt" data-source="2"><summary>查看英文原文 · § 11.24.2</summary><div lang="en"><p>The courts have given some guidelines regarding withholding notices, which include the following:</p><p>• To be effective, a withholding notice must be in writing: Strathmore Building Services v Colin Greig (2001);</p><p>• To be effective, a withholding notice must be issued at the requisite time before the final date for payment: VHE v RBSTB (2001);</p><p>• The courts take a practical view of the contents of a withholding notice and will not accept any contrived or artificial arguments concerning the form of the notice, aimed at trying to establish that they are invalid.</p></div></details></div>
 </div></section>
@@ -417,7 +439,7 @@ details.more11::details-content,details.counter11::details-content,.counter11 de
 <div class="reading-block"><h3><em>§ 11.24.7</em>为什么判付 £185,033？</h3><p>裁决员命 Capital 付 £185,033。Capital 拒绝，称裁决员以未列理由认定通知无效超出管辖。法院驳回并命其按裁决金额支付。原书两笔申请合计 £166,000，未在此节解释与裁决额之差，不能自行把差额认作利息。</p><details class="excerpt" data-source="7"><summary>查看英文原文 · § 11.24.7</summary><div lang="en"><p>The adjudicator, in his decision, ordered Capital to pay Windglass a sum of £185,033. Capital refused to make payment, on the grounds that the adjudicator had exceeded his jurisdiction when he concluded that the withholding notice was invalid due to there being no stated grounds for withholding. The court rejected this contention and ordered Capital to pay Windglass the sum included in the adjudicator’s decision.</p></div></details></div>
 <div class="book-summary"><h3>原书小结 · <i lang="en">Summary</i></h3><p>按本节旧制，要在规定时间送达有效通知，清楚写每笔金额和理由。即使有可成立的延误反请求，漏掉这些要求也可能挡不住到期工程款的支付。</p><details class="excerpt" data-source="8"><summary>查看英文原文 · Summary</summary><div lang="en"><p>The Housing Grants, Construction and Regeneration Act 1996 makes it clear that there is no entitlement to set-off unless a valid withholding notice has been served in the correct timescale. The notice must state the amount to be withheld and the grounds for it being withheld. The courts will not allow any deviation from these requirements. In the absence of proper compliance, it will not be possible to resist making a payment of a sum due under the contract, despite there being valid entitlement to cross claims for matters such as delay.</p></div></details></div></div></section>
 <section id="exercise" class="quiz"><div class="wrap">
-<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">这份意见，你会签哪一条？</h3><p>教学假设 · 适用本节旧制。函件已及时送达，写着“延误及污染清理合计扣 £9,000”，没有附表。期限还有半天。怎样补强？</p><p class="note">教学假设 · 先选处理意见，再看对应理由。</p></div>
+<div><h2><span class="num">04</span>换个项目</h2><h3 id="question">怎样补强？</h3><p>教学假设 · 适用本节旧制。函件已及时送达，写着“延误及污染清理合计扣 £9,000”，没有附表。期限还有半天。</p><p class="note">先选处理意见，再看对应理由。</p></div>
 <div class="answers" role="group" aria-labelledby="question">
 <button data-choice="A" aria-pressed="false" type="button"><b>A</b><span>保留原合计，补充现场退件流程</span></button><button data-choice="B" aria-pressed="false" type="button"><b>B</b><span>保留现函，结算时附两张费用明细</span></button><button data-choice="C" aria-pressed="false" type="button"><b>C</b><span>在截止前分列两笔及各自事实并送达</span></button>
 <p id="feedback" role="status"></p><noscript><details><summary>查看推理</summary><p>A · 流程能解释为何复核，仍缺每笔扣款对应的理由和数额。应先拆分。</p><p>B · 明细有助索赔，却可能错过本期的通知期限。先处理正在运行的时钟。</p><p>C · 答对了。合计能对账，但两个理由尚不能各自对数。按可支持的数字分开列明并保留送达回执。</p></details></noscript></div></div></section><section id="sources"><div class="wrap"><h2>参考资料</h2>
@@ -470,6 +492,19 @@ if(location.protocol==='file:'){
  document.querySelectorAll('[data-file]').forEach(a=>a.href=a.dataset.file);
 }
 
+const printLesson11=document.querySelector('details.more11');
+window.addEventListener('beforeprint',()=>{printLesson11.dataset.previous=String(printLesson11.open);printLesson11.open=true;});
+window.addEventListener('afterprint',()=>{printLesson11.open=printLesson11.dataset.previous==='true';});
+function directLesson11(){
+ const id=location.hash.slice(1);
+ if(!id)return;
+ const item=document.getElementById(id);
+ const parent=item?.closest('details.more11');
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>item.scrollIntoView({block:'start'}))}
+ if(id==='directory')document.getElementById(id).open=true;
+}
+window.addEventListener('hashchange',directLesson11);
+directLesson11();
 </script>
 </body>
 </html>
