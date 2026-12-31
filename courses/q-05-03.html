@@ -1,0 +1,215 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>5.3 · 承包商进度计划中的浮时归谁，建筑师或工程师，还是承包商？</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f8f4;color:#192e39;font:17px/1.9 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}main,nav{width:min(760px,91%);margin:auto}main{padding:32px 0 76px}nav,.nav{display:flex;justify-content:space-between;gap:16px;align-items:center;font-size:14px;flex-wrap:wrap}nav{padding:18px 0;border-bottom:1px solid #c5d1cf}a,summary{color:#006a61;text-underline-offset:4px}b,strong{font-weight:680}h1,h2{line-height:1.43;letter-spacing:-.035em;text-wrap:balance;margin:10px 0 16px}h1{font-size:clamp(30px,5vw,44px);font-family:Georgia,"Songti SC",serif}h2{font-size:clamp(23px,4vw,29px)}small,.meta,footer{font-size:14px;color:#536970}.meta{font-weight:600;color:#096e62;letter-spacing:.04em}p{margin:14px 0}.eng{font:italic 19px/1.5 Georgia,serif;color:#526471;margin-top:-6px}.hook{font-size:1.1em;margin-top:28px}.lead{border-left:4px solid #168776;padding:12px 20px;background:#e4f2eb}.lead b{display:block;font-size:14px;color:#076858}section,footer{border-top:1px solid #ccd6d3;margin-top:38px;padding-top:30px}.flow,.pair{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:20px 0}.pair{grid-template-columns:1fr 1fr;gap:14px}.flow div,.pair div,fieldset,details{background:white;border:1px solid #d4dfdb;border-radius:12px;padding:16px 18px;font-size:16px;position:relative}.flow div{background:#183a46;color:white;text-align:center}.flow div+div:before{position:absolute;content:"→";top:calc(50% - 14px);left:-22px;color:#007369}.flow b,.pair b{display:block}.flow b{color:#a1ebd8}.pair b{color:#00695d}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:16px}th,td{border-bottom:1px solid #ced9d8;padding:10px 14px;text-align:left;vertical-align:top}th{background:#e6eeea}td:first-child{font-weight:600;width:34%}fieldset{margin:22px 0;min-width:0;padding:20px}legend{color:#00685f;font-size:14px;font-weight:bold}button,input{font:inherit;accent-color:#007663}button,summary,label{cursor:pointer}button{border-radius:8px;text-align:left;display:block;width:100%;color:inherit;border:1px solid #ccdad6;padding:9px 14px;margin-top:9px;background:#fafbf9;line-height:1.6;min-height:46px}button:hover,button[aria-pressed=true]{border-color:#087565;background:#e3f3ed}button.wrong[aria-pressed=true]{border-color:#ac5c23;background:#fff1e3}button:focus-visible,summary:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #ce7b2d;outline-offset:3px}output{display:block;color:#056556;font-weight:550}output:not(:empty){margin-top:16px}output.wrong{color:#94421a}label{display:flex;align-items:baseline;gap:10px;padding:7px 0}input[type=checkbox]{width:18px;height:18px;flex:none}summary{font-weight:600}details p{margin-bottom:0}.term{font:600 20px/1.55 Georgia,serif;margin-top:22px}.term small{display:inline-block;margin-left:12px}.en{font-family:Georgia,serif;font-size:18px}.end{background:#173845;color:#fff;padding:22px;border-radius:12px;font-size:19px;font-weight:600;margin-top:30px}footer a{display:block;margin:6px 0}.nav{margin-top:30px}progress{width:100%;height:3px;accent-color:#128875;position:fixed;z-index:5;top:0;left:0;border:0}progress::-webkit-progress-bar{background:transparent}progress::-webkit-progress-value{background:#128875}.reset{width:auto;font-size:14px;margin-left:auto}noscript{color:#8a4110}
+@media(max-width:590px){.flow,.pair{grid-template-columns:1fr}.flow div{padding:10px}.flow div+div:before{content:"↓";left:calc(50% - 6px);top:-29px}fieldset{padding:14px}main{padding-top:24px}th,td{padding:8px}body{font-size:16px}}
+@media print{nav,button.reset,progress,.nav{display:none}body{background:white;color:black}main{width:100%}.flow div,.flow b,.end{background:white;color:black}details>*,details:not([open])>*{display:block}fieldset,.pair,table{break-inside:avoid}}
+.wrapCourse{font:700 12px Georgia;letter-spacing:.14em;color:#ae5526}.meta{font-size:13px;letter-spacing:.09em}h1{font:700 clamp(25px,3.3vw,37px)/1.5 'Microsoft YaHei',sans-serif;text-wrap:pretty;color:#163643}
+main{padding-top:38px}.lead{margin-top:22px}.lead b{letter-spacing:.1em}section .meta{display:flex;align-items:center;gap:10px}section .meta:before{content:'';width:20px;height:2px;background:#af5a2e}
+input[type=text]{padding:8px;background:#fff;border:1px solid #a3b9b5;border-radius:5px;min-width:0;width:100%;color:inherit}input[aria-invalid=true]{border-color:#954018}
+form{margin-top:22px;padding:18px;border:1px solid #aec8c0;background:#eef5ef;border-radius:12px}form .nums{display:grid;grid-template-columns:1fr 1fr;gap:10px}form label{display:block;font-size:15px}
+form output div{display:flex;justify-content:space-between;gap:10px;font-variant-numeric:tabular-nums;border-bottom:1px solid #c8d7d4;padding:.38em 0}
+.hub .card,.menu a,.menu li{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.menu a,.hub a{color:#163d48;text-decoration:none}.menu li{padding:11px 6px;justify-content:flex-start;border-bottom:1px solid #dbe2dd}.menu b{font-family:Georgia;color:#ae5526;min-width:3.1em}
+.menu a{font-weight:600}.menu ol{padding:0}.menu summary{font-weight:650;display:list-item}.menu small{float:right;font-weight:400}.menu details{margin:12px 0}.menu .card{border-bottom:1px solid #cad8d4;padding:.72em 0;align-items:center}.menu a:hover{text-decoration:underline}.card small{flex:none;color:#086359}.menu input{padding:12px 14px}.menu .catalog{margin:35px 0 12px}.menu .card b{display:block;font-size:14px}
+nav a{margin-left:auto}nav b{color:#193e4b}summary{padding:.27em 0}button{touch-action:manipulation}.directory a{display:block}
+@media(max-width:500px){form .nums{grid-template-columns:1fr}.menu details{padding:12px}.menu summary small{float:none;display:block}.menu .card{display:block}.menu li{gap:5px}main{padding-top:24px}.tag{font-size:11px}nav{gap:9px}.flow div{line-height:1.7}}
+@media print{.menu form,.menu input,form button{display:none}details p{display:block!important}h1{font-size:17pt}h2{break-after:avoid}details{break-inside:avoid}}.menu summary small{font:500 13px system-ui;margin-left:8px;color:#5a706c}.menu li[hidden]{display:none}.menu a{flex:1;justify-content:flex-start}.menu a b{flex:none}.menu li>a>div{flex:1}.card{gap:6px}.menu details{background:#fff}.menu{padding-bottom:50px}input[type=search]{min-width:0;width:100%;border:1px solid #8baca8;padding:.6em}label{align-items:center}.lead{line-height:1.85}.menu li a,nav a,.nav a{padding-block:.5em}.menu li{padding-block:.35em}.menu ol{list-style:none}.menu .card b{font-size:.84em}.menu small{float:none}details{margin:1em 0}button.reset{width:auto}form input{font-variant-numeric:tabular-nums}form output{font-size:16px}fieldset button{white-space:normal} .hero{overflow-wrap:anywhere} button:focus-visible,summary:focus-visible{outline:3px solid #a2491d} label input{align-self:center}td{min-width:5em}.menu .hub{margin:22px 0 42px}.menu input{font-size:16px}
+/* QS NAV */@media print{footer{break-inside:avoid}summary{color:#1c353d}form{break-inside:avoid}}nav b{font-size:15px;letter-spacing:.04em}
+.menu .hub{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:12px;margin:20px 0 32px}
+.menu .card{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;line-height:1.65;padding:17px 19px;border:1px solid #c6d8d4;background:#fff;border-radius:10px}
+.menu .card b{font-size:13px;display:block;margin-bottom:.6em}
+.menu .card small{color:#127063;margin-top:.55em}.menu .card:focus-visible,.menu .card:hover{background:#e6f4ed;border-color:#488780}
+.menu .courseJump{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}.menu .courseJump a{padding:5px 11px;font-size:14px;background:#e6efed;color:#14574f;border-radius:5px}
+.menu #all{scroll-margin-top:15px} .menu>label{display:block}.menu>input{background:white}.menu>details>summary small{font-weight:500}
+.menu details>ol>li{align-items:baseline}.menu details>ol>li>b{align-self:baseline}.menu li>a{gap:.6em}
+@media(max-width:600px){.menu .hub{gap:9px}.menu .card{padding:13px 15px}.menu .card small{display:none}.menu .card b{margin-bottom:4px}.menu .card div{width:100%}.menu .card{font-size:16px}}
+@media(max-width:355px){.menu .card div{overflow-wrap:anywhere}}.menu details{scroll-margin-top:14px}fieldset:focus-within{border-color:#56958c}
+</style></head><body><progress value="0" max="100" aria-label="阅读位置"></progress>
+<nav><a style="color:inherit;text-decoration:none" href="/">← 个人主页</a><a href="/categories/contract/#q-5-3">课程目录</a></nav><main><div class="meta">5.3　/　Programme · 施工进度计划</div><h1>承包商进度计划中的浮时归谁，建筑师或工程师，还是承包商？</h1><p class="eng" lang="en">Who can use the float in the contractor’s programme?</p><small>原书第 86–88 页　·　PDF 第 112–114 页</small><p class="hook">教学假设。海外商场约第 100 日竣工，你的总包计划第 94 日交。此前已消耗两天余量。现在业主改了扶梯接口，确实让计划完工又往后推八天。计划员写申请八天，顾问 QS 拿笔圈了四天。你能让这两个人把各自减掉的那个日期写出来吗？</p><div class="lead"><b>本课判断</b>先问这段机动时间夹在哪两个日期之间。再问合同用哪个日期作比较，事件发生时这条路径还剩多少余量。时间、干扰费用和误期责任各自核证。</div><section><div class="meta">原书 §§5.3.1–3 · 时间储备</div><h2>六天是藏在工序里，还是留在终点前？</h2><p>地质、罢工、天气、缺工缺料甚至自己返修，哪个风险由谁接要翻风险表。承包商凭经验留一些时间应对不确定性。作者说，当风险更多落在承包商身上，认真做风险分析和留余地尤其重要。</p><div class="scroll"><table><thead><tr><th scope="col">教学图解</th><th scope="col">从哪儿量</th><th scope="col">用掉会先影响谁</th></tr></thead><tbody><tr><td>工序内储备</td><td>估算四天却排了六天</td><td>先问那两天有没有已经算进工序工期。</td></tr><tr><td>自由浮时 free float</td><td>本工序推后多少还不推后紧后工序最早开始</td><td>超过它，下一班可能要改日历。</td></tr><tr><td>总浮时 total float</td><td>该路径在既定完成约束下还能推多少</td><td>可能与同一路径其他工作共享，逐行相加会重复。</td></tr><tr><td>尾部浮时 terminal float</td><td>计划完工和合同竣工之间的距离</td><td>提前交付的余地缩水，合同日可能还没动。</td></tr></tbody></table></div><p>图纸发晚了，恰好只烧掉一段余量。业主会问，竣工日没动，为什么要批延期？总包会问，为我自己承担的风险留下的时间，用完了谁给我补？还得单看调序、停等和额外投入，未晚交能回答的只是其中一项。</p><details><summary>原书引的美国材料有三层意思</summary><p>作者经 Pickavance 所著工程延误专书第 335 页，提到 Heat Exchangers（1963），设计原因属业主，延长工期时保留承包商原先留出的非必需缓冲。更早的陆军工程争议机构也认可重新排程的空间。书引 Natkin and Co v George A Fuller（1972）的管理争议又区分，可用总浮时统筹多家作业，自由浮时留给个别承包商调一项工作，并表达两种浮时均不宜拿来安排变更。这些历史线索来自原书的二手引述。</p></details></section><section><div class="meta">原书 §5.3.4 · Isle of Man</div><h2>五周保险已经起了作用，还能卖给分包一次吗？</h2><p>Ascon Contracting v McAlpine Construction（1999）。Douglas 海边五层 Villiers 工程的钢筋混凝土板、地下室周边墙和层间柱分包。书列二十九周，1996 年 8 月 28 日起，1997 年 3 月 5 日到期，5 月 9 日实际完工，约晚九周，未批延期。以下按书中日期列账。</p><p>Ascon 要求延期及 £337,918。总包反称已向业主承担当期约定误期赔偿 £175,000，另追自身损失。最终和解材料却载一笔涵盖总包所有请求的 £9,475，明示没有扣这笔误期赔偿。还要看总包的另一项理由，若各家准时，包括自己也准时，整个项目本可早五周。这五周原拟留给自己，现被其他分包用掉。</p><fieldset><legend>先做判断</legend><b>总包要把已失去的五周单独向分包收钱。哪份证据最能改变审核？</b><button type="button" aria-pressed="false" class="wrong" data-feedback="再想一步。分包自身超期与上游实际支出属于两本账。还要看余量保护了什么、总包究竟付过什么。">分包确实晚九周，足够证明总包损失五周</button><button type="button" aria-pressed="false" class="" data-feedback="判断正确。书述法官不接受这条转嫁路径。余量已有吸收延误、免去上游超期后果的用途。其他损失还需逐项证明。">上游和解已明确没有扣该笔误期赔偿，先对照实际获益</button><button type="button" aria-pressed="false" class="wrong" data-feedback="再想一步。机械相乘既没证明上游实扣，也没给出下游承担这笔钱的条款。先调和解原件和付款记录。">把五周乘上游周罚率，恰好得到索回金额</button><output aria-live="polite"></output><button class="reset" type="button">重置本题</button><noscript><p>分包确实晚九周，足够证明总包损失五周 — 再想一步。分包自身超期与上游实际支出属于两本账。还要看余量保护了什么、总包究竟付过什么。</p><p>上游和解已明确没有扣该笔误期赔偿，先对照实际获益 — 判断正确。书述法官不接受这条转嫁路径。余量已有吸收延误、免去上游超期后果的用途。其他损失还需逐项证明。</p><p>把五周乘上游周罚率，恰好得到索回金额 — 再想一步。机械相乘既没证明上游实扣，也没给出下游承担这笔钱的条款。先调和解原件和付款记录。</p></noscript></fieldset><details><summary>判决走到哪里，作者又走了哪一步？</summary><p>法官驳回总包这项浮时利益主张。总包已经在对上关系中得到缓冲，不能就同一利益再向分包收取。作者据此看出先发生的事件先用浮时的倾向。</p></details></section><section><div class="meta">原书 §§5.3.5–7 · 两种比较日期</div><h2>把第 100 日和第 94 日分别当一次尺子</h2><p>Royal Brompton Hospital v Hammond（2002）。按原书转述，Lloyd 讨论管理人要计算未用的浮时，竣工若不会越过当时有效的合同日，取得延期很难。作者也提到一个次序上的不公平，业主先吃掉余地，随后承包商出错就可能跨线。书中记述还讨论由管理人事先提示后来由其造成延误时、以相关浮时为限的处理。这里保留原文的主体限制。</p><div class="pair"><div><b>原书所引 SCL 2002 年议定书</b>没有相反明文时，业主风险事件先耗当时受影响路径的剩余总浮时，只把预计跌到零以下的部分拿来讨论延期。之后承包商再误事并推晚竣工，按书中条件有误期赔偿风险。</div><div><b>原书所述 NEC 工程施工合同</b>计划分别标计划完工、合同竣工与浮时。补偿事件引起的计划完工推迟，同已接受计划中的计划完工比较，指引解释可保住提前计划在尾部留下的间隔。</div></div><p>作者小结倾向承包商有权为风险和改错自行重排，提到美国案例的支持，也列出英国案例与 2002 年议定书表现出的先用先得思路。转到另一版本时，要重新找完成基准、事件时点和明文分配。</p></section><section><div class="meta">海外商场 · 教学假设</div><h2>把事件拖到浮时用完的第二天试试看</h2><p>只有一条控制路径，日序为连续日，先前消耗只来自更早的作业偏移，合同日未调。假设新增事件全部作用在计划完工上，没有同时延误、赶工或其他逻辑变化。下表比较两种方法的日期差，不代签延期。</p><form data-model="float"><b>同一事件，两种日期比较 · 日序</b><div class="nums"><label>基准计划完工日<input type="text" inputmode="decimal" maxlength="16" autocomplete="off" value="94"></label><label>原合同竣工日<input type="text" inputmode="decimal" maxlength="16" autocomplete="off" value="100"></label><label>已证实对计划完工的推迟（日）<input type="text" inputmode="decimal" maxlength="16" autocomplete="off" value="8"></label><label>上一次预测已用掉的尾部浮时（日）<input type="text" inputmode="decimal" maxlength="16" autocomplete="off" value="2"></label></div><output aria-live="polite"></output><button type="reset">恢复例题</button></form><p>可用尾部浮时为 100 − 94 − 2 ＝ 4 日。新预测为 94 ＋ 2 ＋ 8 ＝ 第 104 日。以第 100 日作界，超出四日。若要保留当时四天间隔，合同日须推至第 108 日，移动八天。核回 108 − 104 ＝ 4。</p><fieldset><legend>切换情境</legend><b>保持八天技术影响，调上方的已用天数。</b><button type="button" aria-pressed="false" class="" data-feedback="第 102 日可完，越期两天。保留六日原间隔则需移动八天。">此前未动用</button><button type="button" aria-pressed="false" class="" data-feedback="开场已在第 100 日，两种口径都会推出八天。数字相同也须说明依据。">此前刚好用完六天</button><output aria-live="polite"></output><button class="reset" type="button">重置本题</button><noscript><p>此前未动用 — 第 102 日可完，越期两天。保留六日原间隔则需移动八天。</p><p>此前刚好用完六天 — 开场已在第 100 日，两种口径都会推出八天。数字相同也须说明依据。</p></noscript></fieldset><fieldset><legend>先做判断</legend><b>把新增八天改为三天，仍已用两天。题设采用先用完余量的口径，业主改图还让安装队多搬了两次。该怎么登记？</b><button type="button" aria-pressed="false" class="wrong" data-feedback="再想一步。这条链可以容纳三天。另查确实发生的搬移费与合同补偿事由，避免拿天数代替成本。">直接延三天并照付三天管理费</button><button type="button" aria-pressed="false" class="wrong" data-feedback="再想一步。班组的实际搬移可能发生在余量内。查指令、人员和机械记录，另评干扰费用。">竣工没推后，连搬移记录也可以撤掉</button><button type="button" aria-pressed="false" class="" data-feedback="判断正确。剩余四天，使用三天仍有一天。另查改图和搬移之间的联系、费用依据及是否已经计入变更。">本模型预计未越期，留下搬移记录独立审费</button><output aria-live="polite"></output><button class="reset" type="button">重置本题</button><noscript><p>直接延三天并照付三天管理费 — 再想一步。这条链可以容纳三天。另查确实发生的搬移费与合同补偿事由，避免拿天数代替成本。</p><p>竣工没推后，连搬移记录也可以撤掉 — 再想一步。班组的实际搬移可能发生在余量内。查指令、人员和机械记录，另评干扰费用。</p><p>本模型预计未越期，留下搬移记录独立审费 — 判断正确。剩余四天，使用三天仍有一天。另查改图和搬移之间的联系、费用依据及是否已经计入变更。</p></noscript></fieldset><fieldset><legend>审核清单</legend><b>给延期报告标清基准</b><label><input type="checkbox">列事件当日被接受计划、当期更新及合同日期。</label><label><input type="checkbox">画出受影响路径、紧后限制和当时可用浮时。</label><label><input type="checkbox">查明文本是否保留提前完工的尾部间隔。</label><label><input type="checkbox">把工期影响、实际干扰、已抵扣的赔偿分别查证。</label><output aria-live="polite"></output><button class="reset" type="button">重置本题</button><noscript></noscript></fieldset></section><section><h2>现场怎么说</h2><div class="term"><span lang="en">terminal float</span><small>尾部浮时</small></div><div class="en" lang="en">How much terminal float remained before the change?</div><small>变更之前还剩多少尾部浮时？</small></section><div class="end">问浮时归谁之前，先把它两端的日期标出来。</div><footer><b>出处与适用范围</b><p>Roger Knowles, <i>200 Contractual Problems and their Solutions</i>, 3rd ed., §5.3</p><p>第三版 §5.3.1–7 及小结，纸书 86–88 页。判例据原书转述，另列的核验材料见下。</p><a href="https://www.neccontract.com/getmedia/bd339d15-91fd-4b71-a712-71005222d679/Questions-and-Answers_NEC_Programme_Webinar.pdf" rel="noreferrer">NEC 官方问答 · 核对尾部浮时术语和计划完工比较</a><p>本课据 2012 年第三版所述合同与裁判背景教学。现场练习为虚构，移用于其他国家或版本须重查签署文件及适用法律。</p></footer><div class="nav"><a href="q-05-02.html">← 上一课 5.2</a><a href="q-05-04.html">下一课 → 5.4</a></div></main>
+<script>
+const bar=document.querySelector("progress");
+function reading(){bar.value=100*scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)}
+addEventListener("scroll",reading,{passive:true});addEventListener("resize",reading);reading();
+for(const group of document.querySelectorAll('fieldset')){
+ const choices=group.querySelectorAll('button[data-feedback]'),out=group.querySelector('output');
+ choices.forEach(b=>b.addEventListener('click',()=>{
+  choices.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  out.className=b.className;out.textContent=b.dataset.feedback;reading()
+ }));
+ group.querySelectorAll('input').forEach(c=>c.addEventListener('change',()=>{out.textContent='已核对 '+group.querySelectorAll('input:checked').length+' / '+group.querySelectorAll('input').length}));
+ group.querySelector('.reset').addEventListener('click',()=>{choices.forEach(b=>b.setAttribute('aria-pressed','false'));group.querySelectorAll('input').forEach(c=>c.checked=false);out.textContent='';reading()});
+}
+</script><script>for(const box of document.querySelectorAll('form[data-model]')){
+ const output=box.querySelector('output'),fields=[...box.querySelectorAll('input')]
+ const money=v=>(v<0?'−':'')+Math.abs(v/100).toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2})
+ const line=(label,value)=>{const row=document.createElement("div"),b=document.createElement("strong");b.textContent=box.dataset.model==='review'?String(value):money(value);row.append(label,b);output.append(row)}
+ const update=()=>{
+  output.replaceChildren()
+  for(const a of fields){
+   const valid=/^\d{1,8}(\.\d{1,2})?$/.test(a.value.trim())
+   a.setAttribute('aria-invalid',String(!valid))
+   if(!valid){output.textContent='请填写非负数字，整数最多八位，小数最多两位。';return}
+  }
+  const [v,p,d,r]=fields.map(f=>Math.round(Number(f.value)*100))
+  if(box.dataset.model==='cap'){
+   const committed=p+d
+   line('下单前累计承诺',committed)
+   line('下单前可用余额',Math.max(0,v-committed))
+   line('下单后累计承诺',committed+r)
+   line('补足全部承诺尚缺',Math.max(0,committed+r-v))
+   output.append('只算额度，另查有效期、可下单范围和权限。')
+   return
+  }
+  if(box.dataset.model==='float'){
+   const [base,end,move,used]=fields.map(f=>Number(f.value))
+   if(![base,end,move,used].every(Number.isInteger)||Math.max(base,end,move,used)>3650||base>end||used>end-base){
+    output.textContent='请填非负整日（上限3650）。计划日须不晚于合同日，已用量不能超过原差。'
+    return
+   }
+   const left=end-base-used
+   line('事件前可用尾部浮时（日）',left*100)
+   line('受影响后的计划完工日',100*(base+used+move))
+   line('保留原剩余间隔时合同日须移（日）',move*100)
+   line('先用尽剩余浮时后超期（日）',Math.max(0,move-left)*100)
+   output.append('假定一条控制路径，所填推迟不含已使用的浮时。')
+   return
+  }
+  if(box.dataset.model==='overlap'){
+   const [owner,trade]=fields.slice(0,2).map(f=>Number(f.value))
+   if(!Number.isInteger(owner)||!Number.isInteger(trade)||Math.max(owner,trade)>3650){
+    output.textContent='工期请填0至3650的整日。'
+    return
+   }
+   const extra=Math.max(0,owner-trade)
+   line('两项同时足以阻工（日）',Math.min(owner,trade)*100)
+   line('仅总包障碍尚在（日）',Math.max(0,trade-owner)*100)
+   line('仅业主障碍尚在（日）',extra*100)
+   line('合计受阻时长（日）',Math.max(owner,trade)*100)
+   line('单独增加的维持费',extra*d)
+   line('加独立支出后待审金额',extra*d+r)
+   output.append('独立支出须另有因果证据。费用估算不决定延期。')
+   return
+  }
+  if(box.dataset.model==='trace'){
+   const excluded=p+d+r
+   if(excluded>v){output.textContent='扣项大于初报数。检查重复扣减、币种和结算期间。';return}
+   line('剔除及另列合计',excluded)
+   line('余项待查',v-excluded)
+   output.append('仅核算术。还须用同期记录解释剩余支出。')
+   return
+  }
+  if(box.dataset.model==='paths'){
+   const [a,b,j,delay]=fields.map(f=>Number(f.value))
+   if(![a,b,j,delay].every(Number.isInteger)||Math.max(a,b,j,delay)>3650){
+    output.textContent='请输入0到3650的整日。'
+    return
+   }
+   const early=Math.max(a,b),late=Math.max(a+delay,b)
+   line('原计划完工日',100*(early+j))
+   line('事件后完工日',100*(late+j))
+   const controlling=(x,y)=>x===y?'两线同时控制':x>y?'A 线控制':'B 线控制'
+   output.append('原来'+controlling(a,b)+'，调整后'+controlling(a+delay,b)+'。')
+   line('计划完工推迟（日）',(late-early)*100)
+   return
+  }
+  if(box.dataset.model==='shift'){
+   const [due,order,shift,handover]=fields.map(f=>Number(f.value))
+   if(![due,order,shift,handover].every(Number.isInteger)||Math.max(due,order,shift,handover)>3650||order<=due||handover<=order||shift>handover-order){
+    output.textContent='请填0到3650的整日。指令应在到期以后、交付以前，新增影响不能超过指令到交付的区间。'
+    return
+   }
+   line('合同日加净影响（日序）',(due+shift)*100)
+   line('若改由发令日加相同天数（日序）',(order+shift)*100)
+   line('按后一种算法会覆盖的既有落后（日）',(order-due)*100)
+   line('净调整后至实际交付的间隔（日）',(handover-due-shift)*100)
+   output.append('最后一行仅为日期差，另核责任与扣偿程序。')
+   return
+  }
+  if(box.dataset.model==='finance'){
+   const weeks=Number(fields[3].value)
+   if(p>10000||d>10000||!Number.isInteger(weeks)||weeks>5200){
+    output.textContent='利率与占用比例取0至100，整周数取0至5200。'
+    return
+   }
+   const annual=Math.round(v*p*d/100000000)
+   const weekly=Math.round(annual/52)
+   line('全年资金成本（按分取整）',annual)
+   line('每周按分取整',weekly)
+   line('若最后取整，两法差额',weekly*weeks-Math.round(annual*weeks/52))
+   line('按逐周取整累计',weekly*weeks)
+   output.append('教学设定按整周，实际另核上限、取整层次与不足一周的处理。')
+   return
+  }
+  if(box.dataset.model==='stack'){
+   const days=Number(fields[1].value)
+   const total=v*days
+   if(!Number.isInteger(days)||days>3650||r>total){
+    output.textContent='天数应是0至3650的整日，已计金额不超当次累计额。'
+    return
+   }
+   line('每日约定额累计',total)
+   line('两栏直接叠加',total+d)
+   line('同一原因请另行剔查',d)
+   line('按约定额减已计的差额',total-r)
+   output.append('假定约定额有效且覆盖同一完工迟延，另核通知、限额及单独违约。')
+   return
+  }
+  if(box.dataset.model==='sectional'){
+   const [lateA,eotA,lateB,eotB]=fields.map(f=>Number(f.value))
+   if(![lateA,eotA,lateB,eotB].every(Number.isInteger)||Math.max(lateA,eotA,lateB,eotB)>5200){
+    output.textContent='两段期间均按0至5200的非负整周填。'
+    return
+   }
+   const rent=Math.max(0,lateA-eotA),move=Math.max(0,lateB-eotB)
+   line('A 段余下周数',rent*100)
+   line('A 段每周一万的初算',rent*1000000)
+   line('B 段余下周数',move*100)
+   line('B 段每周三千的初算',move*300000)
+   line('两段初算合计',rent*1000000+move*300000)
+   output.append('分段独立计价的教学假设，不含总体限额、重叠减免和扣款手续。')
+   return
+  }
+  if(box.dataset.model==='design'){
+   const [early,later,progress,previous]=[v,p,d,r]
+   if(progress>10000||previous>early+later){
+    output.textContent='请核对设计进度（0–100%）。前期计入金额不能大于设计费总额。'
+    return
+   }
+   const earned=Math.round(later*progress/10000),total=early+earned
+   line('签约后累计已挣得的设计费',earned)
+   line('含签约前部分的累计估值',total)
+   line('待后续完成的余额',later-earned)
+   line('扣回此前已计，本期差额',total-previous)
+   output.append(total<previous?'出现负差，请先核对往期和合同中的纠正程序。':'假设已到首期或以后，不含预付款回收、税费及保留金。')
+   return
+  }
+  if(box.dataset.model==='review'){
+   const [due,actual,limit,lead]=fields.map(i=>Number(i.value))
+   if(![due,actual,limit,lead].every(Number.isInteger)||Math.max(due,actual,limit,lead)>3650){
+    output.textContent='请使用 0 至 3650 的非负整数日。';return
+   }
+   const planned=due+lead,arrival=actual+lead
+   const short=Math.max(0,planned-limit),late=Math.max(0,arrival-limit)
+   line('超过约定审图期（日）',Math.max(0,actual-due))
+   line('如按期回复，最早可到场（日序）',planned)
+   line('实际回复下最早可到场（日序）',arrival)
+   line('按期也会有的缺口（日）',short)
+   line('相较按时回复，新增缺口（日）',Math.max(0,late-short))
+   output.append('仅比较一条路径，未处理并发、赶回或通知。')
+   return
+  }
+  if(box.dataset.model==='discount'){
+   if(r>10000||p>v||d>p){output.textContent='核对折扣率（0–100%）、累计估值及前期扣款。前期折扣不能超过前期估值，前期估值不能超过累计。';return}
+   const old=p-d,total=Math.round(v*r/10000),delta=Math.round((v-p)*r/10000)
+   line('前期实付',old);line('累计法本次扣减',total-d);line('累计法本期净付',v-total-old)
+   line('本期法本次扣减',delta);line('本期法本期净付',v-p-delta);line('本期法多付的差额',total-d-delta)
+   output.append(v-total-old<0?'出现负数，先核是否允许追回历史折扣。':'核对两种方法分别将哪些期次纳入基数。')
+  }else{
+   if(!v||r>10000){output.textContent='合格工程量须大于零，加成限 0–100%。';return}
+   const sum=p+d,fee=Math.round(sum*r/10000)
+   line('合理直接费及分摊',sum);line('按假定比例加成',fee);line('合计',sum+fee);line('每单位（显示至分）',Math.round((sum+fee)*100/v))
+   output.append('以总额为准。单价显示值乘回数量可能有尾差。')
+  }
+ }
+ box.oninput=update;box.onsubmit=e=>{e.preventDefault();update()};box.onreset=()=>setTimeout(update,0);update()
+}</script></body></html>
